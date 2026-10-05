@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Star Alliance",
+    "airlines": [
+      "A3",
+      "AC",
+      "AI",
+      "AV",
+      "BR",
+      "CA",
+      "CM",
+      "ET",
+      "LH",
+      "LO",
+      "LX",
+      "MS",
+      "NH",
+      "NZ",
+      "OS",
+      "OU",
+      "OZ",
+      "SA",
+      "SK",
+      "SN",
+      "SQ",
+      "TG",
+      "TK",
+      "TP",
+      "UA",
+      "ZH"
+    ]
+  },
+  {
+    "name": "oneworld",
+    "airlines": [
+      "AA",
+      "AS",
+      "AT",
+      "AY",
+      "BA",
+      "CX",
+      "IB",
+      "JL",
+      "LP",
+      "MH",
+      "QF",
+      "QR",
+      "RJ",
+      "S7",
+      "UL"
+    ]
+  },
+  {
+    "name": "SkyTeam",
+    "airlines": [
+      "AF",
+      "AM",
+      "AR",
+      "AZ",
+      "CI",
+      "DL",
+      "GA",
+      "KE",
+      "KL",
+      "KQ",
+      "ME",
+      "MF",
+      "MU",
+      "OK",
+      "RO",
+      "SU",
+      "SV",
+      "UX",
+      "VN"
+    ]
+  },
+  {
+    "name": "Value Alliance",
+    "airlines": [
+      "5J",
+      "7C",
+      "DD",
+      "DG",
+      "TR"
+    ]
+  }
+]
