@@ -40,7 +40,8 @@ A curated list of awesome travel resources to help you build the next travel app
 | ------ | -------------- | ------------------------------------------ |
 | Airport Transit Data | Open CSV/JSON dataset (CC BY 4.0): airport-to-city-centre transit and taxi fares, journey times and modes for 50 airports | [Go!](https://github.com/IronWingDigital/airport-transit-data) |
 | FlySFO | FlySFO.com API | [Go!](https://developers.flysfo.com/index) |
-| Türkiye Vibe Facts (`llms.txt`) | Machine-readable Antalya transit, Antalyakart, AYT airport logistics & official facts registry (84 verified data points, 5 languages) | [Go!](https://turkiyevibe.com/llms.txt) |
+| Türkiye Vibe Antalya Facts | Open JSON dataset & documented factual register (CC BY 4.0): primary-sourced Antalya Airport (AYT) transit, Antalyakart, taxi, museum & entry-rule facts ([llms-full.txt](https://turkiyevibe.com/llms-full.txt)) | [Go!](https://turkiyevibe.com/antalya-facts.json) |
+
 ### Hotels / Rentals
 
 | API         | Description                    | Link                                                  |
