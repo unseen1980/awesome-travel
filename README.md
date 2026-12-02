@@ -26,6 +26,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Ignav          | Live flight prices and booking links for AI agents and travel apps | [Go!](https://ignav.com)                                                                        |
 | Stopover Planner | Live Google Flights prices (GBP) with booking links: stopover itineraries, country-wide and explore-everywhere search | [Go!](https://rapidapi.com/stopover-labs-stopover-labs-default/api/stopover-planner) |
 | APIbase | Unified flight API for AI agents: Amadeus + Sabre GDS wrapped in MCP. Search, price, status, routes. | [Go!](https://apibase.pro) |
+| AlphaOSINT Google Flights | Unofficial Google Flights scraper returning one-way, round-trip and multi-city prices, airlines, stops and durations as JSON (REST + MCP, paid) | [Go!](https://alphaosint.com/sources/google-flights-api/) |
 
 ### Flight data
 
@@ -40,6 +41,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | ------ | -------------- | ------------------------------------------ |
 | FlySFO | FlySFO.com API | [Go!](https://developers.flysfo.com/index) |
 | WhatFliesWhere | Free embeddable map and list of an airport's nonstop routes, with airlines and days flown | [Go!](https://whatflieswhere.com/embed/jfk) |
+| Mubboo Airport-to-City-Centre Access Index | Open CSV dataset (CC BY 4.0) for 60 cities: official published public-transport times/fares and taxi figures, with a source register. September 2026 snapshot; 46 verified journey times, not live estimates. | [Go!](https://mubboo.flights/research/airport-city-access-index) |
 
 ### Hotels / Rentals
 
@@ -57,6 +59,10 @@ A curated list of awesome travel resources to help you build the next travel app
 | Kurtaxe | German tourist tax (Kurtaxe) rates by municipality, each quoted from the municipal statute, with a stay calculator. Keyless JSON, CC BY 4.0 | [Go!](https://keyset.cloud/kurtaxe/api/) |
 | Perceptlayer | Search and listing data from Airbnb, Booking.com, Vrbo, Expedia, Agoda, Hostelworld, Google Hotels and 19 more travel sites as JSON, one API key (REST + MCP) | [Go!](https://perceptlayer.com/verticals/travel) |
 | Irmu | Booking.com search: properties from the first results page as JSON rows, plus general web scraping, screenshots and ChatGPT answers (REST + MCP, free tier) | [Go!](https://irmu.com) |
+| Tapline | Airbnb and Expedia hotel and flight data as structured JSON over REST, plus remote MCP server, 100 free credits | [Go!](https://tapline.sh/docs) |
+| October listing photo data | Vacation rental photography prices (63 photographers in 24 US markets) and the photo rules of Airbnb, Vrbo, Booking.com and 8 more platforms, each row with its source. Keyless CSV and JSON, CC BY 4.0 | [Go!](https://www.october-ai.com/data) |
+| iQuota | Live availability, rates and direct booking at independent hotels and holiday rentals that contract with their owners; pay at the property (REST + MCP) | [Go!](https://iquota.io/developers) |
+| LuxAtolls | Every Maldives resort on LuxAtolls with its starting price, transfer and its cost, meal plans, house-reef rating and who it suits, plus resort menus, atoll guides and flights to Malé. Remote MCP server, free, no key. | [Go!](https://luxatolls.com/mcp/) |
 
 ### Car rentals
 
@@ -65,6 +71,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Skyscanner | Skyscanner Car Hire Live                             | [Go!](https://developers.skyscanner.net/docs/carhire-live-prices/overview) |
 | Cartrawler | Car Booking Engine (signup for partnership required) | [Go!](https://www.cartrawler.com/ct/)             |
 | Allmyles   | Allmyles Car Rental API                              | [Go!](https://docs.allmyles.com/)                 |
+| CheapCarRent | Car rental search MCP: 15,000 pickup points in 46 countries, 19 languages. Streamable HTTP, no auth, read-only. | [Go!](https://cheapcarent.com/developers) |
 
 ### Yacht rentals
 
@@ -95,6 +102,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | ------------- | -------------------------------------------------------------- | ------------------------------------------------------------------ |
 | RoadGoat      | Content API for 4.3M cities, towns, countries, & neighborhoods | [Go!](https://www.roadgoat.com/business/cities-api)                |
 | Bucketlist.nl | One published travel or life experience idea per day, with image, theme & destination | [Go!](https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag) |
+| Firecrawl | API for AI agents to search, scrape and interact with the web. Research destinations and get travel pages as Markdown or JSON. Firecrawl Alexandria adds travel sources such as Agoda, Amtrak and U.S. State Department advisories. REST + MCP. | [Go!](https://www.firecrawl.dev/alexandria/categories/travel) |
 
 ### Travel Safety / Country Risk
 
@@ -108,7 +116,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- |
 | NomadPoint | Entry type and allowed stay for any passport and destination (39,601 pairs, with source and date checked), plus a Schengen 90/180 day calculator. No key, CORS open, OpenAPI spec. Also a no-auth MCP server. | [Go!](https://github.com/eladkishon/nomadpoint-skills#travel-api-no-key) |
 | Orizn Visa | Visa requirements for 199 passports across 232 destinations, in 15 languages. Each response carries the date the pair was last verified. Free tier. | [Go!](https://visa.orizn.app/visa-api)  |
-| entrycardguide | Official government URLs, real fees and field-by-field notes for digital arrival cards in 53 countries (Thailand TDAC, China Arrival Card, Mexico FMM-E, Taiwan TWAC and more). Every URL has a last-verified date; code MIT, data CC BY-SA 4.0 on GitHub. | [Go!](https://entrycardguide.com/) |
+| entrycardguide | Official government URLs, fees and field notes for digital arrival cards and declarations, with 53 country guide hubs and versioned public data. Preserve each record's verification status, date and incomplete coverage; code MIT, data CC BY-SA 4.0. | [Go!](https://github.com/onlyoasis/entrycardguide) |
 
 ### Points of Interest (POIs) Content
 
@@ -124,12 +132,13 @@ A curated list of awesome travel resources to help you build the next travel app
 | TableJourney  | Verified restaurants, markets and street food in 206 cities with provenance (source URL, date checked, open status) and opening hours, plus food festival dates. REST with OpenAPI and a remote MCP server, free, no key. | [Go!](https://tablejourney.com/agents/) |
 | Cork & Curve  | Verified vineyards, tasting rooms, wine bars and cellars across 37 European wine regions with provenance and hours, plus wine festival dates. REST with OpenAPI and a remote MCP server, free, no key. | [Go!](https://corkandcurve.com/agents/) |
 | China Footnotes | Opening hours, tickets, booking and passport notes for sights across China, each with its source and check date. Read-only remote MCP server and JSON API (OpenAPI), free, no key. | [Go!](https://chinafootnotes.com/connect) |
+| Tales of Museums | Official audio-guide languages of major museums in 15 cities, with partial languages, price, device or own-phone format, the museum page each row was read from and the date checked. CSV, CC BY 4.0, no key. | [Go!](https://talesof.app/museums/guides/audio-guide-languages) |
 
 ### Itinerary
 
 | API    | Description            | Link                                    |
 | ------ | ---------------------- | --------------------------------------- |
-| Stopover (flystopover.com) | Multi-city trip planner: the cheapest order of cities, the dates, and the flights or trains between them, with booking links. Remote MCP server (`https://mcp.flystopover.com/mcp`), free, no key. | [Go!](https://flystopover.com) |
+| Stopover (flystopover.com) | Multi-city trip planner: optimize city order and dates using estimated flight/train fares, with external booking links. Remote MCP server, free, no key. | [Go!](https://github.com/abc000cool/stopover-mcp) |
 | TripIt | Travel Information API | [Go!](https://www.tripit.com/developer) |
 
 ### Tours
@@ -140,6 +149,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | TicketLens   | Destination experiences API for tours, attraction tickets, sports tickets, and activities | [Go!](https://api.ticketlens.com/v1/docs) |
 | TourScanner  | Tours and Activities API | [Go!](https://tourscanner.ai/docs) |
 | Viator       | Tours API       | [Go!](https://docs.viator.com/partner-api/merchant/technical/) |
+| Mappu | Free audio guides to 1,000+ landmarks and self-guided walks in 8 languages, plus a day-by-day trip planner. Remote MCP server, free, no key. | [Go!](https://www.mappu.ai/assistants) |
 
 ### Currencies
 
@@ -194,6 +204,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Airalo  | eSIM API for travel connectivity               | [Go!](https://www.airalo.com/partner-with-us)     |
 | SimBank | Public eSIM plan catalog JSON (190+ destinations), crypto + card checkout | [Go!](https://www.simbank.com/.well-known/esim-catalog.json)     |
 | Inbox eSIM | Public eSIM plan catalog JSON with prices in USD, no key required | [Go!](https://inboxesim.com/feeds/plans.json) |
+| Sim Compared | Travel eSIM, carrier roaming and pocket Wi-Fi prices, checked daily. Remote MCP server (Streamable HTTP), free, no key | [Go!](https://simcompared.com/mcp) |
 
 ### Other services
 
@@ -210,7 +221,22 @@ A curated list of awesome travel resources to help you build the next travel app
 | TransportAPI           | Transport data and development | [Go!](https://developer.transportapi.com/)            |
 | YouChina               | Free China entry-readiness guides and visa-free transit eligibility checker | [Go!](https://you-china.com/en/transit) |
 | CoworkingView          | Coworking and private office search API (420+ spaces in Europe and the UAE, no key) | [Go!](https://api.coworkingview.com/v1) |
-| Climatch | Find places with weather like a city you choose, month by month, across 31,000+ towns | [Go!](https://climatch.co) |
+| Climatch | Monthly climate normals and climate matches across 31,000+ towns (TerraClimate 1991–2020). Read-only REST + MCP, free, no key; not a weather forecast | [Go!](https://climatch.co/agents) |
+| Rush Hour Planner | Free no-auth API for hourly drive-time forecasts and the best departure, for road routes in the US, UK and Canada | [Go!](https://rushhourplanner.com/openapi.json) |
+
+## Contributing
+
+**Star [this repository](https://github.com/unseen1980/awesome-travel) before submitting a pull request.** Stars do not guarantee acceptance.
+
+With submission volume increasing, we prioritize resources that help developers build travel apps:
+
+- Submit a working, documented API, SDK, MCP integration, embeddable widget, or reusable dataset—not just a consumer travel website.
+- Explain the developer use case and include documentation, a working example, access requirements, pricing or free-tier limits, and maintenance or data-freshness information.
+- For datasets, document provenance, licensing, attribution and reuse restrictions. Source-check dates are not guarantees of current availability or legal eligibility.
+- Disclose your affiliation and any commercial or affiliate interests. Use canonical links without referral or tracking parameters.
+- Check for existing entries and open pull requests, use the appropriate section, and preserve the three-column table format.
+
+Submissions are reviewed for relevance, accuracy, usability and maintenance. AI assistance or low popularity alone is not a reason for rejection. We may request improvements or close unsuitable or duplicate submissions; improved resubmissions are welcome.
 
 ## Star History
 
