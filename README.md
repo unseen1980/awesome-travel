@@ -12,34 +12,36 @@ A curated list of awesome travel resources to help you build the next travel app
 
 | API            | Description                      | Link                                                                                            |
 | -------------- | -------------------------------- | ----------------------------------------------------------------------------------------------- |
-| Skyscanner     | Skyscanner for Business          | [Go!](https://skyscanner.github.io/slate/#api-documentation)                                    |
-| Sabre          | Sabre® Dev Studio                | [Go!](https://developer.sabre.com/docs/read/REST_APIs)                                          |
+| Skyscanner     | Skyscanner for Business          | [Go!](https://developers.skyscanner.net/docs/intro)                                             |
+| Sabre          | Sabre® Dev Studio                | [Go!](https://developer.sabre.com/product-catalog)                                              |
 | Galileo        | Travelopro Galileo GDS API       | [Go!](https://www.travelopro.com/galileo-gds-api-integration.php)                               |
 | Amadeus        | Amadeus Travel APIs              | [Go!](https://developers.amadeus.com)                                                           |
 | Rome2rio       | Rome2rio API partner program     | [Go!](https://www.rome2rio.com/documentation/)                                                  |
 | Travelfusion   | Travelfusion search and book api | [Go!](https://xmldocs.travelfusion.com/travelfusion-direct-connect-xml-api/search-and-book-api) |
 | Ebookers       | Ebookers API                     | [Go!](https://www.ebookers.com/p/network-affiliate)                                             |
-| Wego           | Wego Flights API                 | [Go!](http://support.wan.travel/hc/en-us/articles/200191669)                                    |
-| Allmyles       | Allmyles Flights API             | [Go!](http://docs.allmyles.apiary.io/#)                                                         |
+| Allmyles       | Allmyles Flights API             | [Go!](https://docs.allmyles.com/)                                                               |
 | Trawex         | Trawex Universal Flight API      | [Go!](https://www.trawex.com/flight-api.php)                                                    |
 | ADS-B Exchange | ADS-B Exchange API               | [Go!](https://www.adsbexchange.com/data/)                                                       |
 | Aviation Edge  | Global Database and API          | [Go!](https://aviation-edge.com/)                                                               |
 | Ignav          | Live flight prices and booking links for AI agents and travel apps | [Go!](https://ignav.com)                                                                        |
 | Stopover Planner | Live Google Flights prices (GBP) with booking links: stopover itineraries, country-wide and explore-everywhere search | [Go!](https://rapidapi.com/stopover-labs-stopover-labs-default/api/stopover-planner) |
-
 | APIbase | Unified flight API for AI agents: Amadeus + Sabre GDS wrapped in MCP. Search, price, status, routes. | [Go!](https://apibase.pro) |
+| AlphaOSINT Google Flights | Unofficial Google Flights scraper returning one-way, round-trip and multi-city prices, airlines, stops and durations as JSON (REST + MCP, paid) | [Go!](https://alphaosint.com/sources/google-flights-api/) |
+
 ### Flight data
 
 | API         | Description              | Link                                                          |
 | ----------- | ------------------------ | ------------------------------------------------------------- |
 | Flightstats | Flight Data Services API | [Go!](https://developer.flightstats.com/api-docs/airports/v1) |
+| Flare fare snapshot | Open CSV/JSON of observed low fares with route reference prices (CC BY 4.0 for the compilation) | [Go!](https://flareflights.com/fare-snapshot.html) |
 
 ### Airport services
 
 | API    | Description    | Link                                       |
 | ------ | -------------- | ------------------------------------------ |
-| Airport Transit Data | Open CSV/JSON dataset (CC BY 4.0): airport-to-city-centre transit and taxi fares, journey times and modes for 50 airports | [Go!](https://github.com/IronWingDigital/airport-transit-data) |
 | FlySFO | FlySFO.com API | [Go!](https://developers.flysfo.com/index) |
+| WhatFliesWhere | Free embeddable map and list of an airport's nonstop routes, with airlines and days flown | [Go!](https://whatflieswhere.com/embed/jfk) |
+| Mubboo Airport-to-City-Centre Access Index | Open CSV dataset (CC BY 4.0) for 60 cities: official published public-transport times/fares and taxi figures, with a source register. September 2026 snapshot; 46 verified journey times, not live estimates. | [Go!](https://mubboo.flights/research/airport-city-access-index) |
 
 ### Hotels / Rentals
 
@@ -47,25 +49,29 @@ A curated list of awesome travel resources to help you build the next travel app
 | ----------- | ------------------------------ | ----------------------------------------------------- |
 | EAN         | Expedia Affiliate Network      | [Go!](https://developer.expediapartnersolutions.com/) |
 | Hotels.com  | Hotels.com API                 | [Go!](https://rapidapi.com/apidojo/api/hotels4)       |
-| Hotwire     | Hotwire Network                | [Go!](http://developer.hotwire.com/)                  |
 | Tripadvisor | Tripadvisor Content API        | [Go!](https://developer-tripadvisor.com/content-api/) |
 | Stay22      | Hotels Close to Events API     | [Go!](https://www.stay22.com/docs)                    |
 | Zumata      | Multi-Source Hotel Booking API | [Go!](https://zumata.com)                             |
-| Allmyles    | Allmyles Hotels API            | [Go!](http://docs.allmyles.apiary.io/#)               |
+| Allmyles    | Allmyles Hotels API            | [Go!](https://docs.allmyles.com/)                     |
 | Airbnb      | Airbnb API                     | [Go!](https://www.airbnb.co.uk/partner)               |
 | Booking.com | Booking.com API                | [Go!](https://developers.booking.com/api)             |
 | StayingAPI | Airbnb, Booking.com, Vrbo & Google Hotels listing, pricing & availability data (REST + MCP) | [Go!](https://stayingapi.com) |
 | Kurtaxe | German tourist tax (Kurtaxe) rates by municipality, each quoted from the municipal statute, with a stay calculator. Keyless JSON, CC BY 4.0 | [Go!](https://keyset.cloud/kurtaxe/api/) |
 | Perceptlayer | Search and listing data from Airbnb, Booking.com, Vrbo, Expedia, Agoda, Hostelworld, Google Hotels and 19 more travel sites as JSON, one API key (REST + MCP) | [Go!](https://perceptlayer.com/verticals/travel) |
+| Irmu | Booking.com search: properties from the first results page as JSON rows, plus general web scraping, screenshots and ChatGPT answers (REST + MCP, free tier) | [Go!](https://irmu.com) |
+| Tapline | Airbnb and Expedia hotel and flight data as structured JSON over REST, plus remote MCP server, 100 free credits | [Go!](https://tapline.sh/docs) |
+| October listing photo data | Vacation rental photography prices (63 photographers in 24 US markets) and the photo rules of Airbnb, Vrbo, Booking.com and 8 more platforms, each row with its source. Keyless CSV and JSON, CC BY 4.0 | [Go!](https://www.october-ai.com/data) |
+| iQuota | Live availability, rates and direct booking at independent hotels and holiday rentals that contract with their owners; pay at the property (REST + MCP) | [Go!](https://iquota.io/developers) |
+| LuxAtolls | Every Maldives resort on LuxAtolls with its starting price, transfer and its cost, meal plans, house-reef rating and who it suits, plus resort menus, atoll guides and flights to Malé. Remote MCP server, free, no key. | [Go!](https://luxatolls.com/mcp/) |
 
 ### Car rentals
 
 | API        | Description                                          | Link                                              |
 | ---------- | ---------------------------------------------------- | ------------------------------------------------- |
-| Travelpd   | Car Booking Engine                                   | [Go!](http://www.travelpd.com/car-booking-engine) |
-| Skyscanner | Skyscanner Car Hire Live                             | [Go!](https://skyscanner.github.io/slate/)        |
+| Skyscanner | Skyscanner Car Hire Live                             | [Go!](https://developers.skyscanner.net/docs/carhire-live-prices/overview) |
 | Cartrawler | Car Booking Engine (signup for partnership required) | [Go!](https://www.cartrawler.com/ct/)             |
-| Allmyles   | Allmyles Flights API                                 | [Go!](https://allmyles.docs.apiary.io/)           |
+| Allmyles   | Allmyles Car Rental API                              | [Go!](https://docs.allmyles.com/)                 |
+| CheapCarRent | Car rental search MCP: 15,000 pickup points in 46 countries, 19 languages. Streamable HTTP, no auth, read-only. | [Go!](https://cheapcarent.com/developers) |
 
 ### Yacht rentals
 
@@ -73,7 +79,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | ----------- | ------------------------------------------- | ------------------------------------------------------------------- |
 | MMK Systems | Booking Manager API                         | [Go!](https://app.swaggerhub.com/apis-docs/mmksystems/bm-api/2.0.0) |
 | Sedna       | Sedna API. Сan give a description for free  | [Go!](https://www.sednasystem.io/our-services/sedna-api/)           |
-| NauSYS      | NauSYS API. Сan give a description for free | [Go!](https://www.nausys.com/api-data-stream/)                      |
+| NauSYS      | NauSYS API. Сan give a description for free | [Go!](https://www.nausys.com/)                                      |
 
 ### Cruises
 
@@ -88,15 +94,15 @@ A curated list of awesome travel resources to help you build the next travel app
 | Active      | Search for Events, Classes, Campgrounds | [Go!](http://developer.active.com/)                       |
 | Gadventures | Adventure Activities                    | [Go!](https://developers.gadventures.com/docs/index.html) |
 | PredictHQ   | Events API for Travel                   | [Go!](https://www.predicthq.com/events/travel)            |
+| Latino Events | Latin American concert and festival listings: city iCal feeds and a remote MCP server | [Go!](https://events.lat/llms.txt) |
 
 ### Destinations/Cities/Countries Content
 
 | API           | Description                                                    | Link                                                               |
 | ------------- | -------------------------------------------------------------- | ------------------------------------------------------------------ |
 | RoadGoat      | Content API for 4.3M cities, towns, countries, & neighborhoods | [Go!](https://www.roadgoat.com/business/cities-api)                |
-| Lonely Planet | Editorial content API                                          | [Go!](https://docs.dev.content-api.lonelyplanet.com/#introduction) |
-| Superhighway  | Web search, news, scrape & deep-research API for AI travel agents. Research destinations, find attractions, pull advisories. MCP server, pay-per-call. | [Go!](https://superhighway.walls.sh) |
 | Bucketlist.nl | One published travel or life experience idea per day, with image, theme & destination | [Go!](https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag) |
+| Firecrawl | API for AI agents to search, scrape and interact with the web. Research destinations and get travel pages as Markdown or JSON. Firecrawl Alexandria adds travel sources such as Agoda, Amtrak and U.S. State Department advisories. REST + MCP. | [Go!](https://www.firecrawl.dev/alexandria/categories/travel) |
 
 ### Travel Safety / Country Risk
 
@@ -108,8 +114,10 @@ A curated list of awesome travel resources to help you build the next travel app
 
 | API        | Description                                                                                                                                       | Link                                    |
 | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- |
-| Declaroad | Visa status and entry rules (customs, cash, medicines, drones, registration) by passport and destination, each with its official source. Free JSON API and CC BY 4.0 dataset, no key; also a remote MCP server. | [Go!](https://declaroad.com/llms.txt) |
+| NomadPoint | Entry type and allowed stay for any passport and destination (39,601 pairs, with source and date checked), plus a Schengen 90/180 day calculator. No key, CORS open, OpenAPI spec. Also a no-auth MCP server. | [Go!](https://github.com/eladkishon/nomadpoint-skills#travel-api-no-key) |
 | Orizn Visa | Visa requirements for 199 passports across 232 destinations, in 15 languages. Each response carries the date the pair was last verified. Free tier. | [Go!](https://visa.orizn.app/visa-api)  |
+| entrycardguide | Official government URLs, fees and field notes for digital arrival cards and declarations, with 53 country guide hubs and versioned public data. Preserve each record's verification status, date and incomplete coverage; code MIT, data CC BY-SA 4.0. | [Go!](https://github.com/onlyoasis/entrycardguide) |
+| Declaroad | Visa status and entry rules (customs, cash, medicines, drones, registration) by passport and destination, each with its official source. Free JSON API and [CC BY 4.0 dataset](https://github.com/kalimit/travel-entry-rules), no key; also a remote MCP server. | [Go!](https://declaroad.com/llms.txt) |
 
 ### Points of Interest (POIs) Content
 
@@ -120,17 +128,18 @@ A curated list of awesome travel resources to help you build the next travel app
 | Olery         | Olery Review Data API   | [Go!](http://www.olery.com/api/)                                                                           |
 | Yelp          | Yelp Fusion API         | [Go!](https://docs.developer.yelp.com/docs/fusion-intro)                                                   |
 | Amadeus       | Points of Interest API  | [Go!](https://developers.amadeus.com/self-service/category/destination-content/api-doc/points-of-interest) |
-| Minube        | Minube search API       | [Go!](http://papi.minube.com/docs/)                                                                        |
-| Foursquare    | Foursquare Places API   | [Go!](https://docs.foursquare.com/developer/reference/places-api-overview)                                 |
-| Sygic         | Sygic Travel API        | [Go!](http://docs.sygictravelapi.com/)                                                                     |
+| Foursquare    | Foursquare Places API   | [Go!](https://docs.foursquare.com/fsq-developers-places/reference/places-api-overview)                     |
 | Famxplor      | Family Travel API       | [Go!](https://www.famxplor.com/api)                                                                        |
 | TableJourney  | Verified restaurants, markets and street food in 206 cities with provenance (source URL, date checked, open status) and opening hours, plus food festival dates. REST with OpenAPI and a remote MCP server, free, no key. | [Go!](https://tablejourney.com/agents/) |
 | Cork & Curve  | Verified vineyards, tasting rooms, wine bars and cellars across 37 European wine regions with provenance and hours, plus wine festival dates. REST with OpenAPI and a remote MCP server, free, no key. | [Go!](https://corkandcurve.com/agents/) |
+| China Footnotes | Opening hours, tickets, booking and passport notes for sights across China, each with its source and check date. Read-only remote MCP server and JSON API (OpenAPI), free, no key. | [Go!](https://chinafootnotes.com/connect) |
+| Tales of Museums | Official audio-guide languages of major museums in 15 cities, with partial languages, price, device or own-phone format, the museum page each row was read from and the date checked. CSV, CC BY 4.0, no key. | [Go!](https://talesof.app/museums/guides/audio-guide-languages) |
 
 ### Itinerary
 
 | API    | Description            | Link                                    |
 | ------ | ---------------------- | --------------------------------------- |
+| Stopover (flystopover.com) | Multi-city trip planner: optimize city order and dates using estimated flight/train fares, with external booking links. Remote MCP server, free, no key. | [Go!](https://github.com/abc000cool/stopover-mcp) |
 | TripIt | Travel Information API | [Go!](https://www.tripit.com/developer) |
 
 ### Tours
@@ -139,16 +148,19 @@ A curated list of awesome travel resources to help you build the next travel app
 | ------------ | --------------- | -------------------------------------------------------------- |
 | Getyourguide | City Guides API | [Go!](https://api.getyourguide.com/)                           |
 | TicketLens   | Destination experiences API for tours, attraction tickets, sports tickets, and activities | [Go!](https://api.ticketlens.com/v1/docs) |
+| TourScanner  | Tours and Activities API | [Go!](https://tourscanner.ai/docs) |
 | Viator       | Tours API       | [Go!](https://docs.viator.com/partner-api/merchant/technical/) |
+| Mappu | Free audio guides to 1,000+ landmarks and self-guided walks in 8 languages, plus a day-by-day trip planner. Remote MCP server, free, no key. | [Go!](https://www.mappu.ai/assistants) |
 
 ### Currencies
 
 | API                     | Description                                                                | Link                                                  |
 | ----------------------- | -------------------------------------------------------------------------- | ----------------------------------------------------- |
-| Skyscanner              | Skyscanner Currencies Service                                              | [Go!](https://skyscanner.github.io/slate/#currencies) |
+| Skyscanner              | Skyscanner Currencies Service                                              | [Go!](https://developers.skyscanner.net/docs/culture/overview) |
 | Fixer.io                | JSON API for Foreign Exchange Rates                                        | [Go!](http://fixer.io/)                               |
 | Exchange Rates API      | API for current and historical foreign exchange rates published by the ECB | [Go!](https://exchangeratesapi.io/)                   |
 | Open Exchange Rates API | Renowned Exchange Rates and Currency Conversion API                        | [Go!](https://openexchangerates.org/)                 |
+| AllRatesToday           | Exchange rate API for 160+ currencies, keyless ECB rates, converter widget | [Go!](https://allratestoday.com/docs/)                |
 
 ### Map services
 
@@ -158,7 +170,6 @@ A curated list of awesome travel resources to help you build the next travel app
 | Microsoft     | Bing Maps API                                | [Go!](https://www.microsoft.com/en-us/maps/choose-your-bing-maps-api) |
 | Mapbox        | Mapbox Web Services                          | [Go!](https://docs.mapbox.com/api/)                                   |
 | Here          | Interactive Maps                             | [Go!](https://developer.here.com/develop/javascript-api)              |
-| Viamichelin   | Maps, Routing and Geocoding                  | [Go!](https://api.viamichelin.com/)                                   |
 | Factual       | Location Data                                | [Go!](https://developer.factual.com/docs/places-overview)             |
 | OpenStreetMap | Multiple OSM APIs for Geodata, Mapping, etc. | [Go!](https://wiki.openstreetmap.org/wiki/API)                        |
 | Arcgis        | ArcGIS REST API                              | [Go!](https://developers.arcgis.com/)                                 |
@@ -193,6 +204,8 @@ A curated list of awesome travel resources to help you build the next travel app
 | PikaSim | eSIM API for 190+ countries, no KYC required   | [Go!](https://pikasim.com/reseller/api-docs)      |
 | Airalo  | eSIM API for travel connectivity               | [Go!](https://www.airalo.com/partner-with-us)     |
 | SimBank | Public eSIM plan catalog JSON (190+ destinations), crypto + card checkout | [Go!](https://www.simbank.com/.well-known/esim-catalog.json)     |
+| Inbox eSIM | Public eSIM plan catalog JSON with prices in USD, no key required | [Go!](https://inboxesim.com/feeds/plans.json) |
+| Sim Compared | Travel eSIM, carrier roaming and pocket Wi-Fi prices, checked daily. Remote MCP server (Streamable HTTP), free, no key | [Go!](https://simcompared.com/mcp) |
 
 ### Other services
 
@@ -202,7 +215,6 @@ A curated list of awesome travel resources to help you build the next travel app
 | OAG                    | Airline Schedules              | [Go!](http://www.oag.com/schedules/schedulesondemand) |
 | Uber                   | Uber API                       | [Go!](https://developer.uber.com/)                    |
 | Timezonedb             | Time Zones API                 | [Go!](https://timezonedb.com/api)                     |
-| WorldMate              | WorldMate Email Parsing API    | [Go!](https://developers.worldmate.com/)              |
 | Windy API              | Weather forecast API           | [Go!](https://api.windy.com/)                         |
 | Sunset and sunrise API | Sunset and Sunrise Times API   | [Go!](http://sunrise-sunset.org/api)                  |
 | Weather & Forecast API | OpenWeather API                | [Go!](https://openweathermap.org/api)                 |
@@ -210,6 +222,22 @@ A curated list of awesome travel resources to help you build the next travel app
 | TransportAPI           | Transport data and development | [Go!](https://developer.transportapi.com/)            |
 | YouChina               | Free China entry-readiness guides and visa-free transit eligibility checker | [Go!](https://you-china.com/en/transit) |
 | CoworkingView          | Coworking and private office search API (420+ spaces in Europe and the UAE, no key) | [Go!](https://api.coworkingview.com/v1) |
+| Climatch | Monthly climate normals and climate matches across 31,000+ towns (TerraClimate 1991–2020). Read-only REST + MCP, free, no key; not a weather forecast | [Go!](https://climatch.co/agents) |
+| Rush Hour Planner | Free no-auth API for hourly drive-time forecasts and the best departure, for road routes in the US, UK and Canada | [Go!](https://rushhourplanner.com/openapi.json) |
+
+## Contributing
+
+**Star [this repository](https://github.com/unseen1980/awesome-travel) before submitting a pull request.** Stars do not guarantee acceptance.
+
+With submission volume increasing, we prioritize resources that help developers build travel apps:
+
+- Submit a working, documented API, SDK, MCP integration, embeddable widget, or reusable dataset—not just a consumer travel website.
+- Explain the developer use case and include documentation, a working example, access requirements, pricing or free-tier limits, and maintenance or data-freshness information.
+- For datasets, document provenance, licensing, attribution and reuse restrictions. Source-check dates are not guarantees of current availability or legal eligibility.
+- Disclose your affiliation and any commercial or affiliate interests. Use canonical links without referral or tracking parameters.
+- Check for existing entries and open pull requests, use the appropriate section, and preserve the three-column table format.
+
+Submissions are reviewed for relevance, accuracy, usability and maintenance. AI assistance or low popularity alone is not a reason for rejection. We may request improvements or close unsuitable or duplicate submissions; improved resubmissions are welcome.
 
 ## Star History
 
