@@ -38,7 +38,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | API    | Description    | Link                                       |
 | ------ | -------------- | ------------------------------------------ |
 | FlySFO | FlySFO.com API | [Go!](https://developers.flysfo.com/index) |
-
+| Türkiye Vibe Facts (`llms.txt`) | Machine-readable Antalya transit, Antalyakart, AYT airport logistics & official facts registry (84 verified data points, 5 languages) | [Go!](https://turkiyevibe.com/llms.txt) |
 ### Hotels / Rentals
 
 | API         | Description                    | Link                                                  |
