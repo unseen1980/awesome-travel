@@ -39,6 +39,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | API    | Description    | Link                                       |
 | ------ | -------------- | ------------------------------------------ |
 | FlySFO | FlySFO.com API | [Go!](https://developers.flysfo.com/index) |
+| WhatFliesWhere | Free embeddable map and list of an airport's nonstop routes, with airlines and days flown | [Go!](https://whatflieswhere.com/embed/jfk) |
 
 ### Hotels / Rentals
 
