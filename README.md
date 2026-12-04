@@ -138,7 +138,7 @@ A curated list of awesome travel resources to help you build the next travel app
 
 | API    | Description            | Link                                    |
 | ------ | ---------------------- | --------------------------------------- |
-| Stopover (flystopover.com) | Multi-city trip planner: optimize city order and dates using estimated flight/train fares, with external booking links. Remote MCP server, free, no key. | [Go!](https://github.com/abc000cool/stopover-mcp) |
+| Stopover (flystopover.com) | Multi-city trip planner: finds the cheapest order and dates for your cities, with flights, trains and buses and a booking link for each leg. Free, no account. Also a ChatGPT app and a remote MCP server. | [Go!](https://flystopover.com) |
 | TripIt | Travel Information API | [Go!](https://www.tripit.com/developer) |
 
 ### Tours
