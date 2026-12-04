@@ -63,7 +63,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | October listing photo data | Vacation rental photography prices (63 photographers in 24 US markets) and the photo rules of Airbnb, Vrbo, Booking.com and 8 more platforms, each row with its source. Keyless CSV and JSON, CC BY 4.0 | [Go!](https://www.october-ai.com/data) |
 | iQuota | Live availability, rates and direct booking at independent hotels and holiday rentals that contract with their owners; pay at the property (REST + MCP) | [Go!](https://iquota.io/developers) |
 | LuxAtolls | Every Maldives resort on LuxAtolls with its starting price, transfer and its cost, meal plans, house-reef rating and who it suits, plus resort menus, atoll guides and flights to Malé. Remote MCP server, free, no key. | [Go!](https://luxatolls.com/mcp/) |
-| Soho Houses Map Dataset | All 58 Soho House locations worldwide (48 open, 10 announced for 2027-2028) with WGS84 coordinates, opening status, and nearest non-member bookable hotels. Keyless GeoJSON and CSV, CC BY 4.0 | [Go!](https://github.com/founden-bot/soho-houses-locations) |
+| Soho Houses Map Dataset | Open dataset of all 58 Soho House locations (WGS84 GeoJSON & CSV), 2026 membership prices, 28 bedroom rules, 49 private clubs, and nearest non-member hotels. Keyless GeoJSON/CSV, CC BY 4.0 | [Go!](https://github.com/founden-bot/soho-houses-locations) |
 
 ### Car rentals
 
