@@ -133,6 +133,8 @@ A curated list of awesome travel resources to help you build the next travel app
 | Cork & Curve  | Verified vineyards, tasting rooms, wine bars and cellars across 37 European wine regions with provenance and hours, plus wine festival dates. REST with OpenAPI and a remote MCP server, free, no key. | [Go!](https://corkandcurve.com/agents/) |
 | China Footnotes | Opening hours, tickets, booking and passport notes for sights across China, each with its source and check date. Read-only remote MCP server and JSON API (OpenAPI), free, no key. | [Go!](https://chinafootnotes.com/connect) |
 | Tales of Museums | Official audio-guide languages of major museums in 15 cities, with partial languages, price, device or own-phone format, the museum page each row was read from and the date checked. CSV, CC BY 4.0, no key. | [Go!](https://talesof.app/museums/guides/audio-guide-languages) |
+| Audiala MCP | Narrated audio-guide previews, city overviews, and trip-planner links for 44,000+ places across 1,900+ cities in 11 languages. Read-only remote Streamable HTTP MCP server (`https://mcp.audiala.com/mcp`), free, no API key. | [Go!](https://mcp.audiala.com) |
+| Audiala Places | 33,289 curated cultural and travel POIs across 93 countries and 11 languages with Wikidata QIDs, WGS84 coordinates, 50-class taxonomy, and PageRank/sitelink fame signals. GeoJSON & CSV, CC BY 4.0 (Zenodo DOI `10.5281/zenodo.24847659`), no key. | [Go!](https://github.com/audiala/open-data) |
 
 ### Itinerary
 
