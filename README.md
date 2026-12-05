@@ -63,6 +63,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | October listing photo data | Vacation rental photography prices (63 photographers in 24 US markets) and the photo rules of Airbnb, Vrbo, Booking.com and 8 more platforms, each row with its source. Keyless CSV and JSON, CC BY 4.0 | [Go!](https://www.october-ai.com/data) |
 | iQuota | Live availability, rates and direct booking at independent hotels and holiday rentals that contract with their owners; pay at the property (REST + MCP) | [Go!](https://iquota.io/developers) |
 | LuxAtolls | Every Maldives resort on LuxAtolls with its starting price, transfer and its cost, meal plans, house-reef rating and who it suits, plus resort menus, atoll guides and flights to Malé. Remote MCP server, free, no key. | [Go!](https://luxatolls.com/mcp/) |
+| Vacation Rental Protocol | Open CC0 standard by Rouiada Abbas: verify a vacation rental stay offer signed by the host's own domain (Ed25519 keys at /.well-known); open test vectors and a zero-dependency verifier on npm. No API key, no registration | [Go!](https://vacationrentalprotocol.com) |
 
 ### Car rentals
 
