@@ -103,6 +103,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | RoadGoat      | Content API for 4.3M cities, towns, countries, & neighborhoods | [Go!](https://www.roadgoat.com/business/cities-api)                |
 | Bucketlist.nl | One published travel or life experience idea per day, with image, theme & destination | [Go!](https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag) |
 | Firecrawl | API for AI agents to search, scrape and interact with the web. Research destinations and get travel pages as Markdown or JSON. Firecrawl Alexandria adds travel sources such as Agoda, Amtrak and U.S. State Department advisories. REST + MCP. | [Go!](https://www.firecrawl.dev/alexandria/categories/travel) |
+| Modalità Aereo Europe Travel Open Data | Free CC BY 4.0 CSV & JSON datasets (no key, no auth): 58 European airport-to-city public transit fares/times, 7-airline carry-on baggage rules, 25-city European weekend budget index, and 10 secondary low-cost airport comparisons (December 2026 snapshot), paired with 213 curated city guides and web calculators | [Go!](https://github.com/Giovanui323/europe-travel-open-data) |
 
 ### Travel Safety / Country Risk
 
