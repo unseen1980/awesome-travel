@@ -117,6 +117,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | NomadPoint | Entry type and allowed stay for any passport and destination (39,601 pairs, with source and date checked), plus a Schengen 90/180 day calculator. No key, CORS open, OpenAPI spec. Also a no-auth MCP server. | [Go!](https://github.com/eladkishon/nomadpoint-skills#travel-api-no-key) |
 | Orizn Visa | Visa requirements for 199 passports across 232 destinations, in 15 languages. Each response carries the date the pair was last verified. Free tier. | [Go!](https://visa.orizn.app/visa-api)  |
 | entrycardguide | Official government URLs, fees and field notes for digital arrival cards and declarations, with 53 country guide hubs and versioned public data. Preserve each record's verification status, date and incomplete coverage; code MIT, data CC BY-SA 4.0. | [Go!](https://github.com/onlyoasis/entrycardguide) |
+| PasosHoy border crossings | The 34 vehicle border crossings between Argentina and Chile, north to south, with the Argentine province, the PasosHoy page for 24 of them (status and hours on both sides), and the official sources that publish status (Argentine Ministry of Security, Vialidad Nacional, Chile's Unidad de Pasos Fronterizos). Keyless CSV, CC BY 4.0, list reviewed 11 Dec 2026; live status is not in the CSV | [Go!](https://github.com/pasoshoy/pasos-fronterizos-argentina-chile) |
 
 ### Points of Interest (POIs) Content
 
