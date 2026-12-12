@@ -40,6 +40,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | API    | Description    | Link                                       |
 | ------ | -------------- | ------------------------------------------ |
 | FlySFO | FlySFO.com API | [Go!](https://developers.flysfo.com/index) |
+| AirportArc | Global airport directory, great-circle distance and flight time calculator | [Go!](https://airportarc.com/) |
 | WhatFliesWhere | Free embeddable map and list of an airport's nonstop routes, with airlines and days flown | [Go!](https://whatflieswhere.com/embed/jfk) |
 | Mubboo Airport-to-City-Centre Access Index | Open CSV dataset (CC BY 4.0) for 60 cities: official published public-transport times/fares and taxi figures, with a source register. September 2026 snapshot; 46 verified journey times, not live estimates. | [Go!](https://mubboo.flights/research/airport-city-access-index) |
 
