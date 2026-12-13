@@ -133,6 +133,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Cork & Curve  | Verified vineyards, tasting rooms, wine bars and cellars across 37 European wine regions with provenance and hours, plus wine festival dates. REST with OpenAPI and a remote MCP server, free, no key. | [Go!](https://corkandcurve.com/agents/) |
 | China Footnotes | Opening hours, tickets, booking and passport notes for sights across China, each with its source and check date. Read-only remote MCP server and JSON API (OpenAPI), free, no key. | [Go!](https://chinafootnotes.com/connect) |
 | Tales of Museums | Official audio-guide languages of major museums in 15 cities, with partial languages, price, device or own-phone format, the museum page each row was read from and the date checked. CSV, CC BY 4.0, no key. | [Go!](https://talesof.app/museums/guides/audio-guide-languages) |
+| Overture Places API | Nearby points of interest from Overture Maps (70M+ places), searched by name, brand or category around a lat/lon, closest first | [Go!](https://api.market/store/ayatskov/apihub) |
 
 ### Itinerary
 
