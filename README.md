@@ -223,6 +223,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | CoworkingView          | Coworking and private office search API (420+ spaces in Europe and the UAE, no key) | [Go!](https://api.coworkingview.com/v1) |
 | Climatch | Monthly climate normals and climate matches across 31,000+ towns (TerraClimate 1991–2020). Read-only REST + MCP, free, no key; not a weather forecast | [Go!](https://climatch.co/agents) |
 | Rush Hour Planner | Free no-auth API for hourly drive-time forecasts and the best departure, for road routes in the US, UK and Canada | [Go!](https://rushhourplanner.com/openapi.json) |
+| AwardClaw | Free no-key API and MCP server for credit card offer history, transfer bonuses since 2016 and points transfer partners | [Go!](https://www.awardclaw.com/mcp) |
 
 ## Contributing
 
