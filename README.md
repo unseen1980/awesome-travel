@@ -223,6 +223,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | CoworkingView          | Coworking and private office search API (420+ spaces in Europe and the UAE, no key) | [Go!](https://api.coworkingview.com/v1) |
 | Climatch | Monthly climate normals and climate matches across 31,000+ towns (TerraClimate 1991–2020). Read-only REST + MCP, free, no key; not a weather forecast | [Go!](https://climatch.co/agents) |
 | Rush Hour Planner | Free no-auth API for hourly drive-time forecasts and the best departure, for road routes in the US, UK and Canada | [Go!](https://rushhourplanner.com/openapi.json) |
+| WoW Train timetable summaries | Open dataset (CSV, CC BY 4.0) summarising the official rail GTFS timetables of Switzerland, Austria, Norway, Sweden, Finland and Spain: first/last train, direct trains per day, fastest and median journey time per station pair, for a weekday, Saturday and Sunday. ~6,200 rows, archived on Zenodo with a DOI, free download, no key | [Go!](https://doi.org/10.5281/zenodo.23827431) |
 
 ## Contributing
 
