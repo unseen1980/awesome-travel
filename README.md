@@ -117,6 +117,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | NomadPoint | Entry type and allowed stay for any passport and destination (39,601 pairs, with source and date checked), plus a Schengen 90/180 day calculator. No key, CORS open, OpenAPI spec. Also a no-auth MCP server. | [Go!](https://github.com/eladkishon/nomadpoint-skills#travel-api-no-key) |
 | Orizn Visa | Visa requirements for 199 passports across 232 destinations, in 15 languages. Each response carries the date the pair was last verified. Free tier. | [Go!](https://visa.orizn.app/visa-api)  |
 | entrycardguide | Official government URLs, fees and field notes for digital arrival cards and declarations, with 53 country guide hubs and versioned public data. Preserve each record's verification status, date and incomplete coverage; code MIT, data CC BY-SA 4.0. | [Go!](https://github.com/onlyoasis/entrycardguide) |
+| VisaPhotos Photo Requirements | Open dataset (CC BY 4.0) of photo rules for 152 passports, visas, e-visas and ID documents in 90 countries: print and pixel size, head height, eye line, background, glasses and file-size limits. Every record links its official source and last-checked date. Free JSON with an OpenAPI spec, no key; CSV on GitHub and Kaggle. | [Go!](https://github.com/developeron29/passport-visa-photo-requirements) |
 
 ### Points of Interest (POIs) Content
 
