@@ -103,6 +103,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | RoadGoat      | Content API for 4.3M cities, towns, countries, & neighborhoods | [Go!](https://www.roadgoat.com/business/cities-api)                |
 | Bucketlist.nl | One published travel or life experience idea per day, with image, theme & destination | [Go!](https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag) |
 | Firecrawl | API for AI agents to search, scrape and interact with the web. Research destinations and get travel pages as Markdown or JSON. Firecrawl Alexandria adds travel sources such as Agoda, Amtrak and U.S. State Department advisories. REST + MCP. | [Go!](https://www.firecrawl.dev/alexandria/categories/travel) |
+| cv.cm | Country reference data for travel apps: plug types with mains voltage and frequency (240 countries and territories), driving side (242) and emergency numbers (225), from Wikidata and checked by hand. REST (OpenAPI 3.1) and a remote MCP server, JSON or CSV, free, no key, CORS open. Data CC0. | [Go!](https://cv.cm/en/api/) |
 
 ### Travel Safety / Country Risk
 
