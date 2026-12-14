@@ -34,6 +34,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | ----------- | ------------------------ | ------------------------------------------------------------- |
 | Flightstats | Flight Data Services API | [Go!](https://developer.flightstats.com/api-docs/airports/v1) |
 | Flare fare snapshot | Open CSV/JSON of observed low fares with route reference prices (CC BY 4.0 for the compilation) | [Go!](https://flareflights.com/fare-snapshot.html) |
+| LYVOTRA Flight Price Index | Open CSV of the cheapest cached round-trip fares per month for 62 routes from TLV, LHR, CDG and JFK, 12 months ahead, refreshed monthly (CC BY 4.0) | [Go!](https://github.com/nivk55/lyvotra-flight-price-index) |
 
 ### Airport services
 
