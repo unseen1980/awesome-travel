@@ -95,6 +95,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Gadventures | Adventure Activities                    | [Go!](https://developers.gadventures.com/docs/index.html) |
 | PredictHQ   | Events API for Travel                   | [Go!](https://www.predicthq.com/events/travel)            |
 | Latino Events | Latin American concert and festival listings: city iCal feeds and a remote MCP server | [Go!](https://events.lat/llms.txt) |
+| Japan Concert Ticketing Dataset | Open MIT JSON/CSV dataset of Japan's 7 live-event ticketing platforms (+81 SMS/card/transfer rules), 2027 festivals & 8 major stadiums/domes (capacities, gate-to-station exit routing; free, no key) | [Go!](https://github.com/sparrowwwwwww/japan-concert-ticketing-guide) |
 
 ### Destinations/Cities/Countries Content
 
