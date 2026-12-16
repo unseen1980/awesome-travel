@@ -138,6 +138,7 @@ A curated list of awesome travel resources to help you build the next travel app
 
 | API    | Description            | Link                                    |
 | ------ | ---------------------- | --------------------------------------- |
+| AlgoTrips | Builds priced multi-city trips: flights, hotels, activities, transfers and a day-by-day plan, with live prices checked again before payment. Remote MCP server (Streamable HTTP); destination facts without sign-in; flight search and trip builds after OAuth sign-in. Booking happens on algotrips.com. | [Go!](https://algotrips.com/ai-assistants) |
 | Stopover (flystopover.com) | Multi-city trip planner: optimize city order and dates using estimated flight/train fares, with external booking links. Remote MCP server, free, no key. | [Go!](https://github.com/abc000cool/stopover-mcp) |
 | TripIt | Travel Information API | [Go!](https://www.tripit.com/developer) |
 
