@@ -140,6 +140,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | ------ | ---------------------- | --------------------------------------- |
 | Stopover (flystopover.com) | Multi-city trip planner: optimize city order and dates using estimated flight/train fares, with external booking links. Remote MCP server, free, no key. | [Go!](https://github.com/abc000cool/stopover-mcp) |
 | TripIt | Travel Information API | [Go!](https://www.tripit.com/developer) |
+| TravelRuter | Free web trip planner with a shared live map, day-by-day itinerary builder, multi-stop route planner, and remote OAuth 2.1 MCP server for Claude and ChatGPT (`/.well-known/mcp.json`). | [Go!](https://travelruter.com) |
 
 ### Tours
 
