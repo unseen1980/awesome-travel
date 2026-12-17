@@ -34,6 +34,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | ----------- | ------------------------ | ------------------------------------------------------------- |
 | Flightstats | Flight Data Services API | [Go!](https://developer.flightstats.com/api-docs/airports/v1) |
 | Flare fare snapshot | Open CSV/JSON of observed low fares with route reference prices (CC BY 4.0 for the compilation) | [Go!](https://flareflights.com/fare-snapshot.html) |
+| UK Airline Cabin Bag Dimensions (2026) | Open JSON/CSV dataset & Python CLI checker (MIT) covering free underseat & overhead dimensions for 9 UK carriers (Ryanair 40x30x20, Wizz Air, easyJet 45x36x20, BA, Jet2, TUI, Virgin, Aer Lingus, Loganair) with official policy links | [Go!](https://github.com/saerda8/uk-airline-cabin-bag-dimensions-2026) |
 
 ### Airport services
 
