@@ -205,6 +205,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | SimBank | Public eSIM plan catalog JSON (190+ destinations), crypto + card checkout | [Go!](https://www.simbank.com/.well-known/esim-catalog.json)     |
 | Inbox eSIM | Public eSIM plan catalog JSON with prices in USD, no key required | [Go!](https://inboxesim.com/feeds/plans.json) |
 | Sim Compared | Travel eSIM, carrier roaming and pocket Wi-Fi prices, checked daily. Remote MCP server (Streamable HTTP), free, no key | [Go!](https://simcompared.com/mcp) |
+| NXTL eSIM MCP | NXTL travel eSIM data rates per network, trip data estimates and eSIM device checks for 180+ countries. Remote MCP server (Streamable HTTP); public lookup tools need no key, account tools use OAuth sign-in | [Go!](https://nxtlsim.com/mcp/) |
 
 ### Other services
 
