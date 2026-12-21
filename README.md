@@ -103,6 +103,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | RoadGoat      | Content API for 4.3M cities, towns, countries, & neighborhoods | [Go!](https://www.roadgoat.com/business/cities-api)                |
 | Bucketlist.nl | One published travel or life experience idea per day, with image, theme & destination | [Go!](https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag) |
 | Firecrawl | API for AI agents to search, scrape and interact with the web. Research destinations and get travel pages as Markdown or JSON. Firecrawl Alexandria adds travel sources such as Agoda, Amtrak and U.S. State Department advisories. REST + MCP. | [Go!](https://www.firecrawl.dev/alexandria/categories/travel) |
+| UnveilMap capital streets | Street length of the urban areas of 11 European capitals: km of public streets, OSM street ways, urban area km², street density and walking-time estimates, measured from OpenStreetMap (Dec 2026) inside Natural Earth urban areas. Method documented, CSV, ODbL (© OpenStreetMap contributors), free, no key. | [Go!](https://unveilmap.com/research/walk-every-street-european-capitals/) |
 
 ### Travel Safety / Country Risk
 
