@@ -205,6 +205,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | SimBank | Public eSIM plan catalog JSON (190+ destinations), crypto + card checkout | [Go!](https://www.simbank.com/.well-known/esim-catalog.json)     |
 | Inbox eSIM | Public eSIM plan catalog JSON with prices in USD, no key required | [Go!](https://inboxesim.com/feeds/plans.json) |
 | Sim Compared | Travel eSIM, carrier roaming and pocket Wi-Fi prices, checked daily. Remote MCP server (Streamable HTTP), free, no key | [Go!](https://simcompared.com/mcp) |
+| SimOwl | Travel eSIM plans and prices for 200+ countries and 10 regions: public REST API (OpenAPI 3.1, no key, CORS) and remote MCP server (Streamable HTTP, no auth) | [Go!](https://simowl.com/ai-assistants) |
 
 ### Other services
 
