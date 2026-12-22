@@ -27,6 +27,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Stopover Planner | Live Google Flights prices (GBP) with booking links: stopover itineraries, country-wide and explore-everywhere search | [Go!](https://rapidapi.com/stopover-labs-stopover-labs-default/api/stopover-planner) |
 | APIbase | Unified flight API for AI agents: Amadeus + Sabre GDS wrapped in MCP. Search, price, status, routes. | [Go!](https://apibase.pro) |
 | AlphaOSINT Google Flights | Unofficial Google Flights scraper returning one-way, round-trip and multi-city prices, airlines, stops and durations as JSON (REST + MCP, paid) | [Go!](https://alphaosint.com/sources/google-flights-api/) |
+| Whentofly | Cheapest flight fares by month, weekend or trip length, with booking links, no key (REST + MCP) | [Go!](https://whentofly.io/free-flight-api) |
 
 ### Flight data
 
