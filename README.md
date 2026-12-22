@@ -34,6 +34,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | ----------- | ------------------------ | ------------------------------------------------------------- |
 | Flightstats | Flight Data Services API | [Go!](https://developer.flightstats.com/api-docs/airports/v1) |
 | Flare fare snapshot | Open CSV/JSON of observed low fares with route reference prices (CC BY 4.0 for the compilation) | [Go!](https://flareflights.com/fare-snapshot.html) |
+| DepartGuru deal feeds | RSS of checked travel deals, mostly flights below the usual price, from Helsinki, Tallinn, Riga, Stockholm, Oslo and Copenhagen, one feed per city in up to 9 languages. Free, no key | [Go!](https://departguru.com/en/feeds/) |
 
 ### Airport services
 
