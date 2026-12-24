@@ -86,6 +86,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | API        | Description                                                                                | Link                         |
 | ---------- | ------------------------------------------------------------------------------------------ | ---------------------------- |
 | CruiseFeed | Structured cruise itinerary, pricing and ship data across cruise lines, ports and regions  | [Go!](https://cruisefeed.io) |
+| CruiseBarMath Open Cruise Index | Open CC0-1.0 JSON/CSV dataset of 2026 cruise beverage package break-even tariffs (10 major fleets) and DIY shore port vs. ship excursion costs (10 ports) | [Go!](https://github.com/DONJELESEIN/cruise-drink-and-port-diy-index-2026) |
 
 ### Events
 
