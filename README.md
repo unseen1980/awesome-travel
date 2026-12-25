@@ -172,6 +172,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Factual       | Location Data                                | [Go!](https://developer.factual.com/docs/places-overview)             |
 | OpenStreetMap | Multiple OSM APIs for Geodata, Mapping, etc. | [Go!](https://wiki.openstreetmap.org/wiki/API)                        |
 | Arcgis        | ArcGIS REST API                              | [Go!](https://developers.arcgis.com/)                                 |
+| Biking Network | Bike route planner: point-to-point routes, loops by distance, climbs, road surface, water and food on the way, GPX/TCX/FIT export. Remote MCP server, free, no key. | [Go!](https://github.com/bikingnetwork/biking-network-mcp) |
 
 ### Free stock photos
 
