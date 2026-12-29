@@ -233,6 +233,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | 100 SIM Price Index | Travel eSIM price per GB for 199 countries and territories, regional medians, one CSV row per country with update date; no key, CC BY 4.0 | [Go!](https://100sim.app/esim-price-index/prices.csv) |
 | Feivora eSIM Travel Tools | Open-source (MIT) JS library + CLI, no key: does a phone model support eSIM (Apple, Google, Samsung rules with source links, region-aware) and how much data a trip needs | [Go!](https://github.com/feivora/esim-travel-tools) |
 | SimOwl | Travel eSIM plans and prices for 200+ countries and 10 regions: public REST API (OpenAPI 3.1, no key, CORS) and remote MCP server (Streamable HTTP, no auth) | [Go!](https://simowl.com/ai-assistants) |
+| NXTL eSIM MCP | NXTL travel eSIM data rates per network, trip data estimates and eSIM device checks for 180+ countries. Remote MCP server (Streamable HTTP); public lookup tools need no key, account tools use OAuth sign-in | [Go!](https://nxtlsim.com/mcp/) |
 
 ### Other services
 
