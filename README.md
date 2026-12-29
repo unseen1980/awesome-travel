@@ -151,6 +151,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | SeamTrip | Door-to-door trip planning for 17 Asian countries (Thailand to Japan): places and nights, stays by area, every bus, train and ferry between stops with typical times and prices, a connection check after landing, and booking links. Remote MCP server (Streamable HTTP), read-only, free, no key. | [Go!](https://seamtrip.com/mcp) |
 | Stopover (flystopover.com) | Multi-city trip planner: optimize city order and dates using estimated flight/train fares, with external booking links. Remote MCP server, free, no key. | [Go!](https://github.com/abc000cool/stopover-mcp) |
 | TripIt | Travel Information API | [Go!](https://www.tripit.com/developer) |
+| where-to-stay | Open-source agent skill (Claude Code / Claude.ai) that compares shortlisted hotels by public-transit minutes to each stop on an itinerary, reviews and price; builds one HTML report from a documented trip.json. Free, no key, MIT | [Go!](https://github.com/Cupid0320/where-to-stay) |
 
 ### Tours
 
