@@ -147,6 +147,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | China Footnotes | Opening hours, tickets, booking and passport notes for sights across China, each with its source and check date. Read-only remote MCP server and JSON API (OpenAPI), free, no key. | [Go!](https://chinafootnotes.com/connect) |
 | Tales of Museums | Official audio-guide languages of major museums in 15 cities, with partial languages, price, device or own-phone format, the museum page each row was read from and the date checked. CSV, CC BY 4.0, no key. | [Go!](https://talesof.app/museums/guides/audio-guide-languages) |
 | Turkey Travel Places | 145 places in Turkey with coordinates; opening hours for 50 museums and ancient sites, with ticket prices where listed, source page and check date. CSV and JSON, CC BY 4.0, no key. | [Go!](https://github.com/Small-Voyage/turkey-travel-places) |
+| My Dream Peaks | Mountains, passes, huts, via ferratas, treks and canyons with routes, access, seasons and sources. REST with OpenAPI and a remote MCP server; free account and key, non-commercial. | [Go!](https://mydreampeaks.com/docs/api/) |
 
 ### Itinerary
 
