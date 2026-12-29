@@ -45,6 +45,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | WhatFliesWhere | Free embeddable map and list of an airport's nonstop routes, with airlines and days flown | [Go!](https://whatflieswhere.com/embed/jfk) |
 | Mubboo Airport-to-City-Centre Access Index | Open CSV dataset (CC BY 4.0) for 60 cities: official published public-transport times/fares and taxi figures, with a source register. September 2026 snapshot; 46 verified journey times, not live estimates. | [Go!](https://mubboo.flights/research/airport-city-access-index) |
 
+| AirHub Open Data | Open JSON dataset (CC BY 4.0) for 30 airports: 347 ground-transfer options with fares, journey times, first/last departures, official free Wi-Fi SSIDs and 377 official source links; plus a zero-dependency embeddable transfer-cost widget (MIT). Checked 2026-12-22 and 2026-12-25; free, no key. | [Go!](https://github.com/hmmh180909-netizen/airhub-open-data) |
 ### Hotels / Rentals
 
 | API         | Description                    | Link                                                  |
