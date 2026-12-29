@@ -40,6 +40,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | API    | Description    | Link                                       |
 | ------ | -------------- | ------------------------------------------ |
 | FlySFO | FlySFO.com API | [Go!](https://developers.flysfo.com/index) |
+| Transferise | Private airport-to-hotel transfers: location search, live vehicle quotes and booking (REST API + remote Streamable HTTP MCP). REST API key required; free sandbox, no setup or monthly fees. AI assistant access is free; booked transfers are paid. | [Developer API](https://transferise.com/developers) - [MCP Setup](https://github.com/airportransferise/transferise-mcp) |
 | WhatFliesWhere | Free embeddable map and list of an airport's nonstop routes, with airlines and days flown | [Go!](https://whatflieswhere.com/embed/jfk) |
 | Mubboo Airport-to-City-Centre Access Index | Open CSV dataset (CC BY 4.0) for 60 cities: official published public-transport times/fares and taxi figures, with a source register. September 2026 snapshot; 46 verified journey times, not live estimates. | [Go!](https://mubboo.flights/research/airport-city-access-index) |
 
@@ -223,7 +224,6 @@ A curated list of awesome travel resources to help you build the next travel app
 | CoworkingView          | Coworking and private office search API (420+ spaces in Europe and the UAE, no key) | [Go!](https://api.coworkingview.com/v1) |
 | Climatch | Monthly climate normals and climate matches across 31,000+ towns (TerraClimate 1991–2020). Read-only REST + MCP, free, no key; not a weather forecast | [Go!](https://climatch.co/agents) |
 | Rush Hour Planner | Free no-auth API for hourly drive-time forecasts and the best departure, for road routes in the US, UK and Canada | [Go!](https://rushhourplanner.com/openapi.json) |
-- [Transferise](https://transferise.com/) - International airport transfer and ground transportation platform offering live pricing, private transfers, multilingual direct booking and an official MCP integration.
 
 ## Contributing
 
