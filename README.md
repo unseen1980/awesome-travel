@@ -44,6 +44,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | DepartGuru deal feeds | RSS of checked travel deals, mostly flights below the usual price, from Helsinki, Tallinn, Riga, Stockholm, Oslo and Copenhagen, one feed per city in up to 9 languages. Free, no key | [Go!](https://departguru.com/en/feeds/) |
 | UK Airline Cabin Bag Dimensions (2026) | Open JSON/CSV dataset & Python CLI checker (MIT) covering free underseat & overhead dimensions for 9 UK carriers (Ryanair 40x30x20, Wizz Air, easyJet 45x36x20, BA, Jet2, TUI, Virgin, Aer Lingus, Loganair) with official policy links | [Go!](https://github.com/saerda8/uk-airline-cabin-bag-dimensions-2026) |
 | LYVOTRA Flight Price Index | Open CSV of the cheapest cached round-trip fares per month for 62 routes from TLV, LHR, CDG and JFK, 12 months ahead, refreshed monthly (CC BY 4.0) | [Go!](https://github.com/nivk55/lyvotra-flight-price-index) |
+| Google Flights (unofficial, Apify) | Prices and itineraries scraped from Google Flights; paid per result | [Go!](https://apify.com/cprussin/google-flights-prices) |
 
 ### Airport services
 
