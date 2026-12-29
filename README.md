@@ -128,6 +128,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Orizn Visa | Visa requirements for 199 passports across 232 destinations, in 15 languages. Each response carries the date the pair was last verified. Free tier. | [Go!](https://visa.orizn.app/visa-api)  |
 | entrycardguide | Official government URLs, fees and field notes for digital arrival cards and declarations, with 53 country guide hubs and versioned public data. Preserve each record's verification status, date and incomplete coverage; code MIT, data CC BY-SA 4.0. | [Go!](https://github.com/onlyoasis/entrycardguide) |
 | Passport Visa Photo Studio | Passport, visa and ID photo size, background and head-height rules for 20 countries or regions (24 records), each with its official source and review date. Static JSON and CSV, no key, CORS open, OpenAPI spec. Data CC BY 4.0. | [Go!](https://passportvisaphotostudio.com/api-docs) |
+| Thailand Visa Calendar | Zero-dependency Thailand visa-free stay calculator (inclusive civil dates & rolling 90/180-day window) and 78-passport open JSON dataset in ES modules & TypeScript. No key required, client-side/Node 18+, MIT license. | [Go!](https://github.com/ThaiVisa/thailand-visa-calendar) |
 
 ### Points of Interest (POIs) Content
 
