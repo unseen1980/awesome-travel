@@ -283,16 +283,14 @@ A curated list of awesome travel resources to help you build the next travel app
 | AwardClaw | Free no-key API and MCP server for credit card offer history, transfer bonuses since 2016 and points transfer partners | [Go!](https://www.awardclaw.com/mcp) |
 
 ## Contributing
-
 With submission volume increasing, we prioritize resources that help developers build travel apps:
-
 - Submit a working, documented API, SDK, MCP integration, embeddable widget, or reusable dataset—not just a consumer travel website.
 - Explain the developer use case and include documentation, a working example, access requirements, pricing or free-tier limits, and maintenance or data-freshness information.
 - For datasets, document provenance, licensing, attribution and reuse restrictions. Source-check dates are not guarantees of current availability or legal eligibility.
 - Disclose your affiliation and any commercial or affiliate interests. Use canonical links without referral or tracking parameters.
 - Check for existing entries and open pull requests, use the appropriate section, and preserve the three-column table format.
-
 Submissions are reviewed for relevance, accuracy, usability and maintenance. AI assistance or low popularity alone is not a reason for rejection. We may request improvements or close unsuitable or duplicate submissions; improved resubmissions are welcome.
+| Atlassio | Free embeddable Schengen 90/180-day calculator for travel sites. One-line HTML widget with visible attribution; usage terms (https://atlassio.co.uk/terms). | Go! (https://atlassio.co.uk/embed) |
 
 ## Star History
 
