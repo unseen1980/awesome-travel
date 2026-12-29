@@ -74,6 +74,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | LuxAtolls | Every Maldives resort on LuxAtolls with its starting price, transfer and its cost, meal plans, house-reef rating and who it suits, plus resort menus, atoll guides and flights to Malé. Remote MCP server, free, no key. | [Go!](https://luxatolls.com/mcp/) |
 | Scrapia | Airbnb and Google Maps data as JSON: up to 18 Airbnb listings per request (title, type, total and nightly price, rating, reviews, bedrooms, coordinates, URL) and 20 Google Maps places per request. REST, API key, free tier 100 requests/month | [Go!](https://scrapia.tech/airbnb-api) |
 | Boutiqo open hotel data | What 2,036 small hotels in 60 European cities say on their own websites: parking, breakfast and dog fees, lifts, wheelchair rooms, pools. CSV files (CC BY 4.0, December 2026 snapshot, source page and read date per answer), plus a free remote MCP server for the live version, no key. | [Go!](https://github.com/founden-bot/small-hotels-europe-open-data) |
+| Points & Stays | Verified travel fine-print CC BY 4.0 datasets (Q1 2027 resort rates, award resort-fee waivers, Mexico/Caribbean mandatory tourist taxes, airline bag/delay rules & live points transfer bonuses) with OpenAPI 3.1 and a keyless read-only remote MCP server (`https://pointsandstays-mcp.team-f86.workers.dev/mcp`) | [Go!](https://pointsandstays.com/data/) |
 
 ### Car rentals
 
