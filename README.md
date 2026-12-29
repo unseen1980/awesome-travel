@@ -258,6 +258,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | NXTL eSIM MCP | NXTL travel eSIM data rates per network, trip data estimates and eSIM device checks for 180+ countries. Remote MCP server (Streamable HTTP); public lookup tools need no key, account tools use OAuth sign-in | [Go!](https://nxtlsim.com/mcp/) |
 | GlobalPass eSIM | Travel eSIM plans for 193 countries and 15 regional passes: live prices in PLN, EUR or USD, multi-country trip planning, phone compatibility check. Remote MCP server (Streamable HTTP), read-only, free, no key; in the official MCP Registry as `pl.globalpass/esim` | [Go!](https://globalpass.pl/en/assistants) |
 | eSIM SOS | Public travel eSIM price feed (JSON and CSV, USD and RUB, 198+ countries and regions, no key, CC BY 4.0) and MCP server | [Go!](https://esimsos.net/feeds/esim-prices.json) |
+| InternationalCall.co | Public dialing-rules API, live per-minute international calling rates (200+ destinations), and verified overseas bank/airline/agency hotlines; free no-key Remote MCP server (Streamable HTTP) | [Go!](https://internationalcall.co/docs/api) |
 
 ### Other services
 
