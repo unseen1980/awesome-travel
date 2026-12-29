@@ -177,6 +177,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Factual       | Location Data                                | [Go!](https://developer.factual.com/docs/places-overview)             |
 | OpenStreetMap | Multiple OSM APIs for Geodata, Mapping, etc. | [Go!](https://wiki.openstreetmap.org/wiki/API)                        |
 | Arcgis        | ArcGIS REST API                              | [Go!](https://developers.arcgis.com/)                                 |
+| RecapMyTrips | Turns a list of trips into an animated travel map video, opened by a link. Remote MCP server, free, no key. | [Go!](https://recapmytrips.com/mcp) |
 
 ### Free stock photos
 
