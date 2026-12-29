@@ -252,6 +252,8 @@ A curated list of awesome travel resources to help you build the next travel app
 | Rush Hour Planner | Free no-auth API for hourly drive-time forecasts and the best departure, for road routes in the US, UK and Canada | [Go!](https://rushhourplanner.com/openapi.json) |
 | Tip Split MCP | Keyless read-only MCP tool `tip_split` on `https://mcp.coldwa.st/mcp`: restaurant tip, total and per-person share when travelers split a bill, tip on the pre-tax amount, round-up per person, reverse tip percent from a paid total | [Go!](https://z-ax.com/tipsplit/#ai-agent) |
 | TravelKit.dev | Open-source travel developer hub: 9 keyless stateful travel API mock sandboxes (Expedia Rapid, Duffel, Hotelbeds, Booking.com, GetYourGuide, Apaleo, Airwallex, Rail Europe, Avis Budget — independent synthetic test doubles), remote/stdio MCP servers (18 read-only tools: airports, ACRISS/IATA codes, EU261/UK261/US DOT/SHY-YOLCU passenger rights, .ics export, 545-record travel API/MCP catalog), 50 MIT agent skills, and 24 CC BY 4.0 reference datasets. Free, no API key required | [Go!](https://travelkit.dev) |
+| pickthetrain | Free JSON API and remote MCP server, no key: direct cross-border train routes in Europe with times, days of running and operators, from official GTFS timetables refreshed every Monday; every source file and licence listed. Made by us (Goldcote Ltd). | [Go!](https://pickthetrain.com/intents.md) |
+| pickthebus | Free JSON API and remote MCP server, no key: direct cross-border bus routes with times and companies, from operators' open GTFS and national timetables refreshed every Monday; every source file and licence listed. Made by us (Goldcote Ltd). | [Go!](https://pickthebus.com/intents.md) |
 
 ## Contributing
 
