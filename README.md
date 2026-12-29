@@ -42,6 +42,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Flare fare snapshot | Open CSV/JSON of observed low fares with route reference prices (CC BY 4.0 for the compilation) | [Go!](https://flareflights.com/fare-snapshot.html) |
 | MileArc Flight Distance API | Free, no-key CORS JSON API and remote MCP server for WGS-84 Vincenty great-circle distance (mi/km/nm), initial bearing, block time, and EU261/UK261 distance bands across 4,080 OurAirports scheduled airports (MIT geodesic lib & 72-route CSV benchmark) | [Go!](https://flightmilecalculator.com/api/) |
 | DepartGuru deal feeds | RSS of checked travel deals, mostly flights below the usual price, from Helsinki, Tallinn, Riga, Stockholm, Oslo and Copenhagen, one feed per city in up to 9 languages. Free, no key | [Go!](https://departguru.com/en/feeds/) |
+| UK Airline Cabin Bag Dimensions (2026) | Open JSON/CSV dataset & Python CLI checker (MIT) covering free underseat & overhead dimensions for 9 UK carriers (Ryanair 40x30x20, Wizz Air, easyJet 45x36x20, BA, Jet2, TUI, Virgin, Aer Lingus, Loganair) with official policy links | [Go!](https://github.com/saerda8/uk-airline-cabin-bag-dimensions-2026) |
 
 ### Airport services
 
