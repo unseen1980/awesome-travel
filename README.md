@@ -80,6 +80,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | ClearCaption Google Hotels | Google Hotels prices for your dates: nightly and total price, rating, the price on each booking site, price calendar and reviews as JSON (REST + MCP, paid per hotel) | [Go!](https://apify.com/clearcaption/google-hotels-scraper) |
 | Hotels and Pets | Pet friendly US hotels with each pet policy read into fee, weight limit, pets per room and cat rule (about 2,200 hotels, 120 towns). Remote MCP server, free, no key. | [Go!](https://www.hotelsandpets.com/mcp/) |
 | Vacation Rental Protocol | Open CC0 standard by Rouiada Abbas: verify a vacation rental stay offer signed by the host's own domain (Ed25519 keys at /.well-known); open test vectors and a zero-dependency verifier on npm. No API key, no registration | [Go!](https://vacationrentalprotocol.com) |
+| Soho Houses Map Dataset | Open dataset of all 58 Soho House locations (WGS84 GeoJSON & CSV), 2026 membership prices, 28 bedroom rules, 49 private clubs, and nearest non-member hotels. Keyless GeoJSON/CSV, CC BY 4.0 | [Go!](https://github.com/founden-bot/soho-houses-locations) |
 
 ### Car rentals
 
