@@ -56,6 +56,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Türkiye Vibe Antalya Facts | Open JSON dataset & documented factual register (CC BY 4.0): primary-sourced Antalya Airport (AYT) transit, Antalyakart, taxi, museum & entry-rule facts ([llms-full.txt](https://turkiyevibe.com/llms-full.txt)) | [Go!](https://turkiyevibe.com/antalya-facts.json) |
 
 | AirHub Open Data | Open JSON dataset (CC BY 4.0) for 30 airports: 347 ground-transfer options with fares, journey times, first/last departures, official free Wi-Fi SSIDs and 377 official source links; plus a zero-dependency embeddable transfer-cost widget (MIT). Checked 2026-12-22 and 2026-12-25; free, no key. | [Go!](https://github.com/hmmh180909-netizen/airhub-open-data) |
+
 ### Hotels / Rentals
 
 | API         | Description                    | Link                                                  |
