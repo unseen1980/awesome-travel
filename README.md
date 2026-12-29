@@ -79,6 +79,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Points & Stays | Verified travel fine-print CC BY 4.0 datasets (Q1 2027 resort rates, award resort-fee waivers, Mexico/Caribbean mandatory tourist taxes, airline bag/delay rules & live points transfer bonuses) with OpenAPI 3.1 and a keyless read-only remote MCP server (`https://pointsandstays-mcp.team-f86.workers.dev/mcp`) | [Go!](https://pointsandstays.com/data/) |
 | ClearCaption Google Hotels | Google Hotels prices for your dates: nightly and total price, rating, the price on each booking site, price calendar and reviews as JSON (REST + MCP, paid per hotel) | [Go!](https://apify.com/clearcaption/google-hotels-scraper) |
 | Hotels and Pets | Pet friendly US hotels with each pet policy read into fee, weight limit, pets per room and cat rule (about 2,200 hotels, 120 towns). Remote MCP server, free, no key. | [Go!](https://www.hotelsandpets.com/mcp/) |
+| Vacation Rental Protocol | Open CC0 standard by Rouiada Abbas: verify a vacation rental stay offer signed by the host's own domain (Ed25519 keys at /.well-known); open test vectors and a zero-dependency verifier on npm. No API key, no registration | [Go!](https://vacationrentalprotocol.com) |
 
 ### Car rentals
 
