@@ -264,6 +264,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | pickthetrain | Free JSON API and remote MCP server, no key: direct cross-border train routes in Europe with times, days of running and operators, from official GTFS timetables refreshed every Monday; every source file and licence listed. Made by us (Goldcote Ltd). | [Go!](https://pickthetrain.com/intents.md) |
 | pickthebus | Free JSON API and remote MCP server, no key: direct cross-border bus routes with times and companies, from operators' open GTFS and national timetables refreshed every Monday; every source file and licence listed. Made by us (Goldcote Ltd). | [Go!](https://pickthebus.com/intents.md) |
 | WoW Train timetable summaries | Open dataset (CSV, CC BY 4.0) summarising the official rail GTFS timetables of Switzerland, Austria, Norway, Sweden, Finland and Spain: first/last train, direct trains per day, fastest and median journey time per station pair, for a weekday, Saturday and Sunday. ~6,200 rows, archived on Zenodo with a DOI, free download, no key | [Go!](https://doi.org/10.5281/zenodo.23827431) |
+| AwardClaw | Free no-key API and MCP server for credit card offer history, transfer bonuses since 2016 and points transfer partners | [Go!](https://www.awardclaw.com/mcp) |
 
 ## Contributing
 
