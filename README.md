@@ -34,6 +34,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | ----------- | ------------------------ | ------------------------------------------------------------- |
 | Flightstats | Flight Data Services API | [Go!](https://developer.flightstats.com/api-docs/airports/v1) |
 | Flare fare snapshot | Open CSV/JSON of observed low fares with route reference prices (CC BY 4.0 for the compilation) | [Go!](https://flareflights.com/fare-snapshot.html) |
+| MileArc Flight Distance API | Free, no-key CORS JSON API and remote MCP server for WGS-84 Vincenty great-circle distance (mi/km/nm), initial bearing, block time, and EU261/UK261 distance bands across 4,080 OurAirports scheduled airports (MIT geodesic lib & 72-route CSV benchmark) | [Go!](https://flightmilecalculator.com/api/) |
 
 ### Airport services
 
