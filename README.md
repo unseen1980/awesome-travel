@@ -8,6 +8,8 @@
 
 A curated list of awesome travel resources to help you build the next travel app.
 
+**Star [the repository](https://github.com/unseen1980/awesome-travel) before submitting a pull request.** Stars do not guarantee acceptance, but helps!
+
 ### Flights
 
 | API            | Description                      | Link                                                                                            |
@@ -225,8 +227,6 @@ A curated list of awesome travel resources to help you build the next travel app
 | Rush Hour Planner | Free no-auth API for hourly drive-time forecasts and the best departure, for road routes in the US, UK and Canada | [Go!](https://rushhourplanner.com/openapi.json) |
 
 ## Contributing
-
-**Star [this repository](https://github.com/unseen1980/awesome-travel) before submitting a pull request.** Stars do not guarantee acceptance.
 
 With submission volume increasing, we prioritize resources that help developers build travel apps:
 
