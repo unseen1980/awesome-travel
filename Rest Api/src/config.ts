@@ -1,3 +1,4 @@
+const parsedPort = Number(process.env.PORT);
 export default {
-  port: 3000
+  port: Number.isInteger(parsedPort) && parsedPort > 0 ? parsedPort : 3000,
 };
