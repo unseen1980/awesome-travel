@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Awesome Travel — Find the API to build your next travel app</title>
+  <meta name="description" content="A searchable, interactive index of 170+ travel APIs, datasets and tools to help you build the next travel app.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">✈ awesome-travel</p>
+      <h1>Find the API to build<br>your next travel app</h1>
+      <p class="lede">A curated, searchable index of travel APIs, datasets and tools — flights, hotels, maps, visas and more. Search, filter, bookmark, and try the data right here.</p>
+      <div class="hero-stats" id="heroStats"></div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#explorer">Explore the list ↓</a>
+        <a class="btn btn-ghost" href="#builder">Build my app</a>
+        <button class="btn btn-ghost" id="themeToggle" type="button">🌙 Dark mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Explorer -->
+    <section id="explorer" class="section">
+      <h2>Explorer</h2>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="🔎 Search name or description… (e.g. “visa”, “flight prices”, “map”)" aria-label="Search">
+        <select id="sort" aria-label="Sort">
+          <option value="name">Sort: name A–Z</option>
+          <option value="section">Sort: category</option>
+        </select>
+      </div>
+      <div class="chips" id="sectionChips"></div>
+      <div class="chips" id="tagChips"></div>
+      <p class="count" id="resultCount"></p>
+      <div class="grid" id="results"></div>
+      <p class="empty" id="empty" hidden>No matches — try a different search or clear a filter.</p>
+    </section>
+
+    <!-- Recipe builder -->
+    <section id="builder" class="section">
+      <h2>Build a travel app</h2>
+      <p class="section-lede">Pick what you're building and we'll assemble a stack from this list — each pick shows why it fits and a ready-to-use snippet.</p>
+      <div id="wizard"></div>
+    </section>
+
+    <!-- Data playground -->
+    <section id="playground" class="section">
+      <h2>Data playground</h2>
+      <p class="section-lede">The raw data bundled with this repo — try it live. Airport &amp; airline data are the same datasets behind the <a href="https://github.com/unseen1980/awesome-travel/tree/master/Rest%20Api">Rest Api</a>.</p>
+      <div class="tabs" id="playTabs"></div>
+      <div class="play" id="playPanel"></div>
+    </section>
+
+    <section id="contribute" class="section contribute">
+      <h2>Add your resource</h2>
+      <p>Found an API, dataset or tool developers would love? Submissions are reviewed for relevance, docs and a working example.</p>
+      <a class="btn btn-primary" href="https://github.com/unseen1980/awesome-travel#contributing">Contributing guidelines →</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>awesome-travel · MIT licensed · <a href="https://github.com/unseen1980/awesome-travel">GitHub repository</a> · Data: Airports / Airlines / Aircrafts / Routes / Countries</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1722 @@
+[
+ {
+  "name": "Skyscanner",
+  "description": "Skyscanner for Business",
+  "url": "https://developers.skyscanner.net/docs/intro",
+  "section": "Flights",
+  "tags": []
+ },
+ {
+  "name": "Sabre",
+  "description": "Sabre® Dev Studio",
+  "url": "https://developer.sabre.com/product-catalog",
+  "section": "Flights",
+  "tags": []
+ },
+ {
+  "name": "Galileo",
+  "description": "Travelopro Galileo GDS API",
+  "url": "https://www.travelopro.com/galileo-gds-api-integration.php",
+  "section": "Flights",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Amadeus",
+  "description": "Amadeus Travel APIs",
+  "url": "https://developers.amadeus.com",
+  "section": "Flights",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Rome2rio",
+  "description": "Rome2rio API partner program",
+  "url": "https://www.rome2rio.com/documentation/",
+  "section": "Flights",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Travelfusion",
+  "description": "Travelfusion search and book api",
+  "url": "https://xmldocs.travelfusion.com/travelfusion-direct-connect-xml-api/search-and-book-api",
+  "section": "Flights",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Ebookers",
+  "description": "Ebookers API",
+  "url": "https://www.ebookers.com/p/network-affiliate",
+  "section": "Flights",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Allmyles",
+  "description": "Allmyles Flights API",
+  "url": "https://docs.allmyles.com/",
+  "section": "Flights",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Trawex",
+  "description": "Trawex Universal Flight API",
+  "url": "https://www.trawex.com/flight-api.php",
+  "section": "Flights",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "ADS-B Exchange",
+  "description": "ADS-B Exchange API",
+  "url": "https://www.adsbexchange.com/data/",
+  "section": "Flights",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Aviation Edge",
+  "description": "Global Database and API",
+  "url": "https://aviation-edge.com/",
+  "section": "Flights",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Ignav",
+  "description": "Live flight prices and booking links for AI agents and travel apps",
+  "url": "https://ignav.com",
+  "section": "Flights",
+  "tags": []
+ },
+ {
+  "name": "Stopover Planner",
+  "description": "Live Google Flights prices (GBP) with booking links: stopover itineraries, country-wide and explore-everywhere search",
+  "url": "https://rapidapi.com/stopover-labs-stopover-labs-default/api/stopover-planner",
+  "section": "Flights",
+  "tags": []
+ },
+ {
+  "name": "APIbase",
+  "description": "Unified flight API for AI agents: Amadeus + Sabre GDS wrapped in MCP. Search, price, status, routes.",
+  "url": "https://apibase.pro",
+  "section": "Flights",
+  "tags": [
+   "mcp",
+   "api"
+  ]
+ },
+ {
+  "name": "AlphaOSINT Google Flights",
+  "description": "Unofficial Google Flights scraper returning one-way, round-trip and multi-city prices, airlines, stops and durations as JSON (REST + MCP, paid)",
+  "url": "https://alphaosint.com/sources/google-flights-api/",
+  "section": "Flights",
+  "tags": [
+   "paid",
+   "mcp",
+   "rest"
+  ]
+ },
+ {
+  "name": "Whentofly",
+  "description": "Cheapest flight fares by month, weekend or trip length, with booking links, no key (REST + MCP)",
+  "url": "https://whentofly.io/free-flight-api",
+  "section": "Flights",
+  "tags": [
+   "no-key",
+   "mcp",
+   "rest"
+  ]
+ },
+ {
+  "name": "ScrapingRabbit Google Flights",
+  "description": "Unofficial Google Flights API returning one-way and round-trip fares, airlines, times, stops and CO2 estimates as JSON (REST, 1,000 free credits, then paid)",
+  "url": "https://scrapingrabbit.com/apis/google-flights-search",
+  "section": "Flights",
+  "tags": [
+   "free",
+   "paid",
+   "rest",
+   "api"
+  ]
+ },
+ {
+  "name": "Ktemia",
+  "description": "Live flight, hotel and car rental prices from 100+ airlines and booking sites, with each seller's booking link. Free tier",
+  "url": "https://www.ktemia.com/docs/api/",
+  "section": "Flights",
+  "tags": [
+   "free"
+  ]
+ },
+ {
+  "name": "Bowmark",
+  "description": "Live flight fares from travel sites for AI agents over MCP or REST. Search only, no ticketing. First 300 runs free, then pay per run",
+  "url": "https://bowmark.ai",
+  "section": "Flights",
+  "tags": [
+   "free",
+   "mcp",
+   "rest"
+  ]
+ },
+ {
+  "name": "Flightstats",
+  "description": "Flight Data Services API",
+  "url": "https://developer.flightstats.com/api-docs/airports/v1",
+  "section": "Flight data",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "SkyLink API",
+  "description": "ADS-B positions, flight status, METAR/TAF weather, NOTAMs and airport data in one versioned API",
+  "url": "https://skylinkapi.com/docs/",
+  "section": "Flight data",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Flare fare snapshot",
+  "description": "Open CSV/JSON of observed low fares with route reference prices (CC BY 4.0 for the compilation)",
+  "url": "https://flareflights.com/fare-snapshot.html",
+  "section": "Flight data",
+  "tags": [
+   "dataset"
+  ]
+ },
+ {
+  "name": "MileArc Flight Distance API",
+  "description": "Free, no-key CORS JSON API and remote MCP server for WGS-84 Vincenty great-circle distance (mi/km/nm), initial bearing, block time, and EU261/UK261 distance bands across 4,080 OurAirports scheduled airports (MIT geodesic lib & 72-route CSV benchmark)",
+  "url": "https://flightmilecalculator.com/api/",
+  "section": "Flight data",
+  "tags": [
+   "free",
+   "mcp",
+   "dataset",
+   "api"
+  ]
+ },
+ {
+  "name": "DepartGuru deal feeds",
+  "description": "RSS of checked travel deals, mostly flights below the usual price, from Helsinki, Tallinn, Riga, Stockholm, Oslo and Copenhagen, one feed per city in up to 9 languages. Free, no key",
+  "url": "https://departguru.com/en/feeds/",
+  "section": "Flight data",
+  "tags": [
+   "free",
+   "no-key"
+  ]
+ },
+ {
+  "name": "UK Airline Cabin Bag Dimensions (2026)",
+  "description": "Open JSON/CSV dataset & Python CLI checker (MIT) covering free underseat & overhead dimensions for 9 UK carriers (Ryanair 40x30x20, Wizz Air, easyJet 45x36x20, BA, Jet2, TUI, Virgin, Aer Lingus, Loganair) with official policy links",
+  "url": "https://github.com/saerda8/uk-airline-cabin-bag-dimensions-2026",
+  "section": "Flight data",
+  "tags": [
+   "free",
+   "dataset"
+  ]
+ },
+ {
+  "name": "LYVOTRA Flight Price Index",
+  "description": "Open CSV of the cheapest cached round-trip fares per month for 62 routes from TLV, LHR, CDG and JFK, 12 months ahead, refreshed monthly (CC BY 4.0)",
+  "url": "https://github.com/nivk55/lyvotra-flight-price-index",
+  "section": "Flight data",
+  "tags": [
+   "dataset"
+  ]
+ },
+ {
+  "name": "Google Flights (unofficial, Apify)",
+  "description": "Prices and itineraries scraped from Google Flights; paid per result",
+  "url": "https://apify.com/cprussin/google-flights-prices",
+  "section": "Flight data",
+  "tags": [
+   "paid"
+  ]
+ },
+ {
+  "name": "FlySFO",
+  "description": "FlySFO.com API",
+  "url": "https://developers.flysfo.com/index",
+  "section": "Airport services",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "WhatFliesWhere",
+  "description": "Free embeddable map and list of an airport's nonstop routes, with airlines and days flown",
+  "url": "https://whatflieswhere.com/embed/jfk",
+  "section": "Airport services",
+  "tags": [
+   "free",
+   "embeddable"
+  ]
+ },
+ {
+  "name": "Mubboo Airport-to-City-Centre Access Index",
+  "description": "Open CSV dataset (CC BY 4.0) for 60 cities: official published public-transport times/fares and taxi figures, with a source register. September 2026 snapshot; 46 verified journey times, not live estimates.",
+  "url": "https://mubboo.flights/research/airport-city-access-index",
+  "section": "Airport services",
+  "tags": [
+   "dataset"
+  ]
+ },
+ {
+  "name": "Türkiye Vibe Antalya Facts",
+  "description": "Open JSON dataset & documented factual register (CC BY 4.0): primary-sourced Antalya Airport (AYT) transit, Antalyakart, taxi, museum & entry-rule facts ([llms-full.txt](https://turkiyevibe.com/llms-full.txt))",
+  "url": "https://turkiyevibe.com/antalya-facts.json",
+  "section": "Airport services",
+  "tags": [
+   "dataset"
+  ]
+ },
+ {
+  "name": "AirHub Open Data",
+  "description": "Open JSON dataset (CC BY 4.0) for 30 airports: 347 ground-transfer options with fares, journey times, first/last departures, official free Wi-Fi SSIDs and 377 official source links; plus a zero-dependency embeddable transfer-cost widget (MIT). Checked 2026-12-22 and 2026-12-25; free, no key.",
+  "url": "https://github.com/hmmh180909-netizen/airhub-open-data",
+  "section": "Airport services",
+  "tags": [
+   "free",
+   "no-key",
+   "dataset",
+   "embeddable"
+  ]
+ },
+ {
+  "name": "LocalExchangeRates Airport FX & Cash Rates API",
+  "description": "Open CSV/JSON dataset (CC BY 4.0) ranking airport currency kiosk markups across 30 major international hubs plus a free, keyless CORS JSON API for live street-level cash exchange rates in 322 cities and 34 airport guides ([llms.txt](https://localexchangerates.com/llms.txt))",
+  "url": "https://localexchangerates.com/developers/",
+  "section": "Airport services",
+  "tags": [
+   "free",
+   "dataset",
+   "api"
+  ]
+ },
+ {
+  "name": "EAN",
+  "description": "Expedia Affiliate Network",
+  "url": "https://developer.expediapartnersolutions.com/",
+  "section": "Hotels / Rentals",
+  "tags": []
+ },
+ {
+  "name": "Hotels.com",
+  "description": "Hotels.com API",
+  "url": "https://rapidapi.com/apidojo/api/hotels4",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Tripadvisor",
+  "description": "Tripadvisor Content API",
+  "url": "https://developer-tripadvisor.com/content-api/",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Stay22",
+  "description": "Hotels Close to Events API",
+  "url": "https://www.stay22.com/docs",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Zumata",
+  "description": "Multi-Source Hotel Booking API",
+  "url": "https://zumata.com",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Allmyles",
+  "description": "Allmyles Hotels API",
+  "url": "https://docs.allmyles.com/",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Airbnb",
+  "description": "Airbnb API",
+  "url": "https://www.airbnb.co.uk/partner",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Booking.com",
+  "description": "Booking.com API",
+  "url": "https://developers.booking.com/api",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "StayingAPI",
+  "description": "Airbnb, Booking.com, Vrbo & Google Hotels listing, pricing & availability data (REST + MCP)",
+  "url": "https://stayingapi.com",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "mcp",
+   "rest"
+  ]
+ },
+ {
+  "name": "Kurtaxe",
+  "description": "German tourist tax (Kurtaxe) rates by municipality, each quoted from the municipal statute, with a stay calculator. Keyless JSON, CC BY 4.0",
+  "url": "https://keyset.cloud/kurtaxe/api/",
+  "section": "Hotels / Rentals",
+  "tags": []
+ },
+ {
+  "name": "Perceptlayer",
+  "description": "Search and listing data from Airbnb, Booking.com, Vrbo, Expedia, Agoda, Hostelworld, Google Hotels and 19 more travel sites as JSON, one API key (REST + MCP)",
+  "url": "https://perceptlayer.com/verticals/travel",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "mcp",
+   "rest",
+   "api"
+  ]
+ },
+ {
+  "name": "Irmu",
+  "description": "Booking.com search: properties from the first results page as JSON rows, plus general web scraping, screenshots and ChatGPT answers (REST + MCP, free tier)",
+  "url": "https://irmu.com",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "free",
+   "mcp",
+   "rest",
+   "api"
+  ]
+ },
+ {
+  "name": "Tapline",
+  "description": "Airbnb and Expedia hotel and flight data as structured JSON over REST, plus remote MCP server, 100 free credits",
+  "url": "https://tapline.sh/docs",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "free",
+   "mcp",
+   "rest"
+  ]
+ },
+ {
+  "name": "October listing photo data",
+  "description": "Vacation rental photography prices (63 photographers in 24 US markets) and the photo rules of Airbnb, Vrbo, Booking.com and 8 more platforms, each row with its source. Keyless CSV and JSON, CC BY 4.0",
+  "url": "https://www.october-ai.com/data",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "dataset"
+  ]
+ },
+ {
+  "name": "iQuota",
+  "description": "Live availability, rates and direct booking at independent hotels and holiday rentals that contract with their owners; pay at the property (REST + MCP)",
+  "url": "https://iquota.io/developers",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "mcp",
+   "rest"
+  ]
+ },
+ {
+  "name": "LuxAtolls",
+  "description": "Every Maldives resort on LuxAtolls with its starting price, transfer and its cost, meal plans, house-reef rating and who it suits, plus resort menus, atoll guides and flights to Malé. Remote MCP server, free, no key.",
+  "url": "https://luxatolls.com/mcp/",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp"
+  ]
+ },
+ {
+  "name": "Scrapia",
+  "description": "Airbnb and Google Maps data as JSON: up to 18 Airbnb listings per request (title, type, total and nightly price, rating, reviews, bedrooms, coordinates, URL) and 20 Google Maps places per request. REST, API key, free tier 100 requests/month",
+  "url": "https://scrapia.tech/airbnb-api",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "free",
+   "rest",
+   "api"
+  ]
+ },
+ {
+  "name": "Boutiqo open hotel data",
+  "description": "What 2,036 small hotels in 60 European cities say on their own websites: parking, breakfast and dog fees, lifts, wheelchair rooms, pools. CSV files (CC BY 4.0, December 2026 snapshot, source page and read date per answer), plus a free remote MCP server for the live version, no key.",
+  "url": "https://github.com/founden-bot/small-hotels-europe-open-data",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp",
+   "dataset"
+  ]
+ },
+ {
+  "name": "Points & Stays",
+  "description": "Verified travel fine-print CC BY 4.0 datasets (Q1 2027 resort rates, award resort-fee waivers, Mexico/Caribbean mandatory tourist taxes, airline bag/delay rules & live points transfer bonuses) with OpenAPI 3.1 and a keyless read-only remote MCP server (`https://pointsandstays-mcp.team-f86.workers.dev/mcp`)",
+  "url": "https://pointsandstays.com/data/",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "mcp",
+   "dataset",
+   "api"
+  ]
+ },
+ {
+  "name": "ClearCaption Google Hotels",
+  "description": "Google Hotels prices for your dates: nightly and total price, rating, the price on each booking site, price calendar and reviews as JSON (REST + MCP, paid per hotel)",
+  "url": "https://apify.com/clearcaption/google-hotels-scraper",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "paid",
+   "mcp",
+   "rest"
+  ]
+ },
+ {
+  "name": "Hotels and Pets",
+  "description": "Pet friendly US hotels with each pet policy read into fee, weight limit, pets per room and cat rule (about 2,200 hotels, 120 towns). Remote MCP server, free, no key.",
+  "url": "https://www.hotelsandpets.com/mcp/",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp"
+  ]
+ },
+ {
+  "name": "Vacation Rental Protocol",
+  "description": "Open CC0 standard by Rouiada Abbas: verify a vacation rental stay offer signed by the host's own domain (Ed25519 keys at /.well-known); open test vectors and a zero-dependency verifier on npm. No API key, no registration",
+  "url": "https://vacationrentalprotocol.com",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Soho Houses Map Dataset",
+  "description": "Open dataset of all 58 Soho House locations (WGS84 GeoJSON & CSV), 2026 membership prices, 28 bedroom rules, 49 private clubs, and nearest non-member hotels. Keyless GeoJSON/CSV, CC BY 4.0",
+  "url": "https://github.com/founden-bot/soho-houses-locations",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "rest",
+   "dataset"
+  ]
+ },
+ {
+  "name": "Points or Cash",
+  "description": "12 hotel price indexes (Las Vegas, Miami, New York and its airports, New Orleans, London, Paris and more): a typical room on each sampled night against a quiet night, with sold-out counts and the event behind it, each night dated. Plus credit card points transfer ratios and current transfer bonuses. Keyless JSON and CSV per city, CC BY 4.0, and a remote MCP server (free, no key). Disclosure: I run it.",
+  "url": "https://pointsorcash.app/facts",
+  "section": "Hotels / Rentals",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp",
+   "dataset"
+  ]
+ },
+ {
+  "name": "Skyscanner",
+  "description": "Skyscanner Car Hire Live",
+  "url": "https://developers.skyscanner.net/docs/carhire-live-prices/overview",
+  "section": "Car rentals",
+  "tags": []
+ },
+ {
+  "name": "Cartrawler",
+  "description": "Car Booking Engine (signup for partnership required)",
+  "url": "https://www.cartrawler.com/ct/",
+  "section": "Car rentals",
+  "tags": []
+ },
+ {
+  "name": "Allmyles",
+  "description": "Allmyles Car Rental API",
+  "url": "https://docs.allmyles.com/",
+  "section": "Car rentals",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "CheapCarRent",
+  "description": "Car rental search MCP: 15,000 pickup points in 46 countries, 19 languages. Streamable HTTP, no auth, read-only.",
+  "url": "https://cheapcarent.com/developers",
+  "section": "Car rentals",
+  "tags": [
+   "mcp"
+  ]
+ },
+ {
+  "name": "MMK Systems",
+  "description": "Booking Manager API",
+  "url": "https://app.swaggerhub.com/apis-docs/mmksystems/bm-api/2.0.0",
+  "section": "Yacht rentals",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Sedna",
+  "description": "Sedna API. Сan give a description for free",
+  "url": "https://www.sednasystem.io/our-services/sedna-api/",
+  "section": "Yacht rentals",
+  "tags": [
+   "free",
+   "api"
+  ]
+ },
+ {
+  "name": "NauSYS",
+  "description": "NauSYS API. Сan give a description for free",
+  "url": "https://www.nausys.com/",
+  "section": "Yacht rentals",
+  "tags": [
+   "free",
+   "api"
+  ]
+ },
+ {
+  "name": "CruiseFeed",
+  "description": "Structured cruise itinerary, pricing and ship data across cruise lines, ports and regions",
+  "url": "https://cruisefeed.io",
+  "section": "Cruises",
+  "tags": []
+ },
+ {
+  "name": "CruiseBarMath Open Cruise Index",
+  "description": "Open CC0-1.0 JSON/CSV dataset of 2026 cruise beverage package break-even tariffs (10 major fleets) and DIY shore port vs. ship excursion costs (10 ports)",
+  "url": "https://github.com/DONJELESEIN/cruise-drink-and-port-diy-index-2026",
+  "section": "Cruises",
+  "tags": [
+   "dataset"
+  ]
+ },
+ {
+  "name": "Active",
+  "description": "Search for Events, Classes, Campgrounds",
+  "url": "http://developer.active.com/",
+  "section": "Events",
+  "tags": []
+ },
+ {
+  "name": "Gadventures",
+  "description": "Adventure Activities",
+  "url": "https://developers.gadventures.com/docs/index.html",
+  "section": "Events",
+  "tags": []
+ },
+ {
+  "name": "PredictHQ",
+  "description": "Events API for Travel",
+  "url": "https://www.predicthq.com/events/travel",
+  "section": "Events",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Latino Events",
+  "description": "Latin American concert and festival listings: city iCal feeds and a remote MCP server",
+  "url": "https://events.lat/llms.txt",
+  "section": "Events",
+  "tags": [
+   "mcp"
+  ]
+ },
+ {
+  "name": "Japan Concert Ticketing Dataset",
+  "description": "Open MIT JSON/CSV dataset of Japan's 7 live-event ticketing platforms (+81 SMS/card/transfer rules), 2027 festivals & 8 major stadiums/domes (capacities, gate-to-station exit routing; free, no key)",
+  "url": "https://github.com/sparrowwwwwww/japan-concert-ticketing-guide",
+  "section": "Events",
+  "tags": [
+   "free",
+   "no-key",
+   "dataset"
+  ]
+ },
+ {
+  "name": "RoadGoat",
+  "description": "Content API for 4.3M cities, towns, countries, & neighborhoods",
+  "url": "https://www.roadgoat.com/business/cities-api",
+  "section": "Destinations/Cities/Countries Content",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Bucketlist.nl",
+  "description": "One published travel or life experience idea per day, with image, theme & destination",
+  "url": "https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag",
+  "section": "Destinations/Cities/Countries Content",
+  "tags": []
+ },
+ {
+  "name": "Firecrawl",
+  "description": "API for AI agents to search, scrape and interact with the web. Research destinations and get travel pages as Markdown or JSON. Firecrawl Alexandria adds travel sources such as Agoda, Amtrak and U.S. State Department advisories. REST + MCP.",
+  "url": "https://www.firecrawl.dev/alexandria/categories/travel",
+  "section": "Destinations/Cities/Countries Content",
+  "tags": [
+   "mcp",
+   "rest",
+   "api"
+  ]
+ },
+ {
+  "name": "UnveilMap capital streets",
+  "description": "Street length of the urban areas of 11 European capitals: km of public streets, OSM street ways, urban area km², street density and walking-time estimates, measured from OpenStreetMap (Dec 2026) inside Natural Earth urban areas. Method documented, CSV, ODbL (© OpenStreetMap contributors), free, no key.",
+  "url": "https://unveilmap.com/research/walk-every-street-european-capitals/",
+  "section": "Destinations/Cities/Countries Content",
+  "tags": [
+   "free",
+   "no-key",
+   "dataset",
+   "api"
+  ]
+ },
+ {
+  "name": "cv.cm",
+  "description": "Country reference data for travel apps: plug types with mains voltage and frequency (240 countries and territories), driving side (242) and emergency numbers (225), from Wikidata and checked by hand. REST (OpenAPI 3.1) and a remote MCP server, JSON or CSV, free, no key, CORS open. Data CC0.",
+  "url": "https://cv.cm/en/api/",
+  "section": "Destinations/Cities/Countries Content",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp",
+   "rest",
+   "dataset",
+   "api"
+  ]
+ },
+ {
+  "name": "Modalità Aereo Europe Travel Open Data",
+  "description": "Free CC BY 4.0 CSV & JSON datasets (no key, no auth): 58 European airport-to-city public transit fares/times, 7-airline carry-on baggage rules, 25-city European weekend budget index, and 10 secondary low-cost airport comparisons (December 2026 snapshot), paired with 213 curated city guides and web calculators",
+  "url": "https://github.com/Giovanui323/europe-travel-open-data",
+  "section": "Destinations/Cities/Countries Content",
+  "tags": [
+   "free",
+   "no-key",
+   "dataset"
+  ]
+ },
+ {
+  "name": "Shenzhen Decoded",
+  "description": "Free no-auth remote MCP server for China/Shenzhen travel: passport entry/visa-free rule checks, live Hong Kong–Shenzhen border queue times (HK Immigration open data), and dated payment/eSIM/transit guides.",
+  "url": "https://www.shenzhendecoded.com/en/tools/china-travel-guide",
+  "section": "Destinations/Cities/Countries Content",
+  "tags": [
+   "free",
+   "mcp"
+  ]
+ },
+ {
+  "name": "Prefectures Japan Trip API",
+  "description": "Free, no-key JSON API (OpenAPI 3.1) and remote MCP server for Japan travel rules, tax-free & customs duty calculators (18 home countries), Shinkansen luggage rules, cherry blossom dates, and prefecture geographic datasets (CC BY 4.0)",
+  "url": "https://www.prefecturestea.com/japan-trip-connector",
+  "section": "Destinations/Cities/Countries Content",
+  "tags": [
+   "free",
+   "mcp",
+   "dataset",
+   "api"
+  ]
+ },
+ {
+  "name": "StayAndLift Scorecard",
+  "description": "25 global remote-work cities scored on gym quality (powerlifting, CrossFit, Muay Thai, 24/7, bouldering, Hyrox), estimated monthly training cost, day-pass pricing, fiber speed, monthly budget, and OSM/Mapbox POI verification status. Keyless JSON and CSV, CC BY 4.0, audit date included.",
+  "url": "https://stayandlift.com/scorecard",
+  "section": "Destinations/Cities/Countries Content",
+  "tags": [
+   "dataset"
+  ]
+ },
+ {
+  "name": "ChinaTravelEasy",
+  "description": "Free practical China travel guide for international visitors and digital nomads: 240-hour (10-day) visa-free transit eligibility checker and port/province rules, Alipay and WeChat Pay setup with international cards, high-speed rail (12306) booking walkthroughs, eSIM comparisons and city itineraries (Beijing, Shanghai, Chengdu, Shenzhen, Xi'an). No login required.",
+  "url": "https://www.chinatraveleasy.com/",
+  "section": "Destinations/Cities/Countries Content",
+  "tags": [
+   "free"
+  ]
+ },
+ {
+  "name": "Warnely",
+  "description": "Composite travel-safety scores for 180 countries (UK FCDO + US State + GPI + WGI + live incident wire). OpenAPI 3.1 spec, CC BY 4.0.",
+  "url": "https://warnely.com/developers",
+  "section": "Travel Safety / Country Risk",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Diplomatica Factbook",
+  "description": "Travel advisories from 8 governments (US, UK, Canada, Japan, Netherlands, New Zealand, France, Taiwan) for each destination on one 1-4 scale, with change history and RSS alerts. JSON API with OpenAPI spec, no key, CORS open; also a no-auth MCP server. Each entry names its source and license.",
+  "url": "https://diplomatica.io/travel-advisories/",
+  "section": "Travel Safety / Country Risk",
+  "tags": [
+   "no-key",
+   "mcp",
+   "api"
+  ]
+ },
+ {
+  "name": "NomadPoint",
+  "description": "Entry type and allowed stay for any passport and destination (39,601 pairs, with source and date checked), plus a Schengen 90/180 day calculator. No key, CORS open, OpenAPI spec. Also a no-auth MCP server.",
+  "url": "https://github.com/eladkishon/nomadpoint-skills#travel-api-no-key",
+  "section": "Visa / Entry requirements",
+  "tags": [
+   "no-key",
+   "mcp",
+   "api"
+  ]
+ },
+ {
+  "name": "Orizn Visa",
+  "description": "Visa requirements for 199 passports across 232 destinations, in 15 languages. Each response carries the date the pair was last verified. Free tier.",
+  "url": "https://visa.orizn.app/visa-api",
+  "section": "Visa / Entry requirements",
+  "tags": [
+   "free"
+  ]
+ },
+ {
+  "name": "entrycardguide",
+  "description": "Official government URLs, fees and field notes for digital arrival cards and declarations, with 53 country guide hubs and versioned public data. Preserve each record's verification status, date and incomplete coverage; code MIT, data CC BY-SA 4.0.",
+  "url": "https://github.com/onlyoasis/entrycardguide",
+  "section": "Visa / Entry requirements",
+  "tags": []
+ },
+ {
+  "name": "Passport Visa Photo Studio",
+  "description": "Passport, visa and ID photo size, background and head-height rules for 20 countries or regions (24 records), each with its official source and review date. Static JSON and CSV, no key, CORS open, OpenAPI spec. Data CC BY 4.0.",
+  "url": "https://passportvisaphotostudio.com/api-docs",
+  "section": "Visa / Entry requirements",
+  "tags": [
+   "no-key",
+   "dataset",
+   "api"
+  ]
+ },
+ {
+  "name": "Thailand Visa Calendar",
+  "description": "Zero-dependency Thailand visa-free stay calculator (inclusive civil dates & rolling 90/180-day window) and 78-passport open JSON dataset in ES modules & TypeScript. No key required, client-side/Node 18+, MIT license.",
+  "url": "https://github.com/ThaiVisa/thailand-visa-calendar",
+  "section": "Visa / Entry requirements",
+  "tags": [
+   "free",
+   "no-key",
+   "dataset"
+  ]
+ },
+ {
+  "name": "VisaPhotos Photo Requirements",
+  "description": "Open dataset (CC BY 4.0) of photo rules for 152 passports, visas, e-visas and ID documents in 90 countries: print and pixel size, head height, eye line, background, glasses and file-size limits. Every record links its official source and last-checked date. Free JSON with an OpenAPI spec, no key; CSV on GitHub and Kaggle.",
+  "url": "https://github.com/developeron29/passport-visa-photo-requirements",
+  "section": "Visa / Entry requirements",
+  "tags": [
+   "free",
+   "no-key",
+   "dataset",
+   "api"
+  ]
+ },
+ {
+  "name": "PasosHoy border crossings",
+  "description": "The 34 vehicle border crossings between Argentina and Chile, north to south, with the Argentine province, the PasosHoy page for 24 of them (status and hours on both sides), and the official sources that publish status (Argentine Ministry of Security, Vialidad Nacional, Chile's Unidad de Pasos Fronterizos). Keyless CSV, CC BY 4.0, list reviewed 11 Dec 2026; live status is not in the CSV",
+  "url": "https://github.com/pasoshoy/pasos-fronterizos-argentina-chile",
+  "section": "Visa / Entry requirements",
+  "tags": [
+   "dataset"
+  ]
+ },
+ {
+  "name": "Border Index",
+  "description": "Open CC BY 4.0 dataset (CSV/JSONL) of 444 passport × destination visa rules (12 passports × 37 destinations), with official source URLs and check dates for every row, stay limits, and verbatim government quotes where published (325 rows).",
+  "url": "https://borderindex.com/dataset/",
+  "section": "Visa / Entry requirements",
+  "tags": [
+   "dataset"
+  ]
+ },
+ {
+  "name": "PandaWander China Entry Data",
+  "description": "CC BY 4.0 open CSV datasets & deterministic checker for China's 50-country 30-day visa-free list and 57-country / 65-port 240-hour transit rules (MFA/NIA sourced, Zenodo DOI 10.5281/zenodo.24612164).",
+  "url": "https://pandawander.com/data/",
+  "section": "Visa / Entry requirements",
+  "tags": [
+   "free",
+   "dataset"
+  ]
+ },
+ {
+  "name": "Declaroad",
+  "description": "Visa status and entry rules (customs, cash, medicines, drones, registration) by passport and destination, each with its official source. Free JSON API and [CC BY 4.0 dataset](https://github.com/kalimit/travel-entry-rules), no key; also a remote MCP server.",
+  "url": "https://declaroad.com/llms.txt",
+  "section": "Visa / Entry requirements",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp",
+   "dataset",
+   "api"
+  ]
+ },
+ {
+  "name": "Tripadvisor",
+  "description": "Tripadvisor Content API",
+  "url": "https://www.tripadvisor.com/developers",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Citygridmedia",
+  "description": "Customer Reviews API",
+  "url": "https://citygridmedia.atlassian.net/wiki/spaces/citygridv2/overview",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Olery",
+  "description": "Olery Review Data API",
+  "url": "http://www.olery.com/api/",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Yelp",
+  "description": "Yelp Fusion API",
+  "url": "https://docs.developer.yelp.com/docs/fusion-intro",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Amadeus",
+  "description": "Points of Interest API",
+  "url": "https://developers.amadeus.com/self-service/category/destination-content/api-doc/points-of-interest",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "rest",
+   "api"
+  ]
+ },
+ {
+  "name": "Foursquare",
+  "description": "Foursquare Places API",
+  "url": "https://docs.foursquare.com/fsq-developers-places/reference/places-api-overview",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Famxplor",
+  "description": "Family Travel API",
+  "url": "https://www.famxplor.com/api",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "TableJourney",
+  "description": "Verified restaurants, markets and street food in 206 cities with provenance (source URL, date checked, open status) and opening hours, plus food festival dates. REST with OpenAPI and a remote MCP server, free, no key.",
+  "url": "https://tablejourney.com/agents/",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp",
+   "rest",
+   "api"
+  ]
+ },
+ {
+  "name": "Cork & Curve",
+  "description": "Verified vineyards, tasting rooms, wine bars and cellars across 37 European wine regions with provenance and hours, plus wine festival dates. REST with OpenAPI and a remote MCP server, free, no key.",
+  "url": "https://corkandcurve.com/agents/",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp",
+   "rest",
+   "api"
+  ]
+ },
+ {
+  "name": "China Footnotes",
+  "description": "Opening hours, tickets, booking and passport notes for sights across China, each with its source and check date. Read-only remote MCP server and JSON API (OpenAPI), free, no key.",
+  "url": "https://chinafootnotes.com/connect",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp",
+   "api"
+  ]
+ },
+ {
+  "name": "Tales of Museums",
+  "description": "Official audio-guide languages of major museums in 15 cities, with partial languages, price, device or own-phone format, the museum page each row was read from and the date checked. CSV, CC BY 4.0, no key.",
+  "url": "https://talesof.app/museums/guides/audio-guide-languages",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "no-key",
+   "dataset"
+  ]
+ },
+ {
+  "name": "Turkey Travel Places",
+  "description": "145 places in Turkey with coordinates; opening hours for 50 museums and ancient sites, with ticket prices where listed, source page and check date. CSV and JSON, CC BY 4.0, no key.",
+  "url": "https://github.com/Small-Voyage/turkey-travel-places",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "no-key",
+   "dataset"
+  ]
+ },
+ {
+  "name": "My Dream Peaks",
+  "description": "Mountains, passes, huts, via ferratas, treks and canyons with routes, access, seasons and sources. REST with OpenAPI and a remote MCP server; free account and key, non-commercial.",
+  "url": "https://mydreampeaks.com/docs/api/",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "free",
+   "mcp",
+   "rest",
+   "api"
+  ]
+ },
+ {
+  "name": "Audiala MCP",
+  "description": "Narrated audio-guide previews, city overviews, and trip-planner links for 44,000+ places across 1,900+ cities in 11 languages. Read-only remote Streamable HTTP MCP server (`https://mcp.audiala.com/mcp`), free, no API key.",
+  "url": "https://mcp.audiala.com",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "free",
+   "mcp",
+   "api"
+  ]
+ },
+ {
+  "name": "Audiala Places",
+  "description": "33,289 curated cultural and travel POIs across 93 countries and 11 languages with Wikidata QIDs, WGS84 coordinates, 50-class taxonomy, and PageRank/sitelink fame signals. GeoJSON & CSV, CC BY 4.0 (Zenodo DOI `10.5281/zenodo.24847659`), no key.",
+  "url": "https://github.com/audiala/open-data",
+  "section": "Points of Interest (POIs) Content",
+  "tags": [
+   "no-key",
+   "dataset"
+  ]
+ },
+ {
+  "name": "SeamTrip",
+  "description": "Door-to-door trip planning for 17 Asian countries (Thailand to Japan): places and nights, stays by area, every bus, train and ferry between stops with typical times and prices, a connection check after landing, and booking links. Remote MCP server (Streamable HTTP), read-only, free, no key.",
+  "url": "https://seamtrip.com/mcp",
+  "section": "Itinerary",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp"
+  ]
+ },
+ {
+  "name": "AlgoTrips",
+  "description": "Builds priced multi-city trips: flights, hotels, activities, transfers and a day-by-day plan, with live prices checked again before payment. Remote MCP server (Streamable HTTP); destination facts without sign-in; flight search and trip builds after OAuth sign-in. Booking happens on algotrips.com.",
+  "url": "https://algotrips.com/ai-assistants",
+  "section": "Itinerary",
+  "tags": [
+   "mcp"
+  ]
+ },
+ {
+  "name": "Stopover (flystopover.com)",
+  "description": "Multi-city trip planner: finds the cheapest order and dates for your cities, with flights, trains and buses and a booking link for each leg. Free, no account. Also a ChatGPT app and a remote MCP server.",
+  "url": "https://flystopover.com",
+  "section": "Itinerary",
+  "tags": [
+   "free",
+   "mcp"
+  ]
+ },
+ {
+  "name": "RouteMarket",
+  "description": "Trip notebook with a map for AI assistants: save places from a chat to a board, sort them into Definitely, Maybe or No, set the hotel and dates; the traveller then builds a day-by-day plan with opening hours and walking times. Remote MCP server (Streamable HTTP, OAuth 2.1 with dynamic client registration), free account.",
+  "url": "https://routemarket.io/en/polaczenia",
+  "section": "Itinerary",
+  "tags": [
+   "free",
+   "mcp"
+  ]
+ },
+ {
+  "name": "TripIt",
+  "description": "Travel Information API",
+  "url": "https://www.tripit.com/developer",
+  "section": "Itinerary",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "where-to-stay",
+  "description": "Open-source agent skill (Claude Code / Claude.ai) that compares shortlisted hotels by public-transit minutes to each stop on an itinerary, reviews and price; builds one HTML report from a documented trip.json. Free, no key, MIT",
+  "url": "https://github.com/Cupid0320/where-to-stay",
+  "section": "Itinerary",
+  "tags": [
+   "free",
+   "no-key",
+   "dataset"
+  ]
+ },
+ {
+  "name": "Getyourguide",
+  "description": "City Guides API",
+  "url": "https://api.getyourguide.com/",
+  "section": "Tours",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "TicketLens",
+  "description": "Destination experiences API for tours, attraction tickets, sports tickets, and activities",
+  "url": "https://api.ticketlens.com/v1/docs",
+  "section": "Tours",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "TourScanner",
+  "description": "Tours and Activities API",
+  "url": "https://tourscanner.ai/docs",
+  "section": "Tours",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Viator",
+  "description": "Tours API",
+  "url": "https://docs.viator.com/partner-api/merchant/technical/",
+  "section": "Tours",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Mappu",
+  "description": "Free audio guides to 1,000+ landmarks and self-guided walks in 8 languages, plus a day-by-day trip planner. Remote MCP server, free, no key.",
+  "url": "https://www.mappu.ai/assistants",
+  "section": "Tours",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp"
+  ]
+ },
+ {
+  "name": "Far Out",
+  "description": "Open 2027 expedition, guided trek, polar cruise, dive liveaboard, permit, and WGS84 GPX REST API (OpenAPI 3.1) & zero-auth MCP server",
+  "url": "https://farout.now/openapi.json",
+  "section": "Tours",
+  "tags": [
+   "mcp",
+   "rest",
+   "api"
+  ]
+ },
+ {
+  "name": "Skyscanner",
+  "description": "Skyscanner Currencies Service",
+  "url": "https://developers.skyscanner.net/docs/culture/overview",
+  "section": "Currencies",
+  "tags": []
+ },
+ {
+  "name": "Fixer.io",
+  "description": "JSON API for Foreign Exchange Rates",
+  "url": "http://fixer.io/",
+  "section": "Currencies",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Exchange Rates API",
+  "description": "API for current and historical foreign exchange rates published by the ECB",
+  "url": "https://exchangeratesapi.io/",
+  "section": "Currencies",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Open Exchange Rates API",
+  "description": "Renowned Exchange Rates and Currency Conversion API",
+  "url": "https://openexchangerates.org/",
+  "section": "Currencies",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "AllRatesToday",
+  "description": "Exchange rate API for 160+ currencies, keyless ECB rates, converter widget",
+  "url": "https://allratestoday.com/docs/",
+  "section": "Currencies",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Google",
+  "description": "Google Maps Services API",
+  "url": "https://cloud.google.com/maps-platform/",
+  "section": "Map services",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Microsoft",
+  "description": "Bing Maps API",
+  "url": "https://www.microsoft.com/en-us/maps/choose-your-bing-maps-api",
+  "section": "Map services",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Mapbox",
+  "description": "Mapbox Web Services",
+  "url": "https://docs.mapbox.com/api/",
+  "section": "Map services",
+  "tags": []
+ },
+ {
+  "name": "Here",
+  "description": "Interactive Maps",
+  "url": "https://developer.here.com/develop/javascript-api",
+  "section": "Map services",
+  "tags": []
+ },
+ {
+  "name": "Factual",
+  "description": "Location Data",
+  "url": "https://developer.factual.com/docs/places-overview",
+  "section": "Map services",
+  "tags": []
+ },
+ {
+  "name": "OpenStreetMap",
+  "description": "Multiple OSM APIs for Geodata, Mapping, etc.",
+  "url": "https://wiki.openstreetmap.org/wiki/API",
+  "section": "Map services",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Arcgis",
+  "description": "ArcGIS REST API",
+  "url": "https://developers.arcgis.com/",
+  "section": "Map services",
+  "tags": [
+   "rest",
+   "api"
+  ]
+ },
+ {
+  "name": "RecapMyTrips",
+  "description": "Turns a list of trips into an animated travel map video, opened by a link. Remote MCP server, free, no key.",
+  "url": "https://recapmytrips.com/mcp",
+  "section": "Map services",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp"
+  ]
+ },
+ {
+  "name": "Biking Network",
+  "description": "Bike route planner: point-to-point routes, loops by distance, climbs, road surface, water and food on the way, GPX/TCX/FIT export. Remote MCP server, free, no key.",
+  "url": "https://github.com/bikingnetwork/biking-network-mcp",
+  "section": "Map services",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp"
+  ]
+ },
+ {
+  "name": "Affect",
+  "description": "Free Stock photos, cc lic",
+  "url": "https://affecttheverb.com/disabledandhere/",
+  "section": "Free stock photos",
+  "tags": [
+   "free"
+  ]
+ },
+ {
+  "name": "Flickr",
+  "description": "Photos Service",
+  "url": "https://www.flickr.com/services/api/",
+  "section": "Free stock photos",
+  "tags": []
+ },
+ {
+  "name": "Freepik",
+  "description": "Free Vectors, Stock Photos",
+  "url": "https://www.freepik.com/",
+  "section": "Free stock photos",
+  "tags": [
+   "free"
+  ]
+ },
+ {
+  "name": "Magdeleine",
+  "description": "Free Stock Photos",
+  "url": "https://magdeleine.co/",
+  "section": "Free stock photos",
+  "tags": [
+   "free"
+  ]
+ },
+ {
+  "name": "Pexels",
+  "description": "Free Stock Photos",
+  "url": "https://www.pexels.com/",
+  "section": "Free stock photos",
+  "tags": [
+   "free"
+  ]
+ },
+ {
+  "name": "Pixabay",
+  "description": "Free Images and Videos",
+  "url": "https://pixabay.com/",
+  "section": "Free stock photos",
+  "tags": [
+   "free"
+  ]
+ },
+ {
+  "name": "Picjumbo",
+  "description": "Free Stock Photos",
+  "url": "https://picjumbo.com/",
+  "section": "Free stock photos",
+  "tags": [
+   "free"
+  ]
+ },
+ {
+  "name": "StockSnap",
+  "description": "Beautiful free stock photos",
+  "url": "https://stocksnap.io/",
+  "section": "Free stock photos",
+  "tags": [
+   "free"
+  ]
+ },
+ {
+  "name": "Unsplash",
+  "description": "Free Stock Photos",
+  "url": "https://unsplash.com/",
+  "section": "Free stock photos",
+  "tags": [
+   "free"
+  ]
+ },
+ {
+  "name": "IPQuery",
+  "description": "Free IP Geolocation API",
+  "url": "https://ipquery.io",
+  "section": "Geolocation",
+  "tags": [
+   "free",
+   "api"
+  ]
+ },
+ {
+  "name": "Ip-api",
+  "description": "IP Geolocation API",
+  "url": "http://ip-api.com/docs/",
+  "section": "Geolocation",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "ipgeolocation",
+  "description": "Free IP Geolocation API",
+  "url": "https://ipgeolocation.io/",
+  "section": "Geolocation",
+  "tags": [
+   "free",
+   "api"
+  ]
+ },
+ {
+  "name": "ipstack",
+  "description": "Locate and identify website visitors by IP address",
+  "url": "https://ipstack.com/",
+  "section": "Geolocation",
+  "tags": []
+ },
+ {
+  "name": "PikaSim",
+  "description": "eSIM API for 190+ countries, no KYC required",
+  "url": "https://pikasim.com/reseller/api-docs",
+  "section": "Connectivity / eSIM",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Airalo",
+  "description": "eSIM API for travel connectivity",
+  "url": "https://www.airalo.com/partner-with-us",
+  "section": "Connectivity / eSIM",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "SimBank",
+  "description": "Public eSIM plan catalog JSON (190+ destinations), crypto + card checkout",
+  "url": "https://www.simbank.com/.well-known/esim-catalog.json",
+  "section": "Connectivity / eSIM",
+  "tags": []
+ },
+ {
+  "name": "Inbox eSIM",
+  "description": "Public eSIM plan catalog JSON with prices in USD, no key required",
+  "url": "https://inboxesim.com/feeds/plans.json",
+  "section": "Connectivity / eSIM",
+  "tags": [
+   "no-key"
+  ]
+ },
+ {
+  "name": "Sim Compared",
+  "description": "Travel eSIM, carrier roaming and pocket Wi-Fi prices, checked daily. Remote MCP server (Streamable HTTP), free, no key",
+  "url": "https://simcompared.com/mcp",
+  "section": "Connectivity / eSIM",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp"
+  ]
+ },
+ {
+  "name": "goAFK",
+  "description": "Travel eSIM plans for 148 countries (no KYC, card/Apple Pay/crypto checkout). Remote MCP server (Streamable HTTP, no key) + Partner API",
+  "url": "https://goafk.io/docs/mcp",
+  "section": "Connectivity / eSIM",
+  "tags": [
+   "no-key",
+   "mcp",
+   "api"
+  ]
+ },
+ {
+  "name": "100 SIM Price Index",
+  "description": "Travel eSIM price per GB for 199 countries and territories, regional medians, one CSV row per country with update date; no key, CC BY 4.0",
+  "url": "https://100sim.app/esim-price-index/prices.csv",
+  "section": "Connectivity / eSIM",
+  "tags": [
+   "no-key",
+   "dataset"
+  ]
+ },
+ {
+  "name": "Feivora eSIM Travel Tools",
+  "description": "Open-source (MIT) JS library + CLI, no key: does a phone model support eSIM (Apple, Google, Samsung rules with source links, region-aware) and how much data a trip needs",
+  "url": "https://github.com/feivora/esim-travel-tools",
+  "section": "Connectivity / eSIM",
+  "tags": [
+   "no-key"
+  ]
+ },
+ {
+  "name": "SimOwl",
+  "description": "Travel eSIM plans and prices for 200+ countries and 10 regions: public REST API (OpenAPI 3.1, no key, CORS) and remote MCP server (Streamable HTTP, no auth)",
+  "url": "https://simowl.com/ai-assistants",
+  "section": "Connectivity / eSIM",
+  "tags": [
+   "no-key",
+   "mcp",
+   "rest",
+   "api"
+  ]
+ },
+ {
+  "name": "NXTL eSIM MCP",
+  "description": "NXTL travel eSIM data rates per network, trip data estimates and eSIM device checks for 180+ countries. Remote MCP server (Streamable HTTP); public lookup tools need no key, account tools use OAuth sign-in",
+  "url": "https://nxtlsim.com/mcp/",
+  "section": "Connectivity / eSIM",
+  "tags": [
+   "no-key",
+   "mcp"
+  ]
+ },
+ {
+  "name": "GlobalPass eSIM",
+  "description": "Travel eSIM plans for 193 countries and 15 regional passes: live prices in PLN, EUR or USD, multi-country trip planning, phone compatibility check. Remote MCP server (Streamable HTTP), read-only, free, no key; in the official MCP Registry as `pl.globalpass/esim`",
+  "url": "https://globalpass.pl/en/assistants",
+  "section": "Connectivity / eSIM",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp"
+  ]
+ },
+ {
+  "name": "eSIM SOS",
+  "description": "Public travel eSIM price feed (JSON and CSV, USD and RUB, 198+ countries and regions, no key, CC BY 4.0) and MCP server",
+  "url": "https://esimsos.net/feeds/esim-prices.json",
+  "section": "Connectivity / eSIM",
+  "tags": [
+   "no-key",
+   "mcp",
+   "dataset"
+  ]
+ },
+ {
+  "name": "InternationalCall.co",
+  "description": "Public dialing-rules API, live per-minute international calling rates (200+ destinations), and verified overseas bank/airline/agency hotlines; free no-key Remote MCP server (Streamable HTTP)",
+  "url": "https://internationalcall.co/docs/api",
+  "section": "Connectivity / eSIM",
+  "tags": [
+   "free",
+   "mcp",
+   "api"
+  ]
+ },
+ {
+  "name": "Arrive",
+  "description": "Airport Parking API",
+  "url": "http://developer.parkwhiz.com/",
+  "section": "Other services",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "OAG",
+  "description": "Airline Schedules",
+  "url": "http://www.oag.com/schedules/schedulesondemand",
+  "section": "Other services",
+  "tags": []
+ },
+ {
+  "name": "Uber",
+  "description": "Uber API",
+  "url": "https://developer.uber.com/",
+  "section": "Other services",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Timezonedb",
+  "description": "Time Zones API",
+  "url": "https://timezonedb.com/api",
+  "section": "Other services",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Windy API",
+  "description": "Weather forecast API",
+  "url": "https://api.windy.com/",
+  "section": "Other services",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Sunset and sunrise API",
+  "description": "Sunset and Sunrise Times API",
+  "url": "http://sunrise-sunset.org/api",
+  "section": "Other services",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Weather & Forecast API",
+  "description": "OpenWeather API",
+  "url": "https://openweathermap.org/api",
+  "section": "Other services",
+  "tags": [
+   "api"
+  ]
+ },
+ {
+  "name": "Beach Day",
+  "description": "Beach and beach-condition data for planning beach days",
+  "url": "https://beachdayapi.com",
+  "section": "Other services",
+  "tags": []
+ },
+ {
+  "name": "TransportAPI",
+  "description": "Transport data and development",
+  "url": "https://developer.transportapi.com/",
+  "section": "Other services",
+  "tags": []
+ },
+ {
+  "name": "YouChina",
+  "description": "Free China entry-readiness guides and visa-free transit eligibility checker",
+  "url": "https://you-china.com/en/transit",
+  "section": "Other services",
+  "tags": [
+   "free"
+  ]
+ },
+ {
+  "name": "CoworkingView",
+  "description": "Coworking and private office search API (420+ spaces in Europe and the UAE, no key)",
+  "url": "https://api.coworkingview.com/v1",
+  "section": "Other services",
+  "tags": [
+   "no-key",
+   "api"
+  ]
+ },
+ {
+  "name": "Climatch",
+  "description": "Monthly climate normals and climate matches across 31,000+ towns (TerraClimate 1991–2020). Read-only REST + MCP, free, no key; not a weather forecast",
+  "url": "https://climatch.co/agents",
+  "section": "Other services",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp",
+   "rest"
+  ]
+ },
+ {
+  "name": "Rush Hour Planner",
+  "description": "Free no-auth API for hourly drive-time forecasts and the best departure, for road routes in the US, UK and Canada",
+  "url": "https://rushhourplanner.com/openapi.json",
+  "section": "Other services",
+  "tags": [
+   "free",
+   "api"
+  ]
+ },
+ {
+  "name": "Tip Split MCP",
+  "description": "Keyless read-only MCP tool `tip_split` on `https://mcp.coldwa.st/mcp`: restaurant tip, total and per-person share when travelers split a bill, tip on the pre-tax amount, round-up per person, reverse tip percent from a paid total",
+  "url": "https://z-ax.com/tipsplit/#ai-agent",
+  "section": "Other services",
+  "tags": [
+   "paid",
+   "mcp",
+   "rest"
+  ]
+ },
+ {
+  "name": "TravelKit.dev",
+  "description": "Open-source travel developer hub: 9 keyless stateful travel API mock sandboxes (Expedia Rapid, Duffel, Hotelbeds, Booking.com, GetYourGuide, Apaleo, Airwallex, Rail Europe, Avis Budget — independent synthetic test doubles), remote/stdio MCP servers (18 read-only tools: airports, ACRISS/IATA codes, EU261/UK261/US DOT/SHY-YOLCU passenger rights, .ics export, 545-record travel API/MCP catalog), 50 MIT agent skills, and 24 CC BY 4.0 reference datasets. Free, no API key required",
+  "url": "https://travelkit.dev",
+  "section": "Other services",
+  "tags": [
+   "free",
+   "mcp",
+   "dataset",
+   "api"
+  ]
+ },
+ {
+  "name": "pickthetrain",
+  "description": "Free JSON API and remote MCP server, no key: direct cross-border train routes in Europe with times, days of running and operators, from official GTFS timetables refreshed every Monday; every source file and licence listed. Made by us (Goldcote Ltd).",
+  "url": "https://pickthetrain.com/intents.md",
+  "section": "Other services",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp",
+   "api"
+  ]
+ },
+ {
+  "name": "pickthebus",
+  "description": "Free JSON API and remote MCP server, no key: direct cross-border bus routes with times and companies, from operators' open GTFS and national timetables refreshed every Monday; every source file and licence listed. Made by us (Goldcote Ltd).",
+  "url": "https://pickthebus.com/intents.md",
+  "section": "Other services",
+  "tags": [
+   "free",
+   "no-key",
+   "mcp",
+   "api"
+  ]
+ },
+ {
+  "name": "WoW Train timetable summaries",
+  "description": "Open dataset (CSV, CC BY 4.0) summarising the official rail GTFS timetables of Switzerland, Austria, Norway, Sweden, Finland and Spain: first/last train, direct trains per day, fastest and median journey time per station pair, for a weekday, Saturday and Sunday. ~6,200 rows, archived on Zenodo with a DOI, free download, no key",
+  "url": "https://doi.org/10.5281/zenodo.23827431",
+  "section": "Other services",
+  "tags": [
+   "free",
+   "no-key",
+   "dataset"
+  ]
+ },
+ {
+  "name": "AwardClaw",
+  "description": "Free no-key API and MCP server for credit card offer history, transfer bonuses since 2016 and points transfer partners",
+  "url": "https://www.awardclaw.com/mcp",
+  "section": "Other services",
+  "tags": [
+   "free",
+   "mcp",
+   "api"
+  ]
+ }
+]
