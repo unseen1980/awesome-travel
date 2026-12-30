@@ -1,8 +1,16 @@
-import { promises as fs } from 'fs';
+import { promises as fs, existsSync } from 'fs';
 import path from 'path';
 import { Airport, AirportRecord, AirportStats } from '../types';
 
-const dataPath = path.join(__dirname, 'airports_by_IATA.json');
+// Single source of truth: the repo-root Airports/ dataset. In dev (ts-node /
+// ts-jest) this resolves from src/data; after `npm run build` the file is
+// copied to dist/data and the first candidate wins.
+const candidates = [
+  process.env.AIRPORTS_DATA,
+  path.join(__dirname, 'airports_by_IATA.json'),
+  path.join(__dirname, '..', '..', '..', 'Airports', 'airports_by_IATA.json'),
+].filter(Boolean) as string[];
+const dataPath = candidates.find((p) => existsSync(p)) ?? candidates[0];
 
 let cache: Map<string, AirportRecord> | null = null;
 

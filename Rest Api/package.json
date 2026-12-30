@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "tsc && cp src/data/airports_by_IATA.json dist/data/",
+    "build": "tsc && mkdir -p dist/data && cp ../Airports/airports_by_IATA.json dist/data/",
     "dev": "npx ts-node ./src/index.ts",
     "start": "node dist/index.js",
     "test": "jest"
