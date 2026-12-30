@@ -32,6 +32,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | Whentofly | Cheapest flight fares by month, weekend or trip length, with booking links, no key (REST + MCP) | [Go!](https://whentofly.io/free-flight-api) |
 | ScrapingRabbit Google Flights | Unofficial Google Flights API returning one-way and round-trip fares, airlines, times, stops and CO2 estimates as JSON (REST, 1,000 free credits, then paid) | [Go!](https://scrapingrabbit.com/apis/google-flights-search) |
 | Ktemia | Live flight, hotel and car rental prices from 100+ airlines and booking sites, with each seller's booking link. Free tier | [Go!](https://www.ktemia.com/docs/api/) |
+| Bowmark | Live flight fares from travel sites for AI agents over MCP or REST. Search only, no ticketing. First 300 runs free, then pay per run | [Go!](https://bowmark.ai) |
 
 ### Flight data
 
