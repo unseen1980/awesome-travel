@@ -138,6 +138,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | API     | Description                                                                                                                            | Link                                  |
 | ------- | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
 | Warnely | Composite travel-safety scores for 180 countries (UK FCDO + US State + GPI + WGI + live incident wire). OpenAPI 3.1 spec, CC BY 4.0. | [Go!](https://warnely.com/developers) |
+| Diplomatica Factbook | Travel advisories from 8 governments (US, UK, Canada, Japan, Netherlands, New Zealand, France, Taiwan) for each destination on one 1-4 scale, with change history and RSS alerts. JSON API with OpenAPI spec, no key, CORS open; also a no-auth MCP server. Each entry names its source and license. | [Go!](https://diplomatica.io/travel-advisories/) |
 
 ### Visa / Entry requirements
 
