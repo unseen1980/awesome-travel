@@ -162,6 +162,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | Border Index | Open CC BY 4.0 dataset (CSV/JSONL) of 444 passport × destination visa rules (12 passports × 37 destinations), with official source URLs and check dates for every row, stay limits, and verbatim government quotes where published (325 rows). | [Go!](https://borderindex.com/dataset/) |
 | PandaWander China Entry Data | CC BY 4.0 open CSV datasets & deterministic checker for China's 50-country 30-day visa-free list and 57-country / 65-port 240-hour transit rules (MFA/NIA sourced, Zenodo DOI 10.5281/zenodo.24612164). | [Go!](https://pandawander.com/data/) |
 | Declaroad | Visa status and entry rules (customs, cash, medicines, drones, registration) by passport and destination, each with its official source. Free JSON API and [CC BY 4.0 dataset](https://github.com/kalimit/travel-entry-rules), no key; also a remote MCP server. | [Go!](https://declaroad.com/llms.txt) |
+| NuboTrip | Free zero-auth remote MCP server (`https://nubotrip.com/mcp`), [CC BY 4.0 dataset](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp), and offline PWA for bilateral visa rules, official digital arrival cards, 5G eSIM vs roaming benchmarks, and EU261/UK261 flight delay rights across 14 destinations × 11 passports. | [Go!](https://nubotrip.com/) |
 
 ### Points of Interest (POIs) Content
 
