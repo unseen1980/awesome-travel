@@ -176,7 +176,8 @@ const TABS = [
   { id: 'airport', label: '✈️ Airport by IATA', placeholder: 'e.g. LHR', fetch: 'data/airports_by_IATA.json', run: (data, q) => data[q.toUpperCase()] ? { code: q.toUpperCase(), ...data[q.toUpperCase()] } : null },
   { id: 'airline', label: '🛫 Airline', placeholder: 'name, IATA or ICAO (e.g. BA)', fetch: 'data/airlines.json', run: (data, q) => {
     const needle = q.trim().toLowerCase();
-    return data.find((a) => a.name.toLowerCase().includes(needle) || (a.iata || '').toLowerCase() === needle || (a.icao || '').toLowerCase() === needle) || null;
+    const matches = data.filter((a) => [a.iata, a.icao].some((code) => code?.toLowerCase() === needle));
+    return matches.find((a) => a.is_active) || matches[0] || data.find((a) => a.name.toLowerCase().includes(needle)) || null;
   }},
   { id: 'plane', label: '🛩️ Aircraft by code', placeholder: 'e.g. 738', fetch: 'data/planes.json', run: (data, q) => data.find((p) => p.code === q.trim().toUpperCase()) || null },
   { id: 'country', label: '🌍 Country in 14 languages', placeholder: 'English name (e.g. Greece)', fetch: 'data/countries.json', run: (data, q) => data.find((c) => c.en.toLowerCase() === q.trim().toLowerCase()) || null },
@@ -194,7 +195,7 @@ function renderPlayground() {
     showPlayTab(b.dataset.tab);
   }));
   const routesBtn = document.createElement('button');
-  routesBtn.className = 'chip'; routesBtn.dataset.tab = 'routes'; routesBtn.textContent = '🛣️ Direct route check';
+  routesBtn.className = 'chip'; routesBtn.dataset.tab = 'routes'; routesBtn.textContent = 'Nonstop routes';
   routesBtn.setAttribute('aria-pressed', 'false');
   routesBtn.addEventListener('click', () => {
     $('#playTabs').querySelectorAll('.chip').forEach((x) => x.setAttribute('aria-pressed', x === routesBtn ? 'true' : 'false'));
@@ -210,34 +211,67 @@ function showPlayTab(id) {
     <button type="submit">Look up</button></form><div class="result" id="playResult"></div>`;
   $('#playForm').addEventListener('submit', async (ev) => {
     ev.preventDefault();
-    const q = $('#playInput').value;
+    const q = $('#playInput').value.trim();
+    const result = $('#playResult');
     $('#playResult').textContent = 'Loading…';
     const data = await loadDataset(tab.fetch);
+    if (!result.isConnected) return;
     const hit = tab.run(data, q);
     if (!hit) { $('#playResult').innerHTML = `<p>No match for \"${escapeHtml(q)}\".</p>`; return; }
     if (tab.id === 'country') {
-      $('#playResult').innerHTML = `<p><strong>${hit.en}</strong> (calling code +${hit.tel})</p><div class="country-grid">` +
-        Object.entries(hit).filter(([k]) => k !== 'tel').map(([lang, name]) => `<div><strong>${lang.toUpperCase()}</strong><br>${name}</div>`).join('') + `</div>`;
+      $('#playResult').innerHTML = `<p><strong>${escapeHtml(hit.en)}</strong>${hit.tel ? ' (calling code +' + hit.tel + ')' : ''}</p><div class="country-grid">` +
+        Object.entries(hit).filter(([k]) => k !== 'tel').map(([lang, name]) => `<div><strong>${lang.toUpperCase()}</strong><br>${escapeHtml(name)}</div>`).join('') + `</div>`;
     } else {
       $('#playResult').innerHTML = `<pre>${escapeHtml(JSON.stringify(hit, null, 2))}</pre>`;
     }
   });
 }
 
-async function showRoutes() {
-  $('#playPanel').innerHTML = `<form id="routeForm"><input id="fromInput" placeholder="From IATA (e.g. LHR)" required>
-    <input id="toInput" placeholder="To IATA (e.g. JFK)" required><button type="submit">Check direct flights</button></form>
-    <div class="result" id="routeResult"></div>`;
+async function renderDates() {
+  const list = $('#datasetDates');
+  try {
+    const datasets = await loadDataset('data/datasets.json');
+    const names = { nonstop: 'Nonstop pairs', routes: 'Historical airline routes', countryDetails: 'Country details', ip: 'IPv4 ranges' };
+    for (const [key, info] of Object.entries(datasets)) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = info.source;
+      link.textContent = names[key] || key[0].toUpperCase() + key.slice(1);
+      row.append(link, ' · ' + info.count.toLocaleString() + ' · ' +
+        (info.asOf ? 'As of ' + info.asOf : 'Updated ' + info.updated) + ' · ' + info.license);
+      list.append(row);
+    }
+  } catch {
+    list.textContent = 'Dates are unavailable. See the data notes below.';
+  }
+}
+
+function showRoutes() {
+  $('#playPanel').innerHTML = `<form id="routeForm">
+    <input id="fromInput" aria-label="Departure IATA" placeholder="From (e.g. LHR)" pattern="[a-zA-Z]{3}" required>
+    <input id="toInput" aria-label="Arrival IATA" placeholder="To (e.g. JFK)" pattern="[a-zA-Z]{3}" required>
+    <button type="submit">Check nonstop routes</button></form>
+    <div class="result" id="routeResult" aria-live="polite"></div>
+    <p><a href="https://whatflieswhere.com/data/routes">WhatFliesWhere</a> ·
+    <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> · Noncommercial use only.
+    Converted to JSON with shorter field names and coordinates removed.</p>
+    <details><summary>Historical airline records (July 2016)</summary>
+    <p>These records do not indicate current service. <a href="data/routes.json">Download the archive</a></p></details>`;
+  const result = $('#routeResult');
   $('#routeForm').addEventListener('submit', async (ev) => {
     ev.preventDefault();
     const from = $('#fromInput').value.toUpperCase(), to = $('#toInput').value.toUpperCase();
-    $('#routeResult').textContent = 'Loading 65k routes…';
-    const routes = await loadDataset('data/routes.json');
-    const hits = routes.filter((r) => r.departure_airport_iata === from && r.arrival_airport_iata === to);
-    if (!hits.length) { $('#routeResult').innerHTML = `<p>No direct ${from} → ${to} route in the dataset. Try the reverse, or add the route via a PR!</p>`; return; }
-    const airlines = [...new Set(hits.map((h) => h.airline_iata || h.airline_icao || '—'))];
-    $('#routeResult').innerHTML = `<p><strong>${hits.length}</strong> direct ${from} → ${to} route${hits.length > 1 ? 's' : ''} served by: ${airlines.join(', ')}</p>`;
+    result.textContent = 'Checking the route snapshot…';
+    try {
+      const { data, asOf } = await loadDataset('data/nonstop.json');
+      const hit = data.find((r) => r.from === from && r.to === to);
+      result.textContent = hit
+        ? `${from} → ${to} · ${hit.distance_km.toLocaleString()} km. Listed in the ${asOf} snapshot. Includes upcoming services. Check dates with the airline.`
+        : `${from} → ${to} was absent from the ${asOf} snapshot. Seasonal routes may be missing.`;
+    } catch {
+      result.textContent = 'Could not load the route snapshot. Please try again.';
+    }
   });
 }
 
-initExplorer().then(() => { renderWizard(); renderPlayground(); });
+initExplorer().then(() => { renderWizard(); renderPlayground(); renderDates(); });

@@ -64,3 +64,9 @@ footer { text-align: center; color: var(--muted); padding: 40px 20px; font-size:
 .contribute { text-align: center; }
 .contribute .btn { margin-top: 8px; }
 @media (max-width: 640px) { .toolbar { flex-direction: column; } .hero { padding: 48px 16px 40px; } }
+
+.sources { margin-bottom: 20px; }
+.sources ul { padding-left: 20px; line-height: 1.8; }
+summary { cursor: pointer; font-weight: 600; }
+.play p, .sources li { overflow-wrap: anywhere; }
+.play input { min-width: 0; max-width: 100%; }

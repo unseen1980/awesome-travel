@@ -10,6 +10,10 @@ A curated list of awesome travel resources to help you build the next travel app
 
 🌐 **Interactive explorer:** [unseen1980.github.io/awesome-travel](https://unseen1980.github.io/awesome-travel/) — search, filter and try the data in the browser.
 
+[Dataset versions and licenses](DATA.md) · [REST API](Rest%20Api/README.md) · [Machine-readable metadata](datasets.json)
+
+The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](https://whatflieswhere.com/data/routes) under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). It covers airport pairs and distances for noncommercial use. The [2016 archive](Routes/routes.json) contains historical airline records. The MIT license covers the code. Data licenses vary by source.
+
 **Star [the repository](https://github.com/unseen1980/awesome-travel) before submitting a pull request.** Stars do not guarantee acceptance, but helps!
 
 ### Flights

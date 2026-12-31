@@ -3,7 +3,8 @@ export interface Airport {
   name: string;
   latitude_deg: number;
   longitude_deg: number;
-  elevation_ft: number;
+  elevation_ft: number | null;
+  historical?: boolean;
   continent: string;
   municipality: string | number;
 }
@@ -35,7 +36,7 @@ export interface Aircraft {
 
 /** Country names keyed by language code, e.g. { en: 'Greece', de: 'Griechenland', ... },
  * plus a numeric `tel` dialing code. */
-export type CountryNames = Record<string, string | number>;
+export type CountryNames = Record<string, string | number | null>;
 
 export interface Route {
   airline_iata: string | null;
@@ -56,6 +57,7 @@ export interface City {
   time_zone: string;
   name_translations: Record<string, string>;
   country_code: string;
+  code_type?: 'airport';
 }
 
 export interface Alliance {

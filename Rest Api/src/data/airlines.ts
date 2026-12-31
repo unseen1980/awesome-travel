@@ -40,7 +40,8 @@ export async function listAirlines(filters: AirlineFilters): Promise<Airline[]> 
 /** Lookup by IATA or ICAO code (case-insensitive). */
 export async function getAirline(code: string): Promise<Airline | undefined> {
   const upper = code.trim().toUpperCase();
-  return (await load()).find((a) => a.iata?.toUpperCase() === upper || a.icao?.toUpperCase() === upper);
+  const matches = (await load()).filter((a) => a.iata?.toUpperCase() === upper || a.icao?.toUpperCase() === upper);
+  return matches.find((a) => a.is_active) ?? matches[0];
 }
 
 export async function getAirlineStats(): Promise<{

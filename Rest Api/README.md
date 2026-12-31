@@ -1,12 +1,7 @@
 # awesome-travel API
 
-A small, dependency-light REST API over the datasets in this repository —
-**8,904 airports, 5,929 airlines, 310 aircraft types, 240 countries
-(14 languages), 64,964 routes, 9,369 cities and 4 airline alliances**.
-Every dataset is loaded once at startup and served from memory; each one
-lives in its repo-root folder (`Airports/`, `Airlines/`, ...) as the single
-source of truth — the build copies them into `dist/data/` so the server
-also works standalone.
+The API serves the bundled [datasets](../datasets.json). Check [source and license notes](../DATA.md) before reuse.
+Data loads on first request and stays in memory. The production build copies snapshots and notices to `dist/data/`.
 
 ## Quick start
 
@@ -44,7 +39,9 @@ Run the tests with `npm test`.
 | `GET /api/aircraft/:code` | Single aircraft by code (e.g. `738`) |
 | `GET /api/countries` | Countries in 14 languages; `?q`, `?lang`, `?limit`, `?offset` |
 | `GET /api/countries/:name?lang=en` | Single country by name in the given language |
-| `GET /api/routes` | All routes; `?from`, `?to`, `?airline`, `?codeshare`, `?limit`, `?offset` |
+| `GET /api/datasets` | Bundled file versions, counts, update dates, sources and licenses |
+| `GET /api/routes/nonstop` | WhatFliesWhere snapshot, always paginated. Optional `from`, `to`, `limit`, `offset`. Includes attribution in `dataset`. [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| `GET /api/routes` | Historical airline records from July 2016; `?from`, `?to`, `?airline`, `?codeshare`, `?limit`, `?offset` |
 | `GET /api/routes/stats` | Route counts (total, distinct airlines, distinct pairs) |
 | `GET /api/cities` | All cities; `?q`, `?country_code`, `?time_zone`, `?limit`, `?offset` |
 | `GET /api/cities/:code` | Single city by code (e.g. `AAL`) |
@@ -53,7 +50,7 @@ Run the tests with `npm test`.
 | `GET /api/alliances/:name` | Single alliance by name (e.g. `Star%20Alliance`) |
 | `GET /api/alliances/airline/:code` | Alliance an airline IATA code belongs to |
 
-Every list returns the full dataset when called without query params, and
+Except for the nonstop snapshot, every list returns the full dataset when called without query params, and
 `{ "data": [...], "total": ..., "limit": ..., "offset": ... }` once any
 filter/pagination param is present. `limit` defaults to 50 (max 200);
 `offset` defaults to 0.
@@ -65,6 +62,7 @@ filter/pagination param is present. `limit` defaults to 50 (max 200);
 curl 'http://localhost:3000/api/airlines?iata=BA&active=true'
 
 # Routes between two airports
+curl 'http://localhost:3000/api/routes/nonstop?from=LHR&to=JFK'
 curl 'http://localhost:3000/api/routes?from=LHR&to=JFK&limit=5'
 
 # A country looked up in German
@@ -121,3 +119,9 @@ Returns `{ "airport": { ... }, "distanceKm": 0.5 }` (haversine distance).
 | `continent` | `AF`, `AN`, `AS`, `EU`, `NA`, `OC`, `SA` |
 | `municipality` | City served (may be `0` when unknown) |
 | `type` | `large_airport`, `medium_airport`, `small_airport`, `heliport`, `seaplane_base`, `closed` |
+
+## Snapshot semantics
+
+[WhatFliesWhere](https://whatflieswhere.com/data/routes) pairs include upcoming service. A missing pair does not rule out seasonal flights. Distances are in kilometers. We removed coordinates, shortened keys and converted the CSV to JSON. Commercial deployments should exclude this dataset unless separately licensed.
+
+`/api/stats` retains its original seven counts. `/api/datasets` describes bundled files only. If you override data paths, supply a matching `DATASET_MANIFEST` and `NONSTOP_DATA` for the new route feed. Airport results marked `historical` are excluded from nearest searches. Unknown elevation and missing dialing prefixes are null. A city with `code_type: "airport"` uses the airport identifier for its municipality.

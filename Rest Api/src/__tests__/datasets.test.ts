@@ -2,13 +2,14 @@ import request from 'supertest';
 import createApp from '../app';
 
 const app = createApp();
+const manifest = require('../../../datasets.json');
 
 describe('GET /api/airlines', () => {
   it('returns the full dataset without query params', async () => {
     const res = await request(app).get('/api/airlines');
     expect(res.status).toBe(200);
     expect(Array.isArray(res.body)).toBe(true);
-    expect(res.body.length).toBe(5929);
+    expect(res.body.length).toBe(manifest.airlines.count);
   });
 
   it('searches and filters, then paginates', async () => {
@@ -41,8 +42,8 @@ describe('GET /api/airlines', () => {
   it('returns stats', async () => {
     const res = await request(app).get('/api/airlines/stats');
     expect(res.status).toBe(200);
-    expect(res.body.total).toBe(5929);
-    expect(res.body.active + res.body.inactive).toBe(5929);
+    expect(res.body.total).toBe(manifest.airlines.count);
+    expect(res.body.active + res.body.inactive).toBe(manifest.airlines.count);
   });
 });
 
@@ -147,13 +148,42 @@ describe('GET /api/stats', () => {
     const res = await request(app).get('/api/stats');
     expect(res.status).toBe(200);
     expect(res.body).toEqual({
-      airports: 8904,
-      airlines: 5929,
-      aircraft: 310,
-      countries: 240,
+      airports: manifest.airports.count,
+      airlines: manifest.airlines.count,
+      aircraft: manifest.aircraft.count,
+      countries: manifest.countries.count,
       routes: 64964,
-      cities: 9369,
+      cities: manifest.cities.count,
       alliances: 4,
     });
+  });
+});
+
+describe('dataset releases', () => {
+  it('keeps archive codes and serves current airport, aircraft, city and country records', async () => {
+    for (const [url, key, value] of [
+      ['airports/isl', 'continent', 'EU'], ['airports/TXL', 'historical', true], ['airports/PKX', 'iata', 'PKX'],
+      ['aircraft/7M8', 'code', '7M8'], ['cities/IEV', 'name', 'Kyiv'],
+      ['countries/Eswatini', 'tel', 268], ['airlines/AZ', 'name', 'ITA Airways'],
+      ['alliances/airline/SK', 'name', 'SkyTeam'],
+    ] as const) {
+      const res = await request(app).get('/api/' + url).expect(200);
+      expect(res.body[key]).toBe(value);
+    }
+  });
+
+  it('separates dated nonstop pairs from historical airline records', async () => {
+    const { body } = await request(app).get('/api/routes/nonstop?from=lhr&to=jfk').expect(200);
+    expect(body.total).toBe(1);
+    expect(body.data[0]).toMatchObject({ from: 'LHR', to: 'JFK', distance_km: expect.any(Number) });
+    expect(body.dataset.license).toBe('CC BY-NC 4.0');
+    expect(body.dataset.asOf).toMatch(/^20\d\d-\d\d-\d\d$/);
+    expect(body.dataset.source).toBe('https://whatflieswhere.com/data/routes');
+    await request(app).get('/api/routes/nonstop?airline=BA').expect(400);
+    await request(app).get('/api/routes/nonstop?from=JFK1').expect(400);
+    await request(app).get('/api/routes/nonstop?limit=201').expect(400);
+    const meta = await request(app).get('/api/datasets').expect(200);
+    expect(meta.body.nonstop).toEqual(body.dataset);
+    expect(meta.body.routes.historical).toBe(true);
   });
 });

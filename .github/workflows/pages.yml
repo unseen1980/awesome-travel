@@ -5,6 +5,10 @@ on:
     paths:
       - '.github/workflows/pages.yml'
       - 'README.md'
+      - 'DATA.md'
+      - 'datasets.json'
+      - 'Alliances/**'
+      - 'Cities/**'
       - 'docs/**'
       - 'scripts/generate-data.mjs'
       - 'Airports/**'

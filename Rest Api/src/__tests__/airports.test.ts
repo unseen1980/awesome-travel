@@ -2,6 +2,7 @@ import request from 'supertest';
 import createApp from '../app';
 
 const app = createApp();
+const manifest = require('../../../datasets.json');
 
 describe('GET /api/airports', () => {
   it('returns the full IATA-keyed map without query params', async () => {
@@ -65,7 +66,7 @@ describe('GET /api/airports/stats and /health', () => {
   it('returns stats totalling all airports', async () => {
     const res = await request(app).get('/api/airports/stats');
     expect(res.status).toBe(200);
-    expect(res.body.total).toBe(8904);
+    expect(res.body.total).toBe(manifest.airports.count);
     expect(res.body.byContinent).toHaveProperty('EU');
   });
 

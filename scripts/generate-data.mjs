@@ -42,6 +42,10 @@ const datasets = [
   ['Airports/airports_by_IATA.json', 'airports_by_IATA.json'],
   ['Airlines/airlines.json', 'airlines.json'],
   ['Aircrafts/planes.json', 'planes.json'],
+  ['Routes/nonstop.json', 'nonstop.json'],
+  ['datasets.json', 'datasets.json'],
+  ['Countries/UNICODE-LICENSE.txt', 'UNICODE-LICENSE.txt'],
+  ['DATA.md', 'DATA.md'],
   ['Routes/routes.json', 'routes.json'],
   ['Countries/240_countries_in_14_languages.json', 'countries.json'],
 ];

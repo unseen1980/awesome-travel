@@ -8,6 +8,7 @@ import countryRouter from './routes/countries';
 import routeRouter from './routes/routes';
 import cityRouter from './routes/cities';
 import allianceRouter from './routes/alliances';
+import { datasets } from './data/datasets';
 import statsRouter from './routes/stats';
 
 export function createApp() {
@@ -48,7 +49,9 @@ export function createApp() {
         'GET /api/aircraft/:code': 'Single aircraft by code (e.g. /api/aircraft/738)',
         'GET /api/countries': 'Countries in 14 languages; supports ?q, ?lang, ?limit, ?offset',
         'GET /api/countries/:name?lang=en': 'Single country by name in the given language',
-        'GET /api/routes': 'All routes; supports ?from, ?to, ?airline, ?codeshare, ?limit, ?offset',
+        'GET /api/datasets': 'Bundled dataset versions, dates, counts and licenses',
+        'GET /api/routes/nonstop': 'WhatFliesWhere snapshot (CC BY-NC 4.0), paginated by from and to',
+        'GET /api/routes': 'Historical airline records; supports ?from, ?to, ?airline, ?codeshare, ?limit, ?offset',
         'GET /api/routes/stats': 'Route counts (total, distinct airlines, distinct pairs)',
         'GET /api/cities': 'All cities; supports ?q, ?country_code, ?time_zone, ?limit, ?offset',
         'GET /api/cities/:code': 'Single city by code (e.g. /api/cities/AAL)',
@@ -60,6 +63,14 @@ export function createApp() {
         'GET /health': 'Health check',
       },
     });
+  });
+
+  app.get('/api/datasets', async (_req, res, next) => {
+    try {
+      res.json(await datasets());
+    } catch (err) {
+      next(err);
+    }
   });
 
   app.use('/api/airports', airportRouter);

@@ -1,0 +1,62 @@
+name: Refresh travel datasets
+on:
+  schedule:
+    - cron: '23 6 8 * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Validate and show changes without opening a pull request
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: refresh-travel-data
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Fetch and validate source data
+        run: |
+          python3 scripts/refresh.py
+          python3 -B scripts/datasets.py --update
+          node scripts/generate-data.mjs
+      - name: Build and test the API
+        working-directory: Rest Api
+        run: |
+          npm ci --ignore-scripts
+          npm run build
+          npm test -- --runInBand
+      - name: Review changes
+        run: |
+          git add -- Aircrafts Airports Cities Countries "Ip's per country" Maps Routes/nonstop.json datasets.json
+          git diff --cached --check
+          git diff --cached --stat >> "$GITHUB_STEP_SUMMARY"
+      - name: Propose updates
+        if: github.event_name == 'schedule' || !inputs.dry_run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --cached --quiet; then
+            echo "Snapshots unchanged."
+            exit 0
+          fi
+          branch="data/refresh-$(date -u +%Y-%m)"
+          if [[ -n "$(gh pr list --head "$branch" --base master --state open --json number --jq '.[].number')" ]]; then
+            echo "Review the existing monthly proposal first."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git commit -m "Refresh travel data $(date -u +%F)"
+          gh auth setup-git
+          git push origin "$branch"
+          gh pr create --base master --head "$branch" --title "Refresh travel data $(date -u +%Y-%m)" \
+            --body "Validated the new snapshots, built Pages and tested the REST API. Review datasets.json and DATA.md, especially changed airport codes and attribution. Airline status and alliance membership require separate manual review."

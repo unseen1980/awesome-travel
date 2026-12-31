@@ -10,8 +10,9 @@ async function load(): Promise<Map<string, AirportRecord>> {
   const parsed = await loadRaw();
   cache = new Map(
     Object.entries(parsed).map(([iata, airport]) => [
-      iata.toUpperCase(),
-      { ...airport, iata: iata.toUpperCase() },
+      // Historical "isl" (Venezuela) must not shadow current ISL (Türkiye).
+      iata,
+      { ...airport, iata },
     ]),
   );
   return cache;
@@ -55,6 +56,7 @@ export async function nearestAirport(
   const airports = await load();
   let best: { airport: AirportRecord; distanceKm: number } | null = null;
   for (const airport of airports.values()) {
+    if (airport.historical) continue;
     const distanceKm = haversineKm(lat, lng, airport.latitude_deg, airport.longitude_deg);
     if (!best || distanceKm < best.distanceKm) {
       best = { airport, distanceKm };
