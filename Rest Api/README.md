@@ -1,8 +1,12 @@
-# awesome-travel Airports API
+# awesome-travel API
 
-A small, dependency-light REST API over a dataset of **8,904 airports** (name,
-coordinates, elevation, continent, municipality), keyed by IATA code.
-The dataset is loaded once at startup, so lookups are served from memory.
+A small, dependency-light REST API over the datasets in this repository —
+**8,904 airports, 5,929 airlines, 310 aircraft types, 240 countries
+(14 languages), 64,964 routes, 9,369 cities and 4 airline alliances**.
+Every dataset is loaded once at startup and served from memory; each one
+lives in its repo-root folder (`Airports/`, `Airlines/`, ...) as the single
+source of truth — the build copies them into `dist/data/` so the server
+also works standalone.
 
 ## Quick start
 
@@ -28,12 +32,49 @@ Run the tests with `npm test`.
 | --- | --- |
 | `GET /` | API index (lists endpoints) |
 | `GET /health` | Health check: `{ "status": "ok" }` |
+| `GET /api/stats` | Record counts for every dataset |
 | `GET /api/airports` | All airports as an IATA-keyed map; add query params to search/filter/paginate |
 | `GET /api/airports/:code` | Single airport by IATA code (case-insensitive) |
 | `GET /api/airports/nearest?lat=&lng=` | Nearest airport to given coordinates, with `distanceKm` |
-| `GET /api/airports/stats` | Counts by continent and type |
+| `GET /api/airports/stats` | Airport counts by continent and type |
+| `GET /api/airlines` | All airlines; `?q`, `?iata`, `?icao`, `?country`, `?active`, `?limit`, `?offset` |
+| `GET /api/airlines/:code` | Single airline by IATA or ICAO code |
+| `GET /api/airlines/stats` | Airline counts by country and activity |
+| `GET /api/aircraft` | All aircraft types; `?q`, `?limit`, `?offset` |
+| `GET /api/aircraft/:code` | Single aircraft by code (e.g. `738`) |
+| `GET /api/countries` | Countries in 14 languages; `?q`, `?lang`, `?limit`, `?offset` |
+| `GET /api/countries/:name?lang=en` | Single country by name in the given language |
+| `GET /api/routes` | All routes; `?from`, `?to`, `?airline`, `?codeshare`, `?limit`, `?offset` |
+| `GET /api/routes/stats` | Route counts (total, distinct airlines, distinct pairs) |
+| `GET /api/cities` | All cities; `?q`, `?country_code`, `?time_zone`, `?limit`, `?offset` |
+| `GET /api/cities/:code` | Single city by code (e.g. `AAL`) |
+| `GET /api/cities/nearest?lat=&lng=` | Nearest city to given coordinates, with `distanceKm` |
+| `GET /api/alliances` | All airline alliances; `?q`, `?limit`, `?offset` |
+| `GET /api/alliances/:name` | Single alliance by name (e.g. `Star%20Alliance`) |
+| `GET /api/alliances/airline/:code` | Alliance an airline IATA code belongs to |
 
-### List: search, filter, pagination
+Every list returns the full dataset when called without query params, and
+`{ "data": [...], "total": ..., "limit": ..., "offset": ... }` once any
+filter/pagination param is present. `limit` defaults to 50 (max 200);
+`offset` defaults to 0.
+
+### Examples
+
+```sh
+# Airlines by IATA code / activity
+curl 'http://localhost:3000/api/airlines?iata=BA&active=true'
+
+# Routes between two airports
+curl 'http://localhost:3000/api/routes?from=LHR&to=JFK&limit=5'
+
+# A country looked up in German
+curl 'http://localhost:3000/api/countries/Griechenland?lang=de'
+
+# Which alliance is Lufthansa in?
+curl http://localhost:3000/api/alliances/airline/LH
+```
+
+## Airports
 
 ```sh
 # Search by name or IATA code (case-insensitive)

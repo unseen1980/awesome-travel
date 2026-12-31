@@ -1,31 +1,9 @@
 import { Router, Request, Response, NextFunction } from 'express';
 import { getAirport, listAirports, nearestAirport, getStats } from '../data/airports';
+import { parsePagination, hasQueryParams, paginate, strParam } from './pagination';
 
 const router = Router();
-const DEFAULT_LIMIT = 50;
-const MAX_LIMIT = 200;
-
-function parsePagination(req: Request): { limit: number; offset: number } | { error: string } {
-  const limitRaw = req.query.limit;
-  const offsetRaw = req.query.offset;
-  let limit = DEFAULT_LIMIT;
-  let offset = 0;
-  if (limitRaw !== undefined) {
-    const parsed = Number(limitRaw);
-    if (!Number.isInteger(parsed) || parsed < 1 || parsed > MAX_LIMIT) {
-      return { error: `limit must be an integer between 1 and ${MAX_LIMIT}` };
-    }
-    limit = parsed;
-  }
-  if (offsetRaw !== undefined) {
-    const parsed = Number(offsetRaw);
-    if (!Number.isInteger(parsed) || parsed < 0) {
-      return { error: 'offset must be a non-negative integer' };
-    }
-    offset = parsed;
-  }
-  return { limit, offset };
-}
+const LIST_PARAMS = ['q', 'continent', 'type', 'limit', 'offset'];
 
 router.get('/nearest', async (req: Request, res: Response, next: NextFunction) => {
   const lat = Number(req.query.lat);
@@ -58,8 +36,9 @@ router.get('/stats', async (_req: Request, res: Response, next: NextFunction) =>
 // With any filter/pagination param -> { data, total, limit, offset }.
 router.get('/', async (req: Request, res: Response, next: NextFunction) => {
   try {
-    const hasParams = ['q', 'continent', 'type', 'limit', 'offset'].some((k) => req.query[k] !== undefined);
-    if (!hasParams) {
+    // Backwards compatible: no query params -> the full IATA-keyed map, as before.
+    // With any filter/pagination param -> { data, total, limit, offset }.
+    if (!hasQueryParams(req, LIST_PARAMS)) {
       const airports = await listAirports({});
       const map: Record<string, unknown> = {};
       for (const record of airports) {
@@ -76,17 +55,11 @@ router.get('/', async (req: Request, res: Response, next: NextFunction) => {
       return;
     }
     const records = await listAirports({
-      q: typeof req.query.q === 'string' ? req.query.q : undefined,
-      continent: typeof req.query.continent === 'string' ? req.query.continent : undefined,
-      type: typeof req.query.type === 'string' ? req.query.type : undefined,
+      q: strParam(req, 'q'),
+      continent: strParam(req, 'continent'),
+      type: strParam(req, 'type'),
     });
-    const page = records.slice(pagination.offset, pagination.offset + pagination.limit);
-    res.json({
-      data: page,
-      total: records.length,
-      limit: pagination.limit,
-      offset: pagination.offset,
-    });
+    res.json(paginate(records, pagination));
   } catch (err) {
     next(err);
   }

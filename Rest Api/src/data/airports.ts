@@ -1,23 +1,13 @@
-import { promises as fs, existsSync } from 'fs';
-import path from 'path';
 import { Airport, AirportRecord, AirportStats } from '../types';
+import { loadJson } from './loader';
 
-// Single source of truth: the repo-root Airports/ dataset. In dev (ts-node /
-// ts-jest) this resolves from src/data; after `npm run build` the file is
-// copied to dist/data and the first candidate wins.
-const candidates = [
-  process.env.AIRPORTS_DATA,
-  path.join(__dirname, 'airports_by_IATA.json'),
-  path.join(__dirname, '..', '..', '..', 'Airports', 'airports_by_IATA.json'),
-].filter(Boolean) as string[];
-const dataPath = candidates.find((p) => existsSync(p)) ?? candidates[0];
+const loadRaw = loadJson<Record<string, Airport>>('Airports/airports_by_IATA.json', 'airports_by_IATA.json', 'AIRPORTS_DATA');
 
 let cache: Map<string, AirportRecord> | null = null;
 
 async function load(): Promise<Map<string, AirportRecord>> {
   if (cache) return cache;
-  const raw = await fs.readFile(dataPath, 'utf8');
-  const parsed: Record<string, Airport> = JSON.parse(raw);
+  const parsed = await loadRaw();
   cache = new Map(
     Object.entries(parsed).map(([iata, airport]) => [
       iata.toUpperCase(),
