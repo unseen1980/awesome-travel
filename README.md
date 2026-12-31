@@ -24,7 +24,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | Sabre          | Sabre® Dev Studio                | [Go!](https://developer.sabre.com/product-catalog)                                              |
 | Galileo        | Travelopro Galileo GDS API       | [Go!](https://www.travelopro.com/galileo-gds-api-integration.php)                               |
 | Amadeus        | Amadeus Travel APIs              | [Go!](https://developers.amadeus.com)                                                           |
-| Rome2rio       | Rome2rio API partner program     | [Go!](https://www.rome2rio.com/documentation/)                                                  |
+| Rome2rio       | Rome2rio API partner program     | [Go!](https://www.rome2rio.com/)                                                  |
 | Travelfusion   | Travelfusion search and book api | [Go!](https://xmldocs.travelfusion.com/travelfusion-direct-connect-xml-api/search-and-book-api) |
 | Ebookers       | Ebookers API                     | [Go!](https://www.ebookers.com/p/network-affiliate)                                             |
 | Allmyles       | Allmyles Flights API             | [Go!](https://docs.allmyles.com/)                                                               |
@@ -74,7 +74,6 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | Hotels.com  | Hotels.com API                 | [Go!](https://rapidapi.com/apidojo/api/hotels4)       |
 | Tripadvisor | Tripadvisor Content API        | [Go!](https://developer-tripadvisor.com/content-api/) |
 | Stay22      | Hotels Close to Events API     | [Go!](https://www.stay22.com/docs)                    |
-| Zumata      | Multi-Source Hotel Booking API | [Go!](https://zumata.com)                             |
 | Allmyles    | Allmyles Hotels API            | [Go!](https://docs.allmyles.com/)                     |
 | Airbnb      | Airbnb API                     | [Go!](https://www.airbnb.co.uk/partner)               |
 | Booking.com | Booking.com API                | [Go!](https://developers.booking.com/api)             |
@@ -109,7 +108,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | API         | Description                                 | Link                                                                |
 | ----------- | ------------------------------------------- | ------------------------------------------------------------------- |
 | MMK Systems | Booking Manager API                         | [Go!](https://app.swaggerhub.com/apis-docs/mmksystems/bm-api/2.0.0) |
-| Sedna       | Sedna API. Сan give a description for free  | [Go!](https://www.sednasystem.io/our-services/sedna-api/)           |
+| Sedna       | Sedna API. Сan give a description for free  | [Go!](https://www.sednasystem.io/)           |
 | NauSYS      | NauSYS API. Сan give a description for free | [Go!](https://www.nausys.com/)                                      |
 
 ### Cruises
@@ -133,7 +132,6 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 
 | API           | Description                                                    | Link                                                               |
 | ------------- | -------------------------------------------------------------- | ------------------------------------------------------------------ |
-| RoadGoat      | Content API for 4.3M cities, towns, countries, & neighborhoods | [Go!](https://www.roadgoat.com/business/cities-api)                |
 | Bucketlist.nl | One published travel or life experience idea per day, with image, theme & destination | [Go!](https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag) |
 | Firecrawl | API for AI agents to search, scrape and interact with the web. Research destinations and get travel pages as Markdown or JSON. Firecrawl Alexandria adds travel sources such as Agoda, Amtrak and U.S. State Department advisories. REST + MCP. | [Go!](https://www.firecrawl.dev/alexandria/categories/travel) |
 | UnveilMap capital streets | Street length of the urban areas of 11 European capitals: km of public streets, OSM street ways, urban area km², street density and walking-time estimates, measured from OpenStreetMap (Dec 2026) inside Natural Earth urban areas. Method documented, CSV, ODbL (© OpenStreetMap contributors), free, no key. | [Go!](https://unveilmap.com/research/walk-every-street-european-capitals/) |
@@ -148,7 +146,6 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 
 | API     | Description                                                                                                                            | Link                                  |
 | ------- | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
-| Warnely | Composite travel-safety scores for 180 countries (UK FCDO + US State + GPI + WGI + live incident wire). OpenAPI 3.1 spec, CC BY 4.0. | [Go!](https://warnely.com/developers) |
 | Diplomatica Factbook | Travel advisories from 8 governments (US, UK, Canada, Japan, Netherlands, New Zealand, France, Taiwan) for each destination on one 1-4 scale, with change history and RSS alerts. JSON API with OpenAPI spec, no key, CORS open; also a no-auth MCP server. Each entry names its source and license. | [Go!](https://diplomatica.io/travel-advisories/) |
 
 ### Visa / Entry requirements
@@ -288,7 +285,6 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | TransportAPI           | Transport data and development | [Go!](https://developer.transportapi.com/)            |
 | YouChina               | Free China entry-readiness guides and visa-free transit eligibility checker | [Go!](https://you-china.com/en/transit) |
 | CoworkingView          | Coworking and private office search API (420+ spaces in Europe and the UAE, no key) | [Go!](https://api.coworkingview.com/v1) |
-| Climatch | Monthly climate normals and climate matches across 31,000+ towns (TerraClimate 1991–2020). Read-only REST + MCP, free, no key; not a weather forecast | [Go!](https://climatch.co/agents) |
 | Rush Hour Planner | Free no-auth API for hourly drive-time forecasts and the best departure, for road routes in the US, UK and Canada | [Go!](https://rushhourplanner.com/openapi.json) |
 | Tip Split MCP | Keyless read-only MCP tool `tip_split` on `https://mcp.coldwa.st/mcp`: restaurant tip, total and per-person share when travelers split a bill, tip on the pre-tax amount, round-up per person, reverse tip percent from a paid total | [Go!](https://z-ax.com/tipsplit/#ai-agent) |
 | TravelKit.dev | Open-source travel developer hub: 9 keyless stateful travel API mock sandboxes (Expedia Rapid, Duffel, Hotelbeds, Booking.com, GetYourGuide, Apaleo, Airwallex, Rail Europe, Avis Budget — independent synthetic test doubles), remote/stdio MCP servers (18 read-only tools: airports, ACRISS/IATA codes, EU261/UK261/US DOT/SHY-YOLCU passenger rights, .ics export, 545-record travel API/MCP catalog), 50 MIT agent skills, and 24 CC BY 4.0 reference datasets. Free, no API key required | [Go!](https://travelkit.dev) |
