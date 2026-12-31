@@ -1,6 +1,6 @@
 <div align="center">
 	<div>
-		<img width="600" src="Assets/airplane_logo.png" alt="Awesome Travel">
+		<img width="240" src="Assets/airplane_logo.svg" alt="Awesome Travel">
 	</div>
 </div>
 
