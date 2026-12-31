@@ -8,7 +8,7 @@
 
 A curated list of awesome travel resources to help you build the next travel app.
 
-[![Website](https://img.shields.io/badge/website-unseen1980.github.io%2Fawesome--travel-blue)](https://unseen1980.github.io/awesome-travel/) — search, filter and try the data in the interactive explorer.
+🌐 **Interactive explorer:** [unseen1980.github.io/awesome-travel](https://unseen1980.github.io/awesome-travel/) — search, filter and try the data in the browser.
 
 **Star [the repository](https://github.com/unseen1980/awesome-travel) before submitting a pull request.** Stars do not guarantee acceptance, but helps!
 
