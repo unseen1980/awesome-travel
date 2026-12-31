@@ -93,6 +93,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | Vacation Rental Protocol | Open CC0 standard by Rouiada Abbas: verify a vacation rental stay offer signed by the host's own domain (Ed25519 keys at /.well-known); open test vectors and a zero-dependency verifier on npm. No API key, no registration | [Go!](https://vacationrentalprotocol.com) |
 | Soho Houses Map Dataset | Open dataset of all 58 Soho House locations (WGS84 GeoJSON & CSV), 2026 membership prices, 28 bedroom rules, 49 private clubs, and nearest non-member hotels. Keyless GeoJSON/CSV, CC BY 4.0 | [Go!](https://github.com/founden-bot/soho-houses-locations) |
 | Points or Cash | 12 hotel price indexes (Las Vegas, Miami, New York and its airports, New Orleans, London, Paris and more): a typical room on each sampled night against a quiet night, with sold-out counts and the event behind it, each night dated. Plus credit card points transfer ratios and current transfer bonuses. Keyless JSON and CSV per city, CC BY 4.0, and a remote MCP server (free, no key). Disclosure: I run it. | [Go!](https://pointsorcash.app/facts) |
+| StayAPI | Real-time hotel data, rates, and guest reviews API for Booking.com, Expedia, Agoda, Tripadvisor, Google Hotels, and Airbnb. REST, API key; 50 free requests on signup; paid plans from $49/month. Disclosure: I built StayAPI. | [Go!](https://stayapi.com/docs) |
 
 ### Car rentals
 
