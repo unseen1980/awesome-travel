@@ -267,6 +267,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | SimBank | Public eSIM plan catalog JSON (190+ destinations), crypto + card checkout | [Go!](https://www.simbank.com/.well-known/esim-catalog.json)     |
 | Inbox eSIM | Public eSIM plan catalog JSON with prices in USD, no key required | [Go!](https://inboxesim.com/feeds/plans.json) |
 | Sim Compared | Travel eSIM, carrier roaming and pocket Wi-Fi prices, checked daily. Remote MCP server (Streamable HTTP), free, no key | [Go!](https://simcompared.com/mcp) |
+| IMBA Wallet | Travel eSIMs for 150+ countries + prepaid virtual Visa/Mastercard cards funded with USDT/TON/BTC via Ed25519 API, OpenAPI 3.0.3 (`agent.json`), and keyless docs MCP (`https://imbawallet.com/mcp/docs`) | [Go!](https://api-docs.imbawallet.com/agent) |
 | goAFK | Travel eSIM plans for 148 countries (no KYC, card/Apple Pay/crypto checkout). Remote MCP server (Streamable HTTP, no key) + Partner API | [Go!](https://goafk.io/docs/mcp) |
 | 100 SIM Price Index | Travel eSIM price per GB for 199 countries and territories, regional medians, one CSV row per country with update date; no key, CC BY 4.0 | [Go!](https://100sim.app/esim-price-index/prices.csv) |
 | Feivora eSIM Travel Tools | Open-source (MIT) JS library + CLI, no key: does a phone model support eSIM (Apple, Google, Samsung rules with source links, region-aware) and how much data a trip needs | [Go!](https://github.com/feivora/esim-travel-tools) |
