@@ -20049,7 +20049,7 @@
       "lon": 32,
       "lat": 49.416668
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Tscherkassy",
       "en": "Cherkassy",
@@ -23523,7 +23523,7 @@
       "lon": 25.966667,
       "lat": 48.266666
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Chernovtsy",
       "en": "Chernovtsy",
@@ -26478,7 +26478,7 @@
       "lon": 35.09446,
       "lat": 48.36874
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Dnepropetrovsk",
       "en": "Dnepropetrovsk",
@@ -26772,7 +26772,7 @@
       "lon": 37.75,
       "lat": 48.083332
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Donetsk",
       "en": "Donetsk",
@@ -40984,7 +40984,7 @@
       "lon": 27,
       "lat": 49.416668
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Chmelnyzkyj",
       "en": "Khmelnitskiy",
@@ -41732,7 +41732,7 @@
       "lon": 36.281185,
       "lat": 49.92078
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Charkiw",
       "en": "Kharkov",
@@ -43759,7 +43759,7 @@
       "lon": 24.707565,
       "lat": 48.887535
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Ivano-Frankovsk",
       "en": "Ivano-Frankovsk",
@@ -49733,7 +49733,7 @@
       "lon": 26.616667,
       "lat": 48.683334
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Kamjanez",
       "en": "Kamenets-podolskiy",
@@ -50724,7 +50724,7 @@
       "lon": 32.3,
       "lat": 48.55
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "en": "Kirovograd",
       "zh-CN": "基洛夫格勒",
@@ -50905,7 +50905,7 @@
       "lon": 32.627777,
       "lat": 46.675278
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "en": "Kherson",
       "zh-CN": "赫尔松",
@@ -51099,7 +51099,7 @@
       "lon": 33.45,
       "lat": 49.1
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "en": "Kremenchug",
       "zh-CN": "克列缅丘格",
@@ -56860,7 +56860,7 @@
       "lon": 37.61667,
       "lat": 48.716667
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Kramatorsk",
       "en": "Kramatorsk",
@@ -58349,7 +58349,7 @@
       "lon": 33.216667,
       "lat": 48.05
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Krivoy Rog",
       "en": "Krivoy Rog",
@@ -64585,7 +64585,7 @@
       "lon": 23.955318,
       "lat": 49.816418
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Lemberg",
       "en": "Lviv",
@@ -70525,7 +70525,7 @@
       "lon": 37.55,
       "lat": 47.1
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "en": "Mariupol",
       "zh-CN": "马里乌波尔",
@@ -73156,7 +73156,7 @@
       "lon": 33.6,
       "lat": 49.966667
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "en": "Mirgorod",
       "zh-CN": "米尔哥罗德",
@@ -76040,7 +76040,7 @@
       "lon": 31.916668,
       "lat": 47.05
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Nikolaev",
       "en": "Nikolaev",
@@ -78536,7 +78536,7 @@
       "lon": 30.676718,
       "lat": 46.44101
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Odessa",
       "en": "Odessa",
@@ -85189,7 +85189,7 @@
       "lon": 34.533333,
       "lat": 49.583332
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "en": "Poltava",
       "zh-CN": "波尔塔瓦",
@@ -93181,7 +93181,7 @@
       "lon": 26.15,
       "lat": 50.6
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Riwne",
       "en": "Rovno",
@@ -94797,7 +94797,7 @@
       "lon": 38.55,
       "lat": 48.9
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "en": "Severodoneck",
       "zh-CN": "北顿涅斯克",
@@ -105549,7 +105549,7 @@
       "lon": 25.6,
       "lat": 49.566666
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Ternopil",
       "en": "Ternopol",
@@ -108423,7 +108423,7 @@
       "lon": 25.333332,
       "lat": 50.75
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Lutsk",
       "en": "Lutsk",
@@ -109461,7 +109461,7 @@
       "lon": 34.783333,
       "lat": 50.933334
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Sumy",
       "en": "Sumy",
@@ -111562,7 +111562,7 @@
       "lon": 28.483334,
       "lat": 49.233334
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Winnyzja",
       "en": "Vinnica",
@@ -112541,7 +112541,7 @@
       "lon": 39.333332,
       "lat": 48.566666
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Lugansk",
       "en": "Lugansk",
@@ -119194,14 +119194,14 @@
   },
   {
     "code": "IEV",
-    "name": "Kiev",
+    "name": "Kyiv",
     "coordinates": {
       "lon": 30.5,
       "lat": 50.45
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
-      "en": "Kiev",
+      "en": "Kyiv",
       "en-GB": "",
       "en-AU": "",
       "de": "Kiew",
@@ -128381,7 +128381,7 @@
       "lon": 28.65,
       "lat": 50.25
     },
-    "time_zone": "Europe/Kiev",
+    "time_zone": "Europe/Kyiv",
     "name_translations": {
       "de": "Schytomyr",
       "en": "Zhitomir",
@@ -160136,5 +160136,3393 @@
       "th": ""
     },
     "country_code": "RU"
+  },
+  {
+    "code": "AEP",
+    "name": "Buenos Aires",
+    "country_code": "AR",
+    "time_zone": "America/Argentina/Buenos_Aires",
+    "coordinates": {
+      "lat": -34.61315,
+      "lon": -58.37723
+    },
+    "name_translations": {
+      "en": "Buenos Aires"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "WTB",
+    "name": "Toowoomba",
+    "country_code": "AU",
+    "time_zone": "Australia/Brisbane",
+    "coordinates": {
+      "lat": -27.56056,
+      "lon": 151.95386
+    },
+    "name_translations": {
+      "en": "Toowoomba"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "WSI",
+    "name": "Sydney",
+    "country_code": "AU",
+    "time_zone": "Australia/Sydney",
+    "coordinates": {
+      "lat": -33.86785,
+      "lon": 151.20732
+    },
+    "name_translations": {
+      "en": "Sydney"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "LBH",
+    "name": "Sydney",
+    "country_code": "AU",
+    "time_zone": "Australia/Sydney",
+    "coordinates": {
+      "lat": -33.86785,
+      "lon": 151.20732
+    },
+    "name_translations": {
+      "en": "Sydney"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "MBW",
+    "name": "Melbourne",
+    "country_code": "AU",
+    "time_zone": "Australia/Melbourne",
+    "coordinates": {
+      "lat": -37.814,
+      "lon": 144.96332
+    },
+    "name_translations": {
+      "en": "Melbourne"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GNJ",
+    "name": "Ganja",
+    "country_code": "AZ",
+    "time_zone": "Asia/Baku",
+    "coordinates": {
+      "lat": 40.68157,
+      "lon": 46.36134
+    },
+    "name_translations": {
+      "en": "Ganja"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GYD",
+    "name": "Baku",
+    "country_code": "AZ",
+    "time_zone": "Asia/Baku",
+    "coordinates": {
+      "lat": 40.37767,
+      "lon": 49.89201
+    },
+    "name_translations": {
+      "en": "Baku"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CRL",
+    "name": "Charleroi",
+    "country_code": "BE",
+    "time_zone": "Europe/Brussels",
+    "coordinates": {
+      "lat": 50.41136,
+      "lon": 4.44448
+    },
+    "name_translations": {
+      "en": "Charleroi"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "OPP",
+    "name": "Salinópolis",
+    "country_code": "BR",
+    "time_zone": "America/Belem",
+    "coordinates": {
+      "lat": -0.62099,
+      "lon": -47.35422
+    },
+    "name_translations": {
+      "en": "Salinópolis"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "JPE",
+    "name": "Paragominas",
+    "country_code": "BR",
+    "time_zone": "America/Belem",
+    "coordinates": {
+      "lat": -2.99565,
+      "lon": -47.35488
+    },
+    "name_translations": {
+      "en": "Paragominas"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "JJD",
+    "name": "Cruz",
+    "country_code": "BR",
+    "time_zone": "America/Fortaleza",
+    "coordinates": {
+      "lat": -2.9211,
+      "lon": -40.17589
+    },
+    "name_translations": {
+      "en": "Cruz"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CJZ",
+    "name": "Cajazeiras",
+    "country_code": "BR",
+    "time_zone": "America/Fortaleza",
+    "coordinates": {
+      "lat": -6.89028,
+      "lon": -38.55528
+    },
+    "name_translations": {
+      "en": "Cajazeiras"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GGF",
+    "name": "Almeirim",
+    "country_code": "BR",
+    "time_zone": "America/Santarem",
+    "coordinates": {
+      "lat": -1.52333,
+      "lon": -52.58167
+    },
+    "name_translations": {
+      "en": "Almeirim"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "UVI",
+    "name": "União da Vitória",
+    "country_code": "BR",
+    "time_zone": "America/Sao_Paulo",
+    "coordinates": {
+      "lat": -26.23,
+      "lon": -51.08639
+    },
+    "name_translations": {
+      "en": "União da Vitória"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "TJL",
+    "name": "Três Lagoas",
+    "country_code": "BR",
+    "time_zone": "America/Campo_Grande",
+    "coordinates": {
+      "lat": -20.78765,
+      "lon": -51.70338
+    },
+    "name_translations": {
+      "en": "Três Lagoas"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GRU",
+    "name": "São Paulo",
+    "country_code": "BR",
+    "time_zone": "America/Sao_Paulo",
+    "coordinates": {
+      "lat": -23.5475,
+      "lon": -46.63611
+    },
+    "name_translations": {
+      "en": "São Paulo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CGH",
+    "name": "São Paulo",
+    "country_code": "BR",
+    "time_zone": "America/Sao_Paulo",
+    "coordinates": {
+      "lat": -23.5475,
+      "lon": -46.63611
+    },
+    "name_translations": {
+      "en": "São Paulo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GIG",
+    "name": "Rio de Janeiro",
+    "country_code": "BR",
+    "time_zone": "America/Sao_Paulo",
+    "coordinates": {
+      "lat": -22.90642,
+      "lon": -43.18223
+    },
+    "name_translations": {
+      "en": "Rio de Janeiro"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SDU",
+    "name": "Rio de Janeiro",
+    "country_code": "BR",
+    "time_zone": "America/Sao_Paulo",
+    "coordinates": {
+      "lat": -22.90642,
+      "lon": -43.18223
+    },
+    "name_translations": {
+      "en": "Rio de Janeiro"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "PYT",
+    "name": "Paracatu",
+    "country_code": "BR",
+    "time_zone": "America/Sao_Paulo",
+    "coordinates": {
+      "lat": -17.22222,
+      "lon": -46.87472
+    },
+    "name_translations": {
+      "en": "Paracatu"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "IZA",
+    "name": "Juiz de Fora",
+    "country_code": "BR",
+    "time_zone": "America/Sao_Paulo",
+    "coordinates": {
+      "lat": -21.76417,
+      "lon": -43.35028
+    },
+    "name_translations": {
+      "en": "Juiz de Fora"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "JJG",
+    "name": "Jaguaruna",
+    "country_code": "BR",
+    "time_zone": "America/Sao_Paulo",
+    "coordinates": {
+      "lat": -28.62145,
+      "lon": -49.02529
+    },
+    "name_translations": {
+      "en": "Jaguaruna"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GUZ",
+    "name": "Guarapari",
+    "country_code": "BR",
+    "time_zone": "America/Sao_Paulo",
+    "coordinates": {
+      "lat": -20.67182,
+      "lon": -40.50196
+    },
+    "name_translations": {
+      "en": "Guarapari"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GGJ",
+    "name": "Guaíra",
+    "country_code": "BR",
+    "time_zone": "America/Sao_Paulo",
+    "coordinates": {
+      "lat": -24.08204,
+      "lon": -54.24622
+    },
+    "name_translations": {
+      "en": "Guaíra"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "VCP",
+    "name": "Campinas",
+    "country_code": "BR",
+    "time_zone": "America/Sao_Paulo",
+    "coordinates": {
+      "lat": -22.90556,
+      "lon": -47.06083
+    },
+    "name_translations": {
+      "en": "Campinas"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CNF",
+    "name": "Belo Horizonte",
+    "country_code": "BR",
+    "time_zone": "America/Sao_Paulo",
+    "coordinates": {
+      "lat": -19.92083,
+      "lon": -43.93778
+    },
+    "name_translations": {
+      "en": "Belo Horizonte"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BUT",
+    "name": "Jakar",
+    "country_code": "BT",
+    "time_zone": "Asia/Thimphu",
+    "coordinates": {
+      "lat": 27.54918,
+      "lon": 90.7525
+    },
+    "name_translations": {
+      "en": "Jakar"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "TZA",
+    "name": "Belize City",
+    "country_code": "BZ",
+    "time_zone": "America/Belize",
+    "coordinates": {
+      "lat": 17.49952,
+      "lon": -88.19756
+    },
+    "name_translations": {
+      "en": "Belize City"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YHH",
+    "name": "Campbell River",
+    "country_code": "CA",
+    "time_zone": "America/Vancouver",
+    "coordinates": {
+      "lat": 50.01634,
+      "lon": -125.24459
+    },
+    "name_translations": {
+      "en": "Campbell River"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YEG",
+    "name": "Edmonton",
+    "country_code": "CA",
+    "time_zone": "America/Edmonton",
+    "coordinates": {
+      "lat": 53.55014,
+      "lon": -113.46871
+    },
+    "name_translations": {
+      "en": "Edmonton"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YND",
+    "name": "Gatineau",
+    "country_code": "CA",
+    "time_zone": "America/Toronto",
+    "coordinates": {
+      "lat": 45.47723,
+      "lon": -75.70164
+    },
+    "name_translations": {
+      "en": "Gatineau"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YHM",
+    "name": "Hamilton",
+    "country_code": "CA",
+    "time_zone": "America/Toronto",
+    "coordinates": {
+      "lat": 43.25011,
+      "lon": -79.84963
+    },
+    "name_translations": {
+      "en": "Hamilton"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YHU",
+    "name": "Montréal",
+    "country_code": "CA",
+    "time_zone": "America/Toronto",
+    "coordinates": {
+      "lat": 45.50884,
+      "lon": -73.58781
+    },
+    "name_translations": {
+      "en": "Montréal"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YMX",
+    "name": "Montréal",
+    "country_code": "CA",
+    "time_zone": "America/Toronto",
+    "coordinates": {
+      "lat": 45.50884,
+      "lon": -73.58781
+    },
+    "name_translations": {
+      "en": "Montréal"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YUL",
+    "name": "Montréal",
+    "country_code": "CA",
+    "time_zone": "America/Toronto",
+    "coordinates": {
+      "lat": 45.50884,
+      "lon": -73.58781
+    },
+    "name_translations": {
+      "en": "Montréal"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ZNA",
+    "name": "Nanaimo",
+    "country_code": "CA",
+    "time_zone": "America/Vancouver",
+    "coordinates": {
+      "lat": 49.16638,
+      "lon": -123.94003
+    },
+    "name_translations": {
+      "en": "Nanaimo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YZG",
+    "name": "Salluit",
+    "country_code": "CA",
+    "time_zone": "America/Toronto",
+    "coordinates": {
+      "lat": 62.20411,
+      "lon": -75.64344
+    },
+    "name_translations": {
+      "en": "Salluit"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YTZ",
+    "name": "Toronto",
+    "country_code": "CA",
+    "time_zone": "America/Toronto",
+    "coordinates": {
+      "lat": 43.65333,
+      "lon": -79.38389
+    },
+    "name_translations": {
+      "en": "Toronto"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YYZ",
+    "name": "Toronto",
+    "country_code": "CA",
+    "time_zone": "America/Toronto",
+    "coordinates": {
+      "lat": 43.65333,
+      "lon": -79.38389
+    },
+    "name_translations": {
+      "en": "Toronto"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CXH",
+    "name": "Vancouver",
+    "country_code": "CA",
+    "time_zone": "America/Vancouver",
+    "coordinates": {
+      "lat": 49.24966,
+      "lon": -123.11934
+    },
+    "name_translations": {
+      "en": "Vancouver"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YWH",
+    "name": "Victoria",
+    "country_code": "CA",
+    "time_zone": "America/Vancouver",
+    "coordinates": {
+      "lat": 48.4359,
+      "lon": -123.35155
+    },
+    "name_translations": {
+      "en": "Victoria"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YTP",
+    "name": "Tofino",
+    "country_code": "CA",
+    "time_zone": "America/Vancouver",
+    "coordinates": {
+      "lat": 49.15314,
+      "lon": -125.90744
+    },
+    "name_translations": {
+      "en": "Tofino"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "MHC",
+    "name": "Dalcahue",
+    "country_code": "CL",
+    "time_zone": "America/Santiago",
+    "coordinates": {
+      "lat": -42.37845,
+      "lon": -73.65011
+    },
+    "name_translations": {
+      "en": "Dalcahue"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NSI",
+    "name": "Yaoundé",
+    "country_code": "CM",
+    "time_zone": "Africa/Douala",
+    "coordinates": {
+      "lat": 3.86667,
+      "lon": 11.51667
+    },
+    "name_translations": {
+      "en": "Yaoundé"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "QSZ",
+    "name": "Shache",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 38.41667,
+      "lon": 77.24056
+    },
+    "name_translations": {
+      "en": "Shache"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "HXD",
+    "name": "Delingha",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 37.376,
+      "lon": 97.37457
+    },
+    "name_translations": {
+      "en": "Delingha"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SHF",
+    "name": "Shihezi",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 44.3023,
+      "lon": 86.03694
+    },
+    "name_translations": {
+      "en": "Shihezi"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "FYN",
+    "name": "Fuyun",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 46.9919,
+      "lon": 89.52115
+    },
+    "name_translations": {
+      "en": "Fuyun"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "WMT",
+    "name": "Zunyi",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 27.68667,
+      "lon": 106.90722
+    },
+    "name_translations": {
+      "en": "Zunyi"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "HQQ",
+    "name": "Anyang",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 36.096,
+      "lon": 114.38278
+    },
+    "name_translations": {
+      "en": "Anyang"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ZZH",
+    "name": "Zaozhuang",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 34.86472,
+      "lon": 117.55417
+    },
+    "name_translations": {
+      "en": "Zaozhuang"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YIC",
+    "name": "Yichun",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 27.83333,
+      "lon": 114.4
+    },
+    "name_translations": {
+      "en": "Yichun"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "WUT",
+    "name": "Xinzhou",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 38.40917,
+      "lon": 112.73333
+    },
+    "name_translations": {
+      "en": "Xinzhou"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "XAI",
+    "name": "Xinyang",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 32.12278,
+      "lon": 114.06556
+    },
+    "name_translations": {
+      "en": "Xinyang"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "WSK",
+    "name": "Wushan",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 31.07749,
+      "lon": 109.87639
+    },
+    "name_translations": {
+      "en": "Wushan"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "WHA",
+    "name": "Wuhu",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 31.1463,
+      "lon": 118.56465
+    },
+    "name_translations": {
+      "en": "Wuhu"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "EHU",
+    "name": "Ezhou",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 30.4,
+      "lon": 114.83333
+    },
+    "name_translations": {
+      "en": "Ezhou"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "HCZ",
+    "name": "Chenzhou",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 25.8,
+      "lon": 113.03333
+    },
+    "name_translations": {
+      "en": "Chenzhou"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BFJ",
+    "name": "Bijie",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 27.30193,
+      "lon": 105.28627
+    },
+    "name_translations": {
+      "en": "Bijie"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BFY",
+    "name": "Bengbu",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 32.94083,
+      "lon": 117.36083
+    },
+    "name_translations": {
+      "en": "Bengbu"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "PEK",
+    "name": "Beijing",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 39.9075,
+      "lon": 116.39723
+    },
+    "name_translations": {
+      "en": "Beijing"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "PKX",
+    "name": "Beijing",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 39.9075,
+      "lon": 116.39723
+    },
+    "name_translations": {
+      "en": "Beijing"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BZX",
+    "name": "Bazhong",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 31.8694,
+      "lon": 106.74432
+    },
+    "name_translations": {
+      "en": "Bazhong"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NZL",
+    "name": "Zhalantun",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 48.00945,
+      "lon": 122.73651
+    },
+    "name_translations": {
+      "en": "Zhalantun"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "FYJ",
+    "name": "Fuyuan",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 48.36346,
+      "lon": 134.29843
+    },
+    "name_translations": {
+      "en": "Fuyuan"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DBC",
+    "name": "Baicheng",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 45.61751,
+      "lon": 122.83302
+    },
+    "name_translations": {
+      "en": "Baicheng"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "UCB",
+    "name": "Ulanqab",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 40.993,
+      "lon": 113.133
+    },
+    "name_translations": {
+      "en": "Ulanqab"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "TWC",
+    "name": "Tumxuk",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 39.86984,
+      "lon": 79.06118
+    },
+    "name_translations": {
+      "en": "Tumxuk"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CQW",
+    "name": "Wulong",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 29.32431,
+      "lon": 107.76056
+    },
+    "name_translations": {
+      "en": "Wulong"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "LLV",
+    "name": "Lüliang",
+    "country_code": "CN",
+    "time_zone": "Asia/Shanghai",
+    "coordinates": {
+      "lat": 37.5192,
+      "lon": 111.14436
+    },
+    "name_translations": {
+      "en": "Lüliang"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "EOH",
+    "name": "Medellín",
+    "country_code": "CO",
+    "time_zone": "America/Bogota",
+    "coordinates": {
+      "lat": 6.245,
+      "lon": -75.57151
+    },
+    "name_translations": {
+      "en": "Medellín"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "JCL",
+    "name": "České Budějovice",
+    "country_code": "CZ",
+    "time_zone": "Europe/Prague",
+    "coordinates": {
+      "lat": 48.97447,
+      "lon": 14.47434
+    },
+    "name_translations": {
+      "en": "České Budějovice"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NRN",
+    "name": "Weeze",
+    "country_code": "DE",
+    "time_zone": "Europe/Berlin",
+    "coordinates": {
+      "lat": 51.62678,
+      "lon": 6.19792
+    },
+    "name_translations": {
+      "en": "Weeze"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "LBC",
+    "name": "Lübeck",
+    "country_code": "DE",
+    "time_zone": "Europe/Berlin",
+    "coordinates": {
+      "lat": 53.86893,
+      "lon": 10.68729
+    },
+    "name_translations": {
+      "en": "Lübeck"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "RKE",
+    "name": "Roskilde",
+    "country_code": "DK",
+    "time_zone": "Europe/Copenhagen",
+    "coordinates": {
+      "lat": 55.64152,
+      "lon": 12.08035
+    },
+    "name_translations": {
+      "en": "Roskilde"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CHE",
+    "name": "Tallinn",
+    "country_code": "EE",
+    "time_zone": "Europe/Tallinn",
+    "coordinates": {
+      "lat": 59.43696,
+      "lon": 24.75353
+    },
+    "name_translations": {
+      "en": "Tallinn"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "HBE",
+    "name": "Alexandria",
+    "country_code": "EG",
+    "time_zone": "Africa/Cairo",
+    "coordinates": {
+      "lat": 31.20176,
+      "lon": 29.91582
+    },
+    "name_translations": {
+      "en": "Alexandria"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CCE",
+    "name": "New Cairo",
+    "country_code": "EG",
+    "time_zone": "Africa/Cairo",
+    "coordinates": {
+      "lat": 30.03,
+      "lon": 31.47
+    },
+    "name_translations": {
+      "en": "New Cairo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GNB",
+    "name": "Grenoble",
+    "country_code": "FR",
+    "time_zone": "Europe/Paris",
+    "coordinates": {
+      "lat": 45.17869,
+      "lon": 5.71479
+    },
+    "name_translations": {
+      "en": "Grenoble"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BVA",
+    "name": "Beauvais",
+    "country_code": "FR",
+    "time_zone": "Europe/Paris",
+    "coordinates": {
+      "lat": 49.43333,
+      "lon": 2.08333
+    },
+    "name_translations": {
+      "en": "Beauvais"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "LGW",
+    "name": "London",
+    "country_code": "GB",
+    "time_zone": "Europe/London",
+    "coordinates": {
+      "lat": 51.50853,
+      "lon": -0.12574
+    },
+    "name_translations": {
+      "en": "London"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "LCY",
+    "name": "London",
+    "country_code": "GB",
+    "time_zone": "Europe/London",
+    "coordinates": {
+      "lat": 51.50853,
+      "lon": -0.12574
+    },
+    "name_translations": {
+      "en": "London"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "LHR",
+    "name": "London",
+    "country_code": "GB",
+    "time_zone": "Europe/London",
+    "coordinates": {
+      "lat": 51.50853,
+      "lon": -0.12574
+    },
+    "name_translations": {
+      "en": "London"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BHD",
+    "name": "Belfast",
+    "country_code": "GB",
+    "time_zone": "Europe/London",
+    "coordinates": {
+      "lat": 54.59682,
+      "lon": -5.92541
+    },
+    "name_translations": {
+      "en": "Belfast"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NBN",
+    "name": "San Antonio de Palé",
+    "country_code": "GQ",
+    "time_zone": "Africa/Malabo",
+    "coordinates": {
+      "lat": -1.4068,
+      "lon": 5.63198
+    },
+    "name_translations": {
+      "en": "San Antonio de Palé"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "TXE",
+    "name": "Takengon",
+    "country_code": "ID",
+    "time_zone": "Asia/Jakarta",
+    "coordinates": {
+      "lat": 4.6212,
+      "lon": 96.8467
+    },
+    "name_translations": {
+      "en": "Takengon"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "FSH",
+    "name": "Singkil",
+    "country_code": "ID",
+    "time_zone": "Asia/Jakarta",
+    "coordinates": {
+      "lat": 2.2874,
+      "lon": 97.7884
+    },
+    "name_translations": {
+      "en": "Singkil"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DTB",
+    "name": "Siborong-Borong",
+    "country_code": "ID",
+    "time_zone": "Asia/Jakarta",
+    "coordinates": {
+      "lat": 2.21251,
+      "lon": 98.97291
+    },
+    "name_translations": {
+      "en": "Siborong-Borong"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "YIA",
+    "name": "Yogyakarta",
+    "country_code": "ID",
+    "time_zone": "Asia/Jakarta",
+    "coordinates": {
+      "lat": -7.80139,
+      "lon": 110.36472
+    },
+    "name_translations": {
+      "en": "Yogyakarta"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "RJM",
+    "name": "Waisai",
+    "country_code": "ID",
+    "time_zone": "Asia/Jayapura",
+    "coordinates": {
+      "lat": -0.2379,
+      "lon": 130.5072
+    },
+    "name_translations": {
+      "en": "Waisai"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "KXB",
+    "name": "Kolaka",
+    "country_code": "ID",
+    "time_zone": "Asia/Makassar",
+    "coordinates": {
+      "lat": -4.0597,
+      "lon": 121.60556
+    },
+    "name_translations": {
+      "en": "Kolaka"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "AAP",
+    "name": "Samarinda",
+    "country_code": "ID",
+    "time_zone": "Asia/Makassar",
+    "coordinates": {
+      "lat": -0.49167,
+      "lon": 117.14583
+    },
+    "name_translations": {
+      "en": "Samarinda"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "LLO",
+    "name": "Palopo",
+    "country_code": "ID",
+    "time_zone": "Asia/Makassar",
+    "coordinates": {
+      "lat": -2.9925,
+      "lon": 120.19694
+    },
+    "name_translations": {
+      "en": "Palopo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BUU",
+    "name": "Muara Bungo",
+    "country_code": "ID",
+    "time_zone": "Asia/Jakarta",
+    "coordinates": {
+      "lat": -1.49018,
+      "lon": 102.1149
+    },
+    "name_translations": {
+      "en": "Muara Bungo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "LNU",
+    "name": "Malinau",
+    "country_code": "ID",
+    "time_zone": "Asia/Makassar",
+    "coordinates": {
+      "lat": 3.58855,
+      "lon": 116.62391
+    },
+    "name_translations": {
+      "en": "Malinau"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "LKM",
+    "name": "Lolak",
+    "country_code": "ID",
+    "time_zone": "Asia/Makassar",
+    "coordinates": {
+      "lat": 0.8755,
+      "lon": 124.0098
+    },
+    "name_translations": {
+      "en": "Lolak"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DHX",
+    "name": "Kediri",
+    "country_code": "ID",
+    "time_zone": "Asia/Jakarta",
+    "coordinates": {
+      "lat": -7.81667,
+      "lon": 112.01667
+    },
+    "name_translations": {
+      "en": "Kediri"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "JBB",
+    "name": "Jember",
+    "country_code": "ID",
+    "time_zone": "Asia/Jakarta",
+    "coordinates": {
+      "lat": -8.17211,
+      "lon": 113.69953
+    },
+    "name_translations": {
+      "en": "Jember"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "HLP",
+    "name": "Jakarta",
+    "country_code": "ID",
+    "time_zone": "Asia/Jakarta",
+    "coordinates": {
+      "lat": -6.21462,
+      "lon": 106.84513
+    },
+    "name_translations": {
+      "en": "Jakarta"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CGK",
+    "name": "Jakarta",
+    "country_code": "ID",
+    "time_zone": "Asia/Jakarta",
+    "coordinates": {
+      "lat": -6.21462,
+      "lon": 106.84513
+    },
+    "name_translations": {
+      "en": "Jakarta"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "JIO",
+    "name": "Tiakur",
+    "country_code": "ID",
+    "time_zone": "Asia/Jayapura",
+    "coordinates": {
+      "lat": -8.15,
+      "lon": 127.795
+    },
+    "name_translations": {
+      "en": "Tiakur"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ETM",
+    "name": "Eilat",
+    "country_code": "IL",
+    "time_zone": "Asia/Jerusalem",
+    "coordinates": {
+      "lat": 29.55805,
+      "lon": 34.94821
+    },
+    "name_translations": {
+      "en": "Eilat"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "JLG",
+    "name": "Jalgaon",
+    "country_code": "IN",
+    "time_zone": "Asia/Kolkata",
+    "coordinates": {
+      "lat": 21.00292,
+      "lon": 75.56602
+    },
+    "name_translations": {
+      "en": "Jalgaon"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "RDP",
+    "name": "Durgapur",
+    "country_code": "IN",
+    "time_zone": "Asia/Kolkata",
+    "coordinates": {
+      "lat": 23.51583,
+      "lon": 87.30801
+    },
+    "name_translations": {
+      "en": "Durgapur"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DGH",
+    "name": "Deoghar",
+    "country_code": "IN",
+    "time_zone": "Asia/Kolkata",
+    "coordinates": {
+      "lat": 24.48983,
+      "lon": 86.69902
+    },
+    "name_translations": {
+      "en": "Deoghar"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DBR",
+    "name": "Darbhanga",
+    "country_code": "IN",
+    "time_zone": "Asia/Kolkata",
+    "coordinates": {
+      "lat": 26.15216,
+      "lon": 85.89707
+    },
+    "name_translations": {
+      "en": "Darbhanga"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CNN",
+    "name": "Kannur",
+    "country_code": "IN",
+    "time_zone": "Asia/Kolkata",
+    "coordinates": {
+      "lat": 11.86752,
+      "lon": 75.35763
+    },
+    "name_translations": {
+      "en": "Kannur"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "AVR",
+    "name": "Amravati",
+    "country_code": "IN",
+    "time_zone": "Asia/Kolkata",
+    "coordinates": {
+      "lat": 20.93333,
+      "lon": 77.75
+    },
+    "name_translations": {
+      "en": "Amravati"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NMI",
+    "name": "Navi Mumbai",
+    "country_code": "IN",
+    "time_zone": "Asia/Kolkata",
+    "coordinates": {
+      "lat": 19.03681,
+      "lon": 73.01582
+    },
+    "name_translations": {
+      "en": "Navi Mumbai"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "IKA",
+    "name": "Tehran",
+    "country_code": "IR",
+    "time_zone": "Asia/Tehran",
+    "coordinates": {
+      "lat": 35.69439,
+      "lon": 51.42151
+    },
+    "name_translations": {
+      "en": "Tehran"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "KKS",
+    "name": "Kashan",
+    "country_code": "IR",
+    "time_zone": "Asia/Tehran",
+    "coordinates": {
+      "lat": 33.98237,
+      "lon": 51.42769
+    },
+    "name_translations": {
+      "en": "Kashan"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "KEF",
+    "name": "Reykjavík",
+    "country_code": "IS",
+    "time_zone": "Atlantic/Reykjavik",
+    "coordinates": {
+      "lat": 64.13548,
+      "lon": -21.89541
+    },
+    "name_translations": {
+      "en": "Reykjavík"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "RKV",
+    "name": "Reykjavík",
+    "country_code": "IS",
+    "time_zone": "Atlantic/Reykjavik",
+    "coordinates": {
+      "lat": 64.13548,
+      "lon": -21.89541
+    },
+    "name_translations": {
+      "en": "Reykjavík"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CIA",
+    "name": "Rome",
+    "country_code": "IT",
+    "time_zone": "Europe/Rome",
+    "coordinates": {
+      "lat": 41.89193,
+      "lon": 12.51133
+    },
+    "name_translations": {
+      "en": "Rome"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "FCO",
+    "name": "Rome",
+    "country_code": "IT",
+    "time_zone": "Europe/Rome",
+    "coordinates": {
+      "lat": 41.89193,
+      "lon": 12.51133
+    },
+    "name_translations": {
+      "en": "Rome"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ADJ",
+    "name": "Amman",
+    "country_code": "JO",
+    "time_zone": "Asia/Amman",
+    "coordinates": {
+      "lat": 31.95522,
+      "lon": 35.94503
+    },
+    "name_translations": {
+      "en": "Amman"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "HND",
+    "name": "Tokyo",
+    "country_code": "JP",
+    "time_zone": "Asia/Tokyo",
+    "coordinates": {
+      "lat": 35.6895,
+      "lon": 139.69171
+    },
+    "name_translations": {
+      "en": "Tokyo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "KIX",
+    "name": "Osaka",
+    "country_code": "JP",
+    "time_zone": "Asia/Tokyo",
+    "coordinates": {
+      "lat": 34.69379,
+      "lon": 135.50107
+    },
+    "name_translations": {
+      "en": "Osaka"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ITM",
+    "name": "Osaka",
+    "country_code": "JP",
+    "time_zone": "Asia/Tokyo",
+    "coordinates": {
+      "lat": 34.69379,
+      "lon": 135.50107
+    },
+    "name_translations": {
+      "en": "Osaka"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NKM",
+    "name": "Nagoya",
+    "country_code": "JP",
+    "time_zone": "Asia/Tokyo",
+    "coordinates": {
+      "lat": 35.18147,
+      "lon": 136.90641
+    },
+    "name_translations": {
+      "en": "Nagoya"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "UKB",
+    "name": "Kobe",
+    "country_code": "JP",
+    "time_zone": "Asia/Tokyo",
+    "coordinates": {
+      "lat": 34.6913,
+      "lon": 135.183
+    },
+    "name_translations": {
+      "en": "Kobe"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NRT",
+    "name": "Narita",
+    "country_code": "JP",
+    "time_zone": "Asia/Tokyo",
+    "coordinates": {
+      "lat": 35.78333,
+      "lon": 140.31667
+    },
+    "name_translations": {
+      "en": "Narita"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CTS",
+    "name": "Sapporo",
+    "country_code": "JP",
+    "time_zone": "Asia/Tokyo",
+    "coordinates": {
+      "lat": 43.06667,
+      "lon": 141.35
+    },
+    "name_translations": {
+      "en": "Sapporo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "OKD",
+    "name": "Sapporo",
+    "country_code": "JP",
+    "time_zone": "Asia/Tokyo",
+    "coordinates": {
+      "lat": 43.06667,
+      "lon": 141.35
+    },
+    "name_translations": {
+      "en": "Sapporo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "AXJ",
+    "name": "Amakusa",
+    "country_code": "JP",
+    "time_zone": "Asia/Tokyo",
+    "coordinates": {
+      "lat": 32.45861,
+      "lon": 130.19306
+    },
+    "name_translations": {
+      "en": "Amakusa"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "WIL",
+    "name": "Nairobi",
+    "country_code": "KE",
+    "time_zone": "Africa/Nairobi",
+    "coordinates": {
+      "lat": -1.28333,
+      "lon": 36.81667
+    },
+    "name_translations": {
+      "en": "Nairobi"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "IKG",
+    "name": "Karakol",
+    "country_code": "KG",
+    "time_zone": "Asia/Bishkek",
+    "coordinates": {
+      "lat": 42.49047,
+      "lon": 78.39197
+    },
+    "name_translations": {
+      "en": "Karakol"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SAI",
+    "name": "Siem Reap",
+    "country_code": "KH",
+    "time_zone": "Asia/Phnom_Penh",
+    "coordinates": {
+      "lat": 13.36179,
+      "lon": 103.86056
+    },
+    "name_translations": {
+      "en": "Siem Reap"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "HAH",
+    "name": "Moroni",
+    "country_code": "KM",
+    "time_zone": "Indian/Comoro",
+    "coordinates": {
+      "lat": -11.70216,
+      "lon": 43.25506
+    },
+    "name_translations": {
+      "en": "Moroni"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ICN",
+    "name": "Seoul",
+    "country_code": "KR",
+    "time_zone": "Asia/Seoul",
+    "coordinates": {
+      "lat": 37.566,
+      "lon": 126.9784
+    },
+    "name_translations": {
+      "en": "Seoul"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GMP",
+    "name": "Seoul",
+    "country_code": "KR",
+    "time_zone": "Asia/Seoul",
+    "coordinates": {
+      "lat": 37.566,
+      "lon": 126.9784
+    },
+    "name_translations": {
+      "en": "Seoul"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "UZR",
+    "name": "Urzhar",
+    "country_code": "KZ",
+    "time_zone": "Asia/Almaty",
+    "coordinates": {
+      "lat": 47.09302,
+      "lon": 81.62939
+    },
+    "name_translations": {
+      "en": "Urzhar"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "USJ",
+    "name": "Usharal",
+    "country_code": "KZ",
+    "time_zone": "Asia/Almaty",
+    "coordinates": {
+      "lat": 46.16926,
+      "lon": 80.94331
+    },
+    "name_translations": {
+      "en": "Usharal"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BXY",
+    "name": "Baikonur",
+    "country_code": "KZ",
+    "time_zone": "Asia/Qostanay",
+    "coordinates": {
+      "lat": 45.61667,
+      "lon": 63.31667
+    },
+    "name_translations": {
+      "en": "Baikonur"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NQZ",
+    "name": "Astana",
+    "country_code": "KZ",
+    "time_zone": "Asia/Almaty",
+    "coordinates": {
+      "lat": 51.1801,
+      "lon": 71.44598
+    },
+    "name_translations": {
+      "en": "Astana"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "UVF",
+    "name": "Vieux Fort",
+    "country_code": "LC",
+    "time_zone": "America/St_Lucia",
+    "coordinates": {
+      "lat": 13.71667,
+      "lon": -60.95
+    },
+    "name_translations": {
+      "en": "Vieux Fort"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "HBT",
+    "name": "Hambantota",
+    "country_code": "LK",
+    "time_zone": "Asia/Colombo",
+    "coordinates": {
+      "lat": 6.1241,
+      "lon": 81.1185
+    },
+    "name_translations": {
+      "en": "Hambantota"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "RML",
+    "name": "Colombo",
+    "country_code": "LK",
+    "time_zone": "Asia/Colombo",
+    "coordinates": {
+      "lat": 6.93548,
+      "lon": 79.84868
+    },
+    "name_translations": {
+      "en": "Colombo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ROB",
+    "name": "Monrovia",
+    "country_code": "LR",
+    "time_zone": "Africa/Monrovia",
+    "coordinates": {
+      "lat": 6.30054,
+      "lon": -10.7969
+    },
+    "name_translations": {
+      "en": "Monrovia"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "MJI",
+    "name": "Tripoli",
+    "country_code": "LY",
+    "time_zone": "Africa/Tripoli",
+    "coordinates": {
+      "lat": 32.88743,
+      "lon": 13.18733
+    },
+    "name_translations": {
+      "en": "Tripoli"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CMN",
+    "name": "Casablanca",
+    "country_code": "MA",
+    "time_zone": "Africa/Casablanca",
+    "coordinates": {
+      "lat": 33.58831,
+      "lon": -7.61138
+    },
+    "name_translations": {
+      "en": "Casablanca"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "HDK",
+    "name": "Kulhudhuffushi",
+    "country_code": "MV",
+    "time_zone": "Indian/Maldives",
+    "coordinates": {
+      "lat": 6.62207,
+      "lon": 73.06998
+    },
+    "name_translations": {
+      "en": "Kulhudhuffushi"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "FND",
+    "name": "Funadhoo",
+    "country_code": "MV",
+    "time_zone": "Indian/Maldives",
+    "coordinates": {
+      "lat": 6.15091,
+      "lon": 73.29013
+    },
+    "name_translations": {
+      "en": "Funadhoo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "TQO",
+    "name": "Tulum",
+    "country_code": "MX",
+    "time_zone": "America/Cancun",
+    "coordinates": {
+      "lat": 20.21173,
+      "lon": -87.46325
+    },
+    "name_translations": {
+      "en": "Tulum"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "TLC",
+    "name": "Toluca",
+    "country_code": "MX",
+    "time_zone": "America/Mexico_City",
+    "coordinates": {
+      "lat": 19.28786,
+      "lon": -99.65324
+    },
+    "name_translations": {
+      "en": "Toluca"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NLU",
+    "name": "Mexico City",
+    "country_code": "MX",
+    "time_zone": "America/Mexico_City",
+    "coordinates": {
+      "lat": 19.42847,
+      "lon": -99.12766
+    },
+    "name_translations": {
+      "en": "Mexico City"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ERS",
+    "name": "Windhoek",
+    "country_code": "NA",
+    "time_zone": "Africa/Windhoek",
+    "coordinates": {
+      "lat": -22.55941,
+      "lon": 17.08323
+    },
+    "name_translations": {
+      "en": "Windhoek"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GEA",
+    "name": "Nouméa",
+    "country_code": "NC",
+    "time_zone": "Pacific/Noumea",
+    "coordinates": {
+      "lat": -22.27407,
+      "lon": 166.44884
+    },
+    "name_translations": {
+      "en": "Nouméa"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "PHG",
+    "name": "Port Harcourt",
+    "country_code": "NG",
+    "time_zone": "Africa/Lagos",
+    "coordinates": {
+      "lat": 4.77742,
+      "lon": 7.0134
+    },
+    "name_translations": {
+      "en": "Port Harcourt"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "RIH",
+    "name": "Río Hato",
+    "country_code": "PA",
+    "time_zone": "America/Panama",
+    "coordinates": {
+      "lat": 8.3794,
+      "lon": -80.16621
+    },
+    "name_translations": {
+      "en": "Río Hato"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "PDM",
+    "name": "Pedasí",
+    "country_code": "PA",
+    "time_zone": "America/Panama",
+    "coordinates": {
+      "lat": 7.53034,
+      "lon": -80.02699
+    },
+    "name_translations": {
+      "en": "Pedasí"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "JAE",
+    "name": "Jaén",
+    "country_code": "PE",
+    "time_zone": "America/Lima",
+    "coordinates": {
+      "lat": -5.70729,
+      "lon": -78.80785
+    },
+    "name_translations": {
+      "en": "Jaén"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NZC",
+    "name": "Nazca",
+    "country_code": "PE",
+    "time_zone": "America/Lima",
+    "coordinates": {
+      "lat": -14.83098,
+      "lon": -74.93895
+    },
+    "name_translations": {
+      "en": "Nazca"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "RDO",
+    "name": "Radom",
+    "country_code": "PL",
+    "time_zone": "Europe/Warsaw",
+    "coordinates": {
+      "lat": 51.40253,
+      "lon": 21.14714
+    },
+    "name_translations": {
+      "en": "Radom"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SIG",
+    "name": "San Juan",
+    "country_code": "PR",
+    "time_zone": "America/Puerto_Rico",
+    "coordinates": {
+      "lat": 18.46633,
+      "lon": -66.10572
+    },
+    "name_translations": {
+      "en": "San Juan"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "OTP",
+    "name": "Otopeni",
+    "country_code": "RO",
+    "time_zone": "Europe/Bucharest",
+    "coordinates": {
+      "lat": 44.55,
+      "lon": 26.06667
+    },
+    "name_translations": {
+      "en": "Otopeni"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BBU",
+    "name": "Bucharest",
+    "country_code": "RO",
+    "time_zone": "Europe/Bucharest",
+    "coordinates": {
+      "lat": 44.43225,
+      "lon": 26.10626
+    },
+    "name_translations": {
+      "en": "Bucharest"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "KVO",
+    "name": "Kraljevo",
+    "country_code": "RS",
+    "time_zone": "Europe/Belgrade",
+    "coordinates": {
+      "lat": 43.72583,
+      "lon": 20.68944
+    },
+    "name_translations": {
+      "en": "Kraljevo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ULV",
+    "name": "Ulyanovsk",
+    "country_code": "RU",
+    "time_zone": "Europe/Ulyanovsk",
+    "coordinates": {
+      "lat": 54.32824,
+      "lon": 48.38657
+    },
+    "name_translations": {
+      "en": "Ulyanovsk"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GSV",
+    "name": "Saratov",
+    "country_code": "RU",
+    "time_zone": "Europe/Saratov",
+    "coordinates": {
+      "lat": 51.54048,
+      "lon": 45.9901
+    },
+    "name_translations": {
+      "en": "Saratov"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ZIA",
+    "name": "Moscow",
+    "country_code": "RU",
+    "time_zone": "Europe/Moscow",
+    "coordinates": {
+      "lat": 55.75204,
+      "lon": 37.61781
+    },
+    "name_translations": {
+      "en": "Moscow"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DME",
+    "name": "Moscow",
+    "country_code": "RU",
+    "time_zone": "Europe/Moscow",
+    "coordinates": {
+      "lat": 55.75204,
+      "lon": 37.61781
+    },
+    "name_translations": {
+      "en": "Moscow"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SVO",
+    "name": "Moscow",
+    "country_code": "RU",
+    "time_zone": "Europe/Moscow",
+    "coordinates": {
+      "lat": 55.75204,
+      "lon": 37.61781
+    },
+    "name_translations": {
+      "en": "Moscow"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "VKO",
+    "name": "Moscow",
+    "country_code": "RU",
+    "time_zone": "Europe/Moscow",
+    "coordinates": {
+      "lat": 55.75204,
+      "lon": 37.61781
+    },
+    "name_translations": {
+      "en": "Moscow"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "RMZ",
+    "name": "Tobolsk",
+    "country_code": "RU",
+    "time_zone": "Asia/Yekaterinburg",
+    "coordinates": {
+      "lat": 58.19807,
+      "lon": 68.25457
+    },
+    "name_translations": {
+      "en": "Tobolsk"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "KCY",
+    "name": "Krasnoyarsk",
+    "country_code": "RU",
+    "time_zone": "Asia/Krasnoyarsk",
+    "coordinates": {
+      "lat": 56.03742,
+      "lon": 92.93136
+    },
+    "name_translations": {
+      "en": "Krasnoyarsk"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ZIX",
+    "name": "Zhigansk",
+    "country_code": "RU",
+    "time_zone": "Asia/Yakutsk",
+    "coordinates": {
+      "lat": 66.76804,
+      "lon": 123.37658
+    },
+    "name_translations": {
+      "en": "Zhigansk"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "VAQ",
+    "name": "Vanavara",
+    "country_code": "RU",
+    "time_zone": "Asia/Krasnoyarsk",
+    "coordinates": {
+      "lat": 60.34679,
+      "lon": 102.28434
+    },
+    "name_translations": {
+      "en": "Vanavara"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "UMS",
+    "name": "Ust-Maya",
+    "country_code": "RU",
+    "time_zone": "Asia/Vladivostok",
+    "coordinates": {
+      "lat": 60.41553,
+      "lon": 134.54405
+    },
+    "name_translations": {
+      "en": "Ust-Maya"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "UKG",
+    "name": "Ust-Kuyga",
+    "country_code": "RU",
+    "time_zone": "Asia/Vladivostok",
+    "coordinates": {
+      "lat": 70.00208,
+      "lon": 135.54876
+    },
+    "name_translations": {
+      "en": "Ust-Kuyga"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SUY",
+    "name": "Suntar",
+    "country_code": "RU",
+    "time_zone": "Asia/Yakutsk",
+    "coordinates": {
+      "lat": 62.16083,
+      "lon": 117.65547
+    },
+    "name_translations": {
+      "en": "Suntar"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "OLZ",
+    "name": "Olyokminsk",
+    "country_code": "RU",
+    "time_zone": "Asia/Yakutsk",
+    "coordinates": {
+      "lat": 60.3743,
+      "lon": 120.4203
+    },
+    "name_translations": {
+      "en": "Olyokminsk"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NZG",
+    "name": "Nizhneangarsk",
+    "country_code": "RU",
+    "time_zone": "Asia/Irkutsk",
+    "coordinates": {
+      "lat": 55.79326,
+      "lon": 109.58029
+    },
+    "name_translations": {
+      "en": "Nizhneangarsk"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DLR",
+    "name": "Dalnerechensk",
+    "country_code": "RU",
+    "time_zone": "Asia/Vladivostok",
+    "coordinates": {
+      "lat": 45.93149,
+      "lon": 133.73906
+    },
+    "name_translations": {
+      "en": "Dalnerechensk"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BQJ",
+    "name": "Batagay",
+    "country_code": "RU",
+    "time_zone": "Asia/Vladivostok",
+    "coordinates": {
+      "lat": 67.65501,
+      "lon": 134.63821
+    },
+    "name_translations": {
+      "en": "Batagay"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ZKP",
+    "name": "Zyryanka",
+    "country_code": "RU",
+    "time_zone": "Asia/Magadan",
+    "coordinates": {
+      "lat": 65.73539,
+      "lon": 150.89387
+    },
+    "name_translations": {
+      "en": "Zyryanka"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "USR",
+    "name": "Ust-Nera",
+    "country_code": "RU",
+    "time_zone": "Asia/Magadan",
+    "coordinates": {
+      "lat": 64.56968,
+      "lon": 143.237
+    },
+    "name_translations": {
+      "en": "Ust-Nera"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SEK",
+    "name": "Srednekolymsk",
+    "country_code": "RU",
+    "time_zone": "Asia/Magadan",
+    "coordinates": {
+      "lat": 67.45588,
+      "lon": 153.70399
+    },
+    "name_translations": {
+      "en": "Srednekolymsk"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "MQJ",
+    "name": "Khonuu",
+    "country_code": "RU",
+    "time_zone": "Asia/Magadan",
+    "coordinates": {
+      "lat": 66.45545,
+      "lon": 143.22294
+    },
+    "name_translations": {
+      "en": "Khonuu"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ARN",
+    "name": "Stockholm",
+    "country_code": "SE",
+    "time_zone": "Europe/Stockholm",
+    "coordinates": {
+      "lat": 59.32938,
+      "lon": 18.06871
+    },
+    "name_translations": {
+      "en": "Stockholm"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BMA",
+    "name": "Stockholm",
+    "country_code": "SE",
+    "time_zone": "Europe/Stockholm",
+    "coordinates": {
+      "lat": 59.32938,
+      "lon": 18.06871
+    },
+    "name_translations": {
+      "en": "Stockholm"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NYO",
+    "name": "Nyköping",
+    "country_code": "SE",
+    "time_zone": "Europe/Stockholm",
+    "coordinates": {
+      "lat": 58.753,
+      "lon": 17.00788
+    },
+    "name_translations": {
+      "en": "Nyköping"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "MMX",
+    "name": "Malmö",
+    "country_code": "SE",
+    "time_zone": "Europe/Stockholm",
+    "coordinates": {
+      "lat": 55.60587,
+      "lon": 13.00073
+    },
+    "name_translations": {
+      "en": "Malmö"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "HLE",
+    "name": "Jamestown",
+    "country_code": "SH",
+    "time_zone": "Atlantic/St_Helena",
+    "coordinates": {
+      "lat": -15.92488,
+      "lon": -5.71816
+    },
+    "name_translations": {
+      "en": "Jamestown"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DSS",
+    "name": "Dakar",
+    "country_code": "SN",
+    "time_zone": "Africa/Dakar",
+    "coordinates": {
+      "lat": 14.6937,
+      "lon": -17.44406
+    },
+    "name_translations": {
+      "en": "Dakar"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ORG",
+    "name": "Paramaribo",
+    "country_code": "SR",
+    "time_zone": "America/Paramaribo",
+    "coordinates": {
+      "lat": 5.86638,
+      "lon": -55.16682
+    },
+    "name_translations": {
+      "en": "Paramaribo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ILS",
+    "name": "San Salvador",
+    "country_code": "SV",
+    "time_zone": "America/El_Salvador",
+    "coordinates": {
+      "lat": 13.68935,
+      "lon": -89.18718
+    },
+    "name_translations": {
+      "en": "San Salvador"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DMK",
+    "name": "Bangkok",
+    "country_code": "TH",
+    "time_zone": "Asia/Bangkok",
+    "coordinates": {
+      "lat": 13.75398,
+      "lon": 100.50144
+    },
+    "name_translations": {
+      "en": "Bangkok"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BKN",
+    "name": "Balkanabat",
+    "country_code": "TM",
+    "time_zone": "Asia/Ashgabat",
+    "coordinates": {
+      "lat": 39.51075,
+      "lon": 54.36713
+    },
+    "name_translations": {
+      "en": "Balkanabat"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GNY",
+    "name": "Şanlıurfa",
+    "country_code": "TR",
+    "time_zone": "Europe/Istanbul",
+    "coordinates": {
+      "lat": 37.16708,
+      "lon": 38.79392
+    },
+    "name_translations": {
+      "en": "Şanlıurfa"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "NKT",
+    "name": "Şırnak",
+    "country_code": "TR",
+    "time_zone": "Europe/Istanbul",
+    "coordinates": {
+      "lat": 37.51393,
+      "lon": 42.45432
+    },
+    "name_translations": {
+      "en": "Şırnak"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ADB",
+    "name": "Gaziemir",
+    "country_code": "TR",
+    "time_zone": "Europe/Istanbul",
+    "coordinates": {
+      "lat": 38.32392,
+      "lon": 27.12918
+    },
+    "name_translations": {
+      "en": "Gaziemir"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "AOE",
+    "name": "Eskişehir",
+    "country_code": "TR",
+    "time_zone": "Europe/Istanbul",
+    "coordinates": {
+      "lat": 39.77667,
+      "lon": 30.52056
+    },
+    "name_translations": {
+      "en": "Eskişehir"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ESB",
+    "name": "Ankara",
+    "country_code": "TR",
+    "time_zone": "Europe/Istanbul",
+    "coordinates": {
+      "lat": 39.91987,
+      "lon": 32.85427
+    },
+    "name_translations": {
+      "en": "Ankara"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "RZV",
+    "name": "Rize",
+    "country_code": "TR",
+    "time_zone": "Europe/Istanbul",
+    "coordinates": {
+      "lat": 41.02083,
+      "lon": 40.52194
+    },
+    "name_translations": {
+      "en": "Rize"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "OGU",
+    "name": "Ordu",
+    "country_code": "TR",
+    "time_zone": "Europe/Istanbul",
+    "coordinates": {
+      "lat": 40.97782,
+      "lon": 37.89047
+    },
+    "name_translations": {
+      "en": "Ordu"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "KFS",
+    "name": "Kastamonu",
+    "country_code": "TR",
+    "time_zone": "Europe/Istanbul",
+    "coordinates": {
+      "lat": 41.37805,
+      "lon": 33.77528
+    },
+    "name_translations": {
+      "en": "Kastamonu"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "KXO",
+    "name": "Kisoro",
+    "country_code": "UG",
+    "time_zone": "Africa/Kampala",
+    "coordinates": {
+      "lat": -1.28538,
+      "lon": 29.68497
+    },
+    "name_translations": {
+      "en": "Kisoro"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "KHX",
+    "name": "Kihihi",
+    "country_code": "UG",
+    "time_zone": "Africa/Kampala",
+    "coordinates": {
+      "lat": -0.75,
+      "lon": 29.7
+    },
+    "name_translations": {
+      "en": "Kihihi"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DCA",
+    "name": "Washington",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 38.89511,
+      "lon": -77.03637
+    },
+    "name_translations": {
+      "en": "Washington"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "RSW",
+    "name": "Fort Myers",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 26.62168,
+      "lon": -81.84059
+    },
+    "name_translations": {
+      "en": "Fort Myers"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "OPF",
+    "name": "Miami",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 25.77427,
+      "lon": -80.19366
+    },
+    "name_translations": {
+      "en": "Miami"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "MCO",
+    "name": "Orlando",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 28.53834,
+      "lon": -81.37924
+    },
+    "name_translations": {
+      "en": "Orlando"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SFB",
+    "name": "Orlando",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 28.53834,
+      "lon": -81.37924
+    },
+    "name_translations": {
+      "en": "Orlando"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ECP",
+    "name": "Panama City Beach",
+    "country_code": "US",
+    "time_zone": "America/Chicago",
+    "coordinates": {
+      "lat": 30.17659,
+      "lon": -85.80549
+    },
+    "name_translations": {
+      "en": "Panama City Beach"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "PIE",
+    "name": "Pinellas Park",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 27.8428,
+      "lon": -82.69954
+    },
+    "name_translations": {
+      "en": "Pinellas Park"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DJT",
+    "name": "West Palm Beach",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 26.71534,
+      "lon": -80.05337
+    },
+    "name_translations": {
+      "en": "West Palm Beach"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "PDK",
+    "name": "Atlanta",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 33.749,
+      "lon": -84.38798
+    },
+    "name_translations": {
+      "en": "Atlanta"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BQK",
+    "name": "Brunswick",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 31.15013,
+      "lon": -81.49147
+    },
+    "name_translations": {
+      "en": "Brunswick"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "MCI",
+    "name": "Kansas City",
+    "country_code": "US",
+    "time_zone": "America/Chicago",
+    "coordinates": {
+      "lat": 39.11417,
+      "lon": -94.62746
+    },
+    "name_translations": {
+      "en": "Kansas City"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "USA",
+    "name": "Concord",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 35.40888,
+      "lon": -80.58158
+    },
+    "name_translations": {
+      "en": "Concord"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ACY",
+    "name": "Atlantic City",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 39.36415,
+      "lon": -74.42306
+    },
+    "name_translations": {
+      "en": "Atlantic City"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "LUK",
+    "name": "Cincinnati",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 39.12711,
+      "lon": -84.51439
+    },
+    "name_translations": {
+      "en": "Cincinnati"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "LCK",
+    "name": "Columbus",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 39.96118,
+      "lon": -82.99879
+    },
+    "name_translations": {
+      "en": "Columbus"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DAL",
+    "name": "Dallas",
+    "country_code": "US",
+    "time_zone": "America/Chicago",
+    "coordinates": {
+      "lat": 32.78306,
+      "lon": -96.80667
+    },
+    "name_translations": {
+      "en": "Dallas"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "IAH",
+    "name": "Houston",
+    "country_code": "US",
+    "time_zone": "America/Chicago",
+    "coordinates": {
+      "lat": 29.76328,
+      "lon": -95.36327
+    },
+    "name_translations": {
+      "en": "Houston"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "MDW",
+    "name": "Chicago",
+    "country_code": "US",
+    "time_zone": "America/Chicago",
+    "coordinates": {
+      "lat": 41.85003,
+      "lon": -87.65005
+    },
+    "name_translations": {
+      "en": "Chicago"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "ORD",
+    "name": "Chicago",
+    "country_code": "US",
+    "time_zone": "America/Chicago",
+    "coordinates": {
+      "lat": 41.85003,
+      "lon": -87.65005
+    },
+    "name_translations": {
+      "en": "Chicago"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "DTW",
+    "name": "Detroit",
+    "country_code": "US",
+    "time_zone": "America/Detroit",
+    "coordinates": {
+      "lat": 42.33143,
+      "lon": -83.04575
+    },
+    "name_translations": {
+      "en": "Detroit"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "PSM",
+    "name": "Portsmouth",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 43.07704,
+      "lon": -70.75766
+    },
+    "name_translations": {
+      "en": "Portsmouth"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "MDT",
+    "name": "Harrisburg",
+    "country_code": "US",
+    "time_zone": "America/New_York",
+    "coordinates": {
+      "lat": 40.2737,
+      "lon": -76.88442
+    },
+    "name_translations": {
+      "en": "Harrisburg"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CWA",
+    "name": "Mosinee",
+    "country_code": "US",
+    "time_zone": "America/Chicago",
+    "coordinates": {
+      "lat": 44.79302,
+      "lon": -89.70318
+    },
+    "name_translations": {
+      "en": "Mosinee"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "FLG",
+    "name": "Flagstaff",
+    "country_code": "US",
+    "time_zone": "America/Phoenix",
+    "coordinates": {
+      "lat": 35.19807,
+      "lon": -111.65127
+    },
+    "name_translations": {
+      "en": "Flagstaff"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "AZA",
+    "name": "Mesa",
+    "country_code": "US",
+    "time_zone": "America/Phoenix",
+    "coordinates": {
+      "lat": 33.42227,
+      "lon": -111.82264
+    },
+    "name_translations": {
+      "en": "Mesa"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "CLD",
+    "name": "Carlsbad",
+    "country_code": "US",
+    "time_zone": "America/Los_Angeles",
+    "coordinates": {
+      "lat": 33.15809,
+      "lon": -117.35059
+    },
+    "name_translations": {
+      "en": "Carlsbad"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SMF",
+    "name": "Sacramento",
+    "country_code": "US",
+    "time_zone": "America/Los_Angeles",
+    "coordinates": {
+      "lat": 38.58157,
+      "lon": -121.4944
+    },
+    "name_translations": {
+      "en": "Sacramento"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SBD",
+    "name": "San Bernardino",
+    "country_code": "US",
+    "time_zone": "America/Los_Angeles",
+    "coordinates": {
+      "lat": 34.10834,
+      "lon": -117.28977
+    },
+    "name_translations": {
+      "en": "San Bernardino"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SBP",
+    "name": "San Luis Obispo",
+    "country_code": "US",
+    "time_zone": "America/Los_Angeles",
+    "coordinates": {
+      "lat": 35.28275,
+      "lon": -120.65962
+    },
+    "name_translations": {
+      "en": "San Luis Obispo"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SCK",
+    "name": "Stockton",
+    "country_code": "US",
+    "time_zone": "America/Los_Angeles",
+    "coordinates": {
+      "lat": 37.9577,
+      "lon": -121.29078
+    },
+    "name_translations": {
+      "en": "Stockton"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SAF",
+    "name": "Santa Fe",
+    "country_code": "US",
+    "time_zone": "America/Denver",
+    "coordinates": {
+      "lat": 35.68698,
+      "lon": -105.9378
+    },
+    "name_translations": {
+      "en": "Santa Fe"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BLD",
+    "name": "Boulder City",
+    "country_code": "US",
+    "time_zone": "America/Los_Angeles",
+    "coordinates": {
+      "lat": 35.97859,
+      "lon": -114.83249
+    },
+    "name_translations": {
+      "en": "Boulder City"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "WFB",
+    "name": "Ketchikan",
+    "country_code": "US",
+    "time_zone": "America/Sitka",
+    "coordinates": {
+      "lat": 55.3418,
+      "lon": -131.64757
+    },
+    "name_translations": {
+      "en": "Ketchikan"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "BFI",
+    "name": "Seattle",
+    "country_code": "US",
+    "time_zone": "America/Los_Angeles",
+    "coordinates": {
+      "lat": 47.60621,
+      "lon": -122.33207
+    },
+    "name_translations": {
+      "en": "Seattle"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "LKE",
+    "name": "Seattle",
+    "country_code": "US",
+    "time_zone": "America/Los_Angeles",
+    "coordinates": {
+      "lat": 47.60621,
+      "lon": -122.33207
+    },
+    "name_translations": {
+      "en": "Seattle"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "MRI",
+    "name": "Anchorage",
+    "country_code": "US",
+    "time_zone": "America/Anchorage",
+    "coordinates": {
+      "lat": 61.21806,
+      "lon": -149.90028
+    },
+    "name_translations": {
+      "en": "Anchorage"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "GRK",
+    "name": "Fort Cavazos",
+    "country_code": "US",
+    "time_zone": "America/Chicago",
+    "coordinates": {
+      "lat": 31.13489,
+      "lon": -97.77561
+    },
+    "name_translations": {
+      "en": "Fort Cavazos"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "RBZ",
+    "name": "Shahrisabz",
+    "country_code": "UZ",
+    "time_zone": "Asia/Samarkand",
+    "coordinates": {
+      "lat": 39.05778,
+      "lon": 66.83417
+    },
+    "name_translations": {
+      "en": "Shahrisabz"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SPB",
+    "name": "Charlotte Amalie",
+    "country_code": "VI",
+    "time_zone": "America/St_Thomas",
+    "coordinates": {
+      "lat": 18.3419,
+      "lon": -64.9307
+    },
+    "name_translations": {
+      "en": "Charlotte Amalie"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "SSB",
+    "name": "Christiansted",
+    "country_code": "VI",
+    "time_zone": "America/St_Thomas",
+    "coordinates": {
+      "lat": 17.74681,
+      "lon": -64.70557
+    },
+    "name_translations": {
+      "en": "Christiansted"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "THD",
+    "name": "Thanh Hóa",
+    "country_code": "VN",
+    "time_zone": "Asia/Bangkok",
+    "coordinates": {
+      "lat": 19.8,
+      "lon": 105.76667
+    },
+    "name_translations": {
+      "en": "Thanh Hóa"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "MQP",
+    "name": "Mbombela",
+    "country_code": "ZA",
+    "time_zone": "Africa/Johannesburg",
+    "coordinates": {
+      "lat": -25.47512,
+      "lon": 30.96935
+    },
+    "name_translations": {
+      "en": "Mbombela"
+    },
+    "code_type": "airport"
+  },
+  {
+    "code": "HLA",
+    "name": "Johannesburg",
+    "country_code": "ZA",
+    "time_zone": "Africa/Johannesburg",
+    "coordinates": {
+      "lat": -26.20227,
+      "lon": 28.04363
+    },
+    "name_translations": {
+      "en": "Johannesburg"
+    },
+    "code_type": "airport"
   }
 ]

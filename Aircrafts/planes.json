@@ -36,6 +36,14 @@
     "name": "British Aerospace BAe 146-300QT/QC"
   },
   {
+    "code": "290",
+    "name": "Embraer E190-E2"
+  },
+  {
+    "code": "295",
+    "name": "Embraer E195-E2"
+  },
+  {
     "code": "310",
     "name": "Airbus Industrie A310"
   },
@@ -60,6 +68,10 @@
     "name": "Airbus Industrie A310 Freighter"
   },
   {
+    "code": "31N",
+    "name": "Airbus A319neo"
+  },
+  {
     "code": "31X",
     "name": "Airbus Industrie A310-200 Freighter"
   },
@@ -76,6 +88,14 @@
     "name": "Airbus Industrie A321"
   },
   {
+    "code": "32N",
+    "name": "Airbus A320neo"
+  },
+  {
+    "code": "32Q",
+    "name": "Airbus A321neo"
+  },
+  {
     "code": "32S",
     "name": "Airbus Industrie A318/319/320/321"
   },
@@ -90,6 +110,14 @@
   {
     "code": "333",
     "name": "Airbus Industrie A330-300"
+  },
+  {
+    "code": "338",
+    "name": "Airbus A330-800neo"
+  },
+  {
+    "code": "339",
+    "name": "Airbus A330-900neo"
   },
   {
     "code": "340",
@@ -110,6 +138,18 @@
   {
     "code": "346",
     "name": "Airbus Industrie A340-600"
+  },
+  {
+    "code": "350",
+    "name": "Airbus A350"
+  },
+  {
+    "code": "351",
+    "name": "Airbus A350-1000"
+  },
+  {
+    "code": "359",
+    "name": "Airbus A350-900"
   },
   {
     "code": "380",
@@ -252,12 +292,12 @@
     "name": "Boeing 737-900 With Winglets"
   },
   {
-    "code": "73N",
-    "name": "Boeing 737-300 Mixed Config"
-  },
-  {
     "code": "73M",
     "name": "Boeing 737-200 Combi"
+  },
+  {
+    "code": "73N",
+    "name": "Boeing 737-300 Mixed Config"
   },
   {
     "code": "73P",
@@ -304,6 +344,14 @@
     "name": "Boeing 747"
   },
   {
+    "code": "748",
+    "name": "Boeing 747-8"
+  },
+  {
+    "code": "74B",
+    "name": "Boeing 747 LCF Dreamlifter"
+  },
+  {
     "code": "74C",
     "name": "Boeing 747-200 Combi"
   },
@@ -312,12 +360,12 @@
     "name": "Boeing 747-300 Combi (including -200SUD)"
   },
   {
-    "code": "74F",
-    "name": "Boeing 747 Freighter"
-  },
-  {
     "code": "74E",
     "name": "Boeing 747-400 Combi"
+  },
+  {
+    "code": "74F",
+    "name": "Boeing 747 Freighter"
   },
   {
     "code": "74J",
@@ -330,6 +378,10 @@
   {
     "code": "74M",
     "name": "Boeing 747 Combi"
+  },
+  {
+    "code": "74R",
+    "name": "Boeing 747SR"
   },
   {
     "code": "74T",
@@ -360,10 +412,6 @@
     "name": "Boeing 757-300"
   },
   {
-    "code": "75W",
-    "name": "Boeing 757-200 With Winglets"
-  },
-  {
     "code": "757",
     "name": "Boeing 757"
   },
@@ -374,6 +422,10 @@
   {
     "code": "75M",
     "name": "Boeing 757-200 Combi"
+  },
+  {
+    "code": "75W",
+    "name": "Boeing 757-200 With Winglets"
   },
   {
     "code": "762",
@@ -416,12 +468,56 @@
     "name": "Boeing 777"
   },
   {
+    "code": "778",
+    "name": "Boeing 777-8"
+  },
+  {
+    "code": "779",
+    "name": "Boeing 777-9"
+  },
+  {
     "code": "77L",
     "name": "Boeing 777-200LR"
   },
   {
     "code": "77W",
     "name": "Boeing 777-300ER"
+  },
+  {
+    "code": "787",
+    "name": "Boeing 787"
+  },
+  {
+    "code": "788",
+    "name": "Boeing 787-8"
+  },
+  {
+    "code": "789",
+    "name": "Boeing 787-9"
+  },
+  {
+    "code": "78J",
+    "name": "Boeing 787-10"
+  },
+  {
+    "code": "7M7",
+    "name": "Boeing 737 MAX 7"
+  },
+  {
+    "code": "7M8",
+    "name": "Boeing 737 MAX 8"
+  },
+  {
+    "code": "7M9",
+    "name": "Boeing 737 MAX 9"
+  },
+  {
+    "code": "7MJ",
+    "name": "Boeing 737 MAX 10"
+  },
+  {
+    "code": "A25",
+    "name": "Antonov An-225 Mriya"
   },
   {
     "code": "A26",
@@ -446,6 +542,10 @@
   {
     "code": "A4F",
     "name": "Antonov An-124 Ruslan"
+  },
+  {
+    "code": "A58",
+    "name": "Antonov An-158"
   },
   {
     "code": "A81",
@@ -482,6 +582,14 @@
   {
     "code": "ACD",
     "name": "Twin Aero Commander/Turbo/Jetprop"
+  },
+  {
+    "code": "ACP",
+    "name": "Gulfstream/Rockwell (Aero) Commander"
+  },
+  {
+    "code": "ACT",
+    "name": "Gulfstream/Rockwell (Aero) Turbo Commander"
   },
   {
     "code": "AGH",
@@ -624,8 +732,16 @@
     "name": "Canadair Challenger"
   },
   {
+    "code": "CCX",
+    "name": "Bombardier Global Express"
+  },
+  {
     "code": "CD2",
     "name": "Government Aircraft Factories N22B/N24A Nomad"
+  },
+  {
+    "code": "CL4",
+    "name": "Canadair CL-44"
   },
   {
     "code": "CN1",
@@ -672,12 +788,24 @@
     "name": "Canadair Regional Jet"
   },
   {
+    "code": "CRK",
+    "name": "Canadair Regional Jet 1000"
+  },
+  {
     "code": "CRV",
     "name": "Aerospatiale/SUD SE210 Caravelle"
   },
   {
+    "code": "CS1",
+    "name": "Bombardier CS100"
+  },
+  {
     "code": "CS2",
     "name": "CASA/IPTN CN-212 Aviocar"
+  },
+  {
+    "code": "CS3",
+    "name": "Bombardier CS300"
   },
   {
     "code": "CS5",
@@ -692,12 +820,12 @@
     "name": "Convair 580/600/640 Freighter"
   },
   {
-    "code": "CWC",
-    "name": "Curtiss C-46 Commando"
-  },
-  {
     "code": "CVR",
     "name": "Convair 240/440/580"
+  },
+  {
+    "code": "CWC",
+    "name": "Curtiss C-46 Commando"
   },
   {
     "code": "D10",
@@ -722,6 +850,10 @@
   {
     "code": "D1Y",
     "name": "Boeing/McDonnell Douglas DC-10-30/40 Freighter"
+  },
+  {
+    "code": "D20",
+    "name": "Dassault Falcon 2000"
   },
   {
     "code": "D28",
@@ -824,6 +956,18 @@
     "name": "Boeing/McDonnell Douglas DC-9 Freighter"
   },
   {
+    "code": "DF3",
+    "name": "Dassault Falcon 50"
+  },
+  {
+    "code": "DF7",
+    "name": "Dassault Falcon 7X"
+  },
+  {
+    "code": "DF9",
+    "name": "Dassault Falcon 900"
+  },
+  {
     "code": "DH1",
     "name": "De Havilland Canada DHC-8-100 Dash 8/8Q"
   },
@@ -852,12 +996,24 @@
     "name": "De Havilland Canada DHC-4 Caribou"
   },
   {
+    "code": "DHD",
+    "name": "De Havilland DH.104 Dove"
+  },
+  {
+    "code": "DHH",
+    "name": "De Havilland DH.114 Heron"
+  },
+  {
     "code": "DHL",
     "name": "De Havilland Canada DHC-3 Turbo Otter"
   },
   {
     "code": "DHP",
     "name": "De Havilland Canada DHC-2 Beaver"
+  },
+  {
+    "code": "DHR",
+    "name": "De Havilland Canada DHC-2 Turbo-Beaver"
   },
   {
     "code": "DHS",
@@ -874,6 +1030,10 @@
   {
     "code": "E75",
     "name": "Embraer ERJ-175"
+  },
+  {
+    "code": "E7W",
+    "name": "Embraer 175"
   },
   {
     "code": "E90",
@@ -898,6 +1058,14 @@
   {
     "code": "EMJ",
     "name": "Embraer ERJ-170/190"
+  },
+  {
+    "code": "EP1",
+    "name": "Embraer Phenom 100"
+  },
+  {
+    "code": "EP3",
+    "name": "Embraer Phenom 300"
   },
   {
     "code": "ER3",
@@ -960,12 +1128,36 @@
     "name": "Fairchild Dornier 328JET"
   },
   {
+    "code": "GJ4",
+    "name": "Gulfstream IV"
+  },
+  {
+    "code": "GJ5",
+    "name": "Gulfstream V"
+  },
+  {
+    "code": "GJ6",
+    "name": "Gulfstream G650"
+  },
+  {
+    "code": "GR3",
+    "name": "Gulfstream G280"
+  },
+  {
     "code": "GRG",
     "name": "Grumman G-21 Goose"
   },
   {
     "code": "GRM",
     "name": "Grumman G-73 Turbo Mallard"
+  },
+  {
+    "code": "GRS",
+    "name": "Gulfstream Aerospace G-159 Gulfstream I"
+  },
+  {
+    "code": "H25",
+    "name": "British Aerospace 125 / Hawker series"
   },
   {
     "code": "HEC",
@@ -1050,6 +1242,10 @@
   {
     "code": "L1F",
     "name": "Lockheed L-1011 Tristar Freighter"
+  },
+  {
+    "code": "L49",
+    "name": "Lockheed L-1049 Super Constellation"
   },
   {
     "code": "L4T",
@@ -1152,32 +1348,16 @@
     "name": "Pilatus PC-12"
   },
   {
+    "code": "PL6",
+    "name": "Pilatus PC-6 Turbo Porter"
+  },
+  {
     "code": "PN6",
     "name": "Partenavia P68"
   },
   {
     "code": "S20",
     "name": "Saab 2000"
-  },
-  {
-    "code": "SF3",
-    "name": "Saab SF-340"
-  },
-  {
-    "code": "SFB",
-    "name": "Saab SF-340B"
-  },
-  {
-    "code": "SSC",
-    "name": "Aerospatiale/British Aerospace Concorde (discontinued)"
-  },
-  {
-    "code": "SH3",
-    "name": "Shorts SD-330"
-  },
-  {
-    "code": "SH6",
-    "name": "Shorts SD-360"
   },
   {
     "code": "S58",
@@ -1192,6 +1372,42 @@
     "name": "Sikorsky S-76"
   },
   {
+    "code": "S92",
+    "name": "Sikorsky S-92"
+  },
+  {
+    "code": "SF3",
+    "name": "Saab SF-340"
+  },
+  {
+    "code": "SFB",
+    "name": "Saab SF-340B"
+  },
+  {
+    "code": "SH3",
+    "name": "Shorts SD-330"
+  },
+  {
+    "code": "SH6",
+    "name": "Shorts SD-360"
+  },
+  {
+    "code": "SHB",
+    "name": "Shorts SC-5 Belfast"
+  },
+  {
+    "code": "SHS",
+    "name": "Shorts SC-7 Skyvan"
+  },
+  {
+    "code": "SSC",
+    "name": "Aerospatiale/British Aerospace Concorde (discontinued)"
+  },
+  {
+    "code": "SU9",
+    "name": "Sukhoi Superjet 100-95"
+  },
+  {
     "code": "SWM",
     "name": "Fairchild Metro/Merlin"
   },
@@ -1200,16 +1416,16 @@
     "name": "Tupolev Tu-204/214"
   },
   {
+    "code": "TRN",
+    "name": "Non Aircraft - Train"
+  },
+  {
     "code": "TU3",
     "name": "Tupolev Tu-134"
   },
   {
     "code": "TU5",
     "name": "Tupolev Tu-154"
-  },
-  {
-    "code": "TRN",
-    "name": "Non Aircraft - Train"
   },
   {
     "code": "VCV",
