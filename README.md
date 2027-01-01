@@ -228,6 +228,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | Arcgis        | ArcGIS REST API                              | [Go!](https://developers.arcgis.com/)                                 |
 | RecapMyTrips | Turns a list of trips into an animated travel map video, opened by a link. Remote MCP server, free, no key. | [Go!](https://recapmytrips.com/mcp) |
 | Biking Network | Bike route planner: point-to-point routes, loops by distance, climbs, road surface, water and food on the way, GPX/TCX/FIT export. Remote MCP server, free, no key. | [Go!](https://github.com/bikingnetwork/biking-network-mcp) |
+| Google Timeline JSON Inspector | Open-source (MIT) JS parser/CLI and synthetic 4-schema dataset ([CC BY 4.0, Zenodo DOI 10.5281/zenodo.25856425](https://doi.org/10.5281/zenodo.25856425)) for post-2025 on-device Google Maps Timeline exports (Android `semanticSegments`, iOS `geo:` URIs, Takeout `timelineObjects` E7, raw `Records.json`), with [schema & export docs](https://maptimelinevisualizer.com/how-to-export-google-timeline). Free, no key. Disclosure: maintained by Timeline Visualizer. | [Go!](https://github.com/liuyan-wjy/google-timeline-json-inspector) |
 
 ### Free stock photos
 
