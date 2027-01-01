@@ -675,15 +675,6 @@
     "is_active": false
   },
   {
-    "name": "Aéris (Priv)",
-    "alias": null,
-    "iata": "SH",
-    "icao": null,
-    "callsign": null,
-    "country": "France",
-    "is_active": false
-  },
-  {
     "name": "Aeris Gestion",
     "alias": null,
     "iata": null,
@@ -2997,15 +2988,6 @@
     "is_active": false
   },
   {
-    "name": "AeroMéxico",
-    "alias": null,
-    "iata": "AM",
-    "icao": "AMX",
-    "callsign": "AEROMEXICO",
-    "country": "Mexico",
-    "is_active": true
-  },
-  {
     "name": "Aeromexpress",
     "alias": null,
     "iata": "QO",
@@ -3058,6 +3040,15 @@
     "callsign": "AEROMUNDO",
     "country": "Mexico",
     "is_active": false
+  },
+  {
+    "name": "AeroMéxico",
+    "alias": null,
+    "iata": "AM",
+    "icao": "AMX",
+    "callsign": "AEROMEXICO",
+    "country": "Mexico",
+    "is_active": true
   },
   {
     "name": "Aeron International Airlines",
@@ -5148,15 +5139,6 @@
     "is_active": false
   },
   {
-    "name": "Air Caraïbes",
-    "alias": null,
-    "iata": "TX",
-    "icao": "FWI",
-    "callsign": "FRENCH WEST",
-    "country": "France",
-    "is_active": true
-  },
-  {
     "name": "Air Caraibes Atlantique",
     "alias": null,
     "iata": null,
@@ -5164,6 +5146,15 @@
     "callsign": "CAR LINE",
     "country": "France",
     "is_active": false
+  },
+  {
+    "name": "Air Caraïbes",
+    "alias": null,
+    "iata": "TX",
+    "icao": "FWI",
+    "callsign": "FRENCH WEST",
+    "country": "France",
+    "is_active": true
   },
   {
     "name": "Air Care Alliance",
@@ -6957,15 +6948,6 @@
     "is_active": false
   },
   {
-    "name": "Air Pacific",
-    "alias": null,
-    "iata": "FJ",
-    "icao": "FJI",
-    "callsign": "PACIFIC",
-    "country": "Fiji",
-    "is_active": true
-  },
-  {
     "name": "Air Pack Express",
     "alias": null,
     "iata": null,
@@ -8547,7 +8529,7 @@
     "icao": null,
     "callsign": null,
     "country": "Ukraine",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Airpac",
@@ -8700,7 +8682,7 @@
     "icao": "TRS",
     "callsign": "CITRUS",
     "country": "United States",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Airtrans Ltd",
@@ -8890,6 +8872,15 @@
     "callsign": "ABSOLUTE",
     "country": "Kazakhstan",
     "is_active": false
+  },
+  {
+    "name": "Akasa Air",
+    "alias": null,
+    "iata": "QP",
+    "icao": "AKJ",
+    "callsign": null,
+    "country": "India",
+    "is_active": true
   },
   {
     "name": "Akhal",
@@ -9330,7 +9321,7 @@
     "icao": "AZA",
     "callsign": "ALITALIA",
     "country": "Italy",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Alitalia Cityliner",
@@ -10851,7 +10842,7 @@
     "icao": "AAR",
     "callsign": "ASIANA",
     "country": "Republic of Korea",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Askari Aviation",
@@ -12672,6 +12663,15 @@
     "is_active": false
   },
   {
+    "name": "Aéris (Priv)",
+    "alias": null,
+    "iata": "SH",
+    "icao": null,
+    "callsign": null,
+    "country": "France",
+    "is_active": false
+  },
+  {
     "name": "B&H Airlines",
     "alias": null,
     "iata": "JA",
@@ -14274,6 +14274,15 @@
     "is_active": false
   },
   {
+    "name": "Breeze Airways",
+    "alias": null,
+    "iata": "MX",
+    "icao": "MXY",
+    "callsign": null,
+    "country": "United States",
+    "is_active": true
+  },
+  {
     "name": "Breeze Ltd",
     "alias": null,
     "iata": null,
@@ -14922,21 +14931,21 @@
     "is_active": false
   },
   {
-    "name": "C.S.P.",
-    "alias": null,
-    "iata": null,
-    "icao": "RMU",
-    "callsign": " Societe",
-    "country": "AIR-MAUR",
-    "is_active": false
-  },
-  {
     "name": "C&M Airways",
     "alias": null,
     "iata": null,
     "icao": "RWG",
     "callsign": "RED WING",
     "country": "United States",
+    "is_active": false
+  },
+  {
+    "name": "C.S.P.",
+    "alias": null,
+    "iata": null,
+    "icao": "RMU",
+    "callsign": " Societe",
+    "country": "AIR-MAUR",
     "is_active": false
   },
   {
@@ -17907,7 +17916,7 @@
     "icao": "COA",
     "callsign": "CONTINENTAL",
     "country": "United States",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Continental Airways",
@@ -19438,6 +19447,15 @@
     "callsign": "DISCOVER",
     "country": "United States",
     "is_active": false
+  },
+  {
+    "name": "Discover Airlines",
+    "alias": null,
+    "iata": "4Y",
+    "icao": "OCN",
+    "callsign": null,
+    "country": "Germany",
+    "is_active": true
   },
   {
     "name": "Discovery Airways",
@@ -22347,6 +22365,15 @@
     "is_active": false
   },
   {
+    "name": "Fiji Airways",
+    "alias": "Air Pacific",
+    "iata": "FJ",
+    "icao": "FJI",
+    "callsign": "PACIFIC",
+    "country": "Fiji",
+    "is_active": true
+  },
+  {
     "name": "Fika Salaama Airlines",
     "alias": null,
     "iata": "N8",
@@ -23127,7 +23154,7 @@
     "icao": "BEE",
     "callsign": "JERSEY",
     "country": "United Kingdom",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Flycolumbia",
@@ -25929,15 +25956,6 @@
     "is_active": false
   },
   {
-    "name": "Héli Sécurité Helicopter Airlines",
-    "alias": null,
-    "iata": "H4",
-    "icao": null,
-    "callsign": null,
-    "country": "France",
-    "is_active": false
-  },
-  {
     "name": "Heli Trip",
     "alias": null,
     "iata": null,
@@ -26871,6 +26889,15 @@
     "icao": "HYD",
     "callsign": "HYDRO",
     "country": "Canada",
+    "is_active": false
+  },
+  {
+    "name": "Héli Sécurité Helicopter Airlines",
+    "alias": null,
+    "iata": "H4",
+    "icao": null,
+    "callsign": null,
+    "country": "France",
     "is_active": false
   },
   {
@@ -28332,6 +28359,15 @@
     "is_active": false
   },
   {
+    "name": "ITA Airways",
+    "alias": null,
+    "iata": "AZ",
+    "icao": "ITY",
+    "callsign": null,
+    "country": "Italy",
+    "is_active": true
+  },
+  {
     "name": "ITA Software",
     "alias": null,
     "iata": "1U",
@@ -28743,7 +28779,7 @@
     "icao": "JAI",
     "callsign": "JET AIRWAYS",
     "country": "India",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Jet Airways",
@@ -28752,7 +28788,7 @@
     "icao": null,
     "callsign": null,
     "country": "United States",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Jet Aspen Air Lines",
@@ -29607,7 +29643,7 @@
     "icao": "JSR",
     "callsign": null,
     "country": "Egypt",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "K D Air Corporation",
@@ -30147,7 +30183,7 @@
     "icao": "KFR",
     "callsign": "KINGFISHER",
     "country": "India",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Kingston Air Services",
@@ -30699,6 +30735,24 @@
     "is_active": false
   },
   {
+    "name": "L&L Flygbildteknik",
+    "alias": null,
+    "iata": null,
+    "icao": "PHO",
+    "callsign": "PHOTOFLIGHT",
+    "country": "Sweden",
+    "is_active": false
+  },
+  {
+    "name": "L'Express",
+    "alias": null,
+    "iata": null,
+    "icao": "LEX",
+    "callsign": "LEX",
+    "country": "United States",
+    "is_active": false
+  },
+  {
     "name": "L-3 Communications Flight Internation Aviation",
     "alias": null,
     "iata": null,
@@ -30714,24 +30768,6 @@
     "icao": "LAB",
     "callsign": "LAB",
     "country": "United States",
-    "is_active": false
-  },
-  {
-    "name": "L'Express",
-    "alias": null,
-    "iata": null,
-    "icao": "LEX",
-    "callsign": "LEX",
-    "country": "United States",
-    "is_active": false
-  },
-  {
-    "name": "L&L Flygbildteknik",
-    "alias": null,
-    "iata": null,
-    "icao": "PHO",
-    "callsign": "PHOTOFLIGHT",
-    "country": "Sweden",
     "is_active": false
   },
   {
@@ -30850,15 +30886,6 @@
     "callsign": "LAMAIR",
     "country": "Sudan",
     "is_active": false
-  },
-  {
-    "name": "LAN Airlines",
-    "alias": null,
-    "iata": "LA",
-    "icao": "LAN",
-    "callsign": "LAN",
-    "country": "Chile",
-    "is_active": true
   },
   {
     "name": "LAN Cargo",
@@ -31021,6 +31048,15 @@
     "callsign": "LASTP",
     "country": "S",
     "is_active": false
+  },
+  {
+    "name": "LATAM Airlines Chile",
+    "alias": "LAN Airlines",
+    "iata": "LA",
+    "icao": "LAN",
+    "callsign": "LAN",
+    "country": "Chile",
+    "is_active": true
   },
   {
     "name": "LatCharter",
@@ -31533,15 +31569,6 @@
     "icao": "LOP",
     "callsign": "LINTON ON OUSE",
     "country": "United Kingdom",
-    "is_active": false
-  },
-  {
-    "name": "LÍO Flugmennt",
-    "alias": null,
-    "iata": null,
-    "icao": "LIO",
-    "callsign": null,
-    "country": "Iceland",
     "is_active": false
   },
   {
@@ -32157,6 +32184,15 @@
     "is_active": false
   },
   {
+    "name": "LÍO Flugmennt",
+    "alias": null,
+    "iata": null,
+    "icao": "LIO",
+    "callsign": null,
+    "country": "Iceland",
+    "is_active": false
+  },
+  {
     "name": "M & N Aviation",
     "alias": null,
     "iata": null,
@@ -32382,15 +32418,6 @@
     "is_active": true
   },
   {
-    "name": "Malév",
-    "alias": null,
-    "iata": "MA",
-    "icao": "MAH",
-    "callsign": "MALEV",
-    "country": "Hungary",
-    "is_active": true
-  },
-  {
     "name": "Mali Air",
     "alias": null,
     "iata": null,
@@ -32445,15 +32472,6 @@
     "is_active": true
   },
   {
-    "name": "Malmö Aviation",
-    "alias": null,
-    "iata": "TF",
-    "icao": "SCW",
-    "callsign": "Scanwings",
-    "country": "Sweden",
-    "is_active": true
-  },
-  {
     "name": "Malmoe Air Taxi",
     "alias": null,
     "iata": null,
@@ -32461,6 +32479,15 @@
     "callsign": "LOGIC",
     "country": "Sweden",
     "is_active": false
+  },
+  {
+    "name": "Malmö Aviation",
+    "alias": null,
+    "iata": "TF",
+    "icao": "SCW",
+    "callsign": "Scanwings",
+    "country": "Sweden",
+    "is_active": true
   },
   {
     "name": "Malta Air Charter",
@@ -32479,6 +32506,15 @@
     "callsign": "MALTA WINGS",
     "country": "Malta",
     "is_active": false
+  },
+  {
+    "name": "Malév",
+    "alias": null,
+    "iata": "MA",
+    "icao": "MAH",
+    "callsign": "MALEV",
+    "country": "Hungary",
+    "is_active": true
   },
   {
     "name": "Manaf International Airways",
@@ -33423,7 +33459,7 @@
     "icao": "MXA",
     "callsign": "MEXICANA",
     "country": "Mexico",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "MexicanaLink",
@@ -33990,7 +34026,7 @@
     "icao": "MON",
     "callsign": "MONARCH",
     "country": "United Kingdom",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Monarch Airlines",
@@ -40059,15 +40095,6 @@
     "is_active": false
   },
   {
-    "name": "Régional",
-    "alias": null,
-    "iata": "YS",
-    "icao": "RAE",
-    "callsign": "REGIONAL EUROPE",
-    "country": "France",
-    "is_active": true
-  },
-  {
     "name": "Regional 1",
     "alias": null,
     "iata": null,
@@ -41317,6 +41344,15 @@
     "callsign": "RYNES AVIATION",
     "country": "United States",
     "is_active": false
+  },
+  {
+    "name": "Régional",
+    "alias": null,
+    "iata": "YS",
+    "icao": "RAE",
+    "callsign": "REGIONAL EUROPE",
+    "country": "France",
+    "is_active": true
   },
   {
     "name": "S C Ion Tiriac",
@@ -45303,7 +45339,7 @@
     "icao": "JKK",
     "callsign": "SPANAIR",
     "country": "Spain",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Spanish Air Force",
@@ -45835,6 +45871,15 @@
     "callsign": "STARSTREAM",
     "country": "South Africa",
     "is_active": false
+  },
+  {
+    "name": "STARLUX Airlines",
+    "alias": null,
+    "iata": "JX",
+    "icao": "SJX",
+    "callsign": null,
+    "country": "Taiwan",
+    "is_active": true
   },
   {
     "name": "Stars Away Aviation",
@@ -47805,7 +47850,7 @@
     "icao": "TCW",
     "callsign": "THOMAS COOK",
     "country": "Belgium",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Thomas Cook Airlines",
@@ -47814,7 +47859,7 @@
     "icao": "TCX",
     "callsign": "KESTREL",
     "country": "United Kingdom",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Thomsonfly",
@@ -49077,21 +49122,21 @@
     "is_active": false
   },
   {
-    "name": "Transport Aérien Transrégional",
-    "alias": "TAT",
-    "iata": "IJ",
-    "icao": null,
-    "callsign": null,
-    "country": "France",
-    "is_active": false
-  },
-  {
     "name": "Transport Africa",
     "alias": null,
     "iata": null,
     "icao": "TLF",
     "callsign": "TRANS-LEONE",
     "country": "Sierra Leone",
+    "is_active": false
+  },
+  {
+    "name": "Transport Aérien Transrégional",
+    "alias": "TAT",
+    "iata": "IJ",
+    "icao": null,
+    "callsign": null,
+    "country": "France",
     "is_active": false
   },
   {
@@ -49311,15 +49356,6 @@
     "is_active": false
   },
   {
-    "name": "Transportes Aéreos Nacionales de Selva",
-    "alias": null,
-    "iata": "TJ",
-    "icao": null,
-    "callsign": "Aereos Selva",
-    "country": "Peru",
-    "is_active": false
-  },
-  {
     "name": "Transportes Aereos Nacionales De Selva Tans",
     "alias": null,
     "iata": null,
@@ -49380,6 +49416,15 @@
     "icao": "TAU",
     "callsign": "TRANSTAURO",
     "country": "Mexico",
+    "is_active": false
+  },
+  {
+    "name": "Transportes Aéreos Nacionales de Selva",
+    "alias": null,
+    "iata": "TJ",
+    "icao": null,
+    "callsign": "Aereos Selva",
+    "country": "Peru",
     "is_active": false
   },
   {
@@ -50721,7 +50766,7 @@
     "icao": "USA",
     "callsign": "U S AIR",
     "country": "United States",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "US Army Parachute Team",
@@ -50973,7 +51018,7 @@
     "icao": "VLU",
     "callsign": "VALUAIR",
     "country": "Singapore",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Van Air Europe",
@@ -51630,7 +51675,7 @@
     "icao": "VTI",
     "callsign": "VISTARA",
     "country": "India",
-    "is_active": true
+    "is_active": false
   },
   {
     "name": "Viva Macau",

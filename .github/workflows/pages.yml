@@ -1,0 +1,43 @@
+name: Deploy GitHub Pages
+on:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/pages.yml'
+      - 'README.md'
+      - 'DATA.md'
+      - 'datasets.json'
+      - 'Alliances/**'
+      - 'Cities/**'
+      - 'docs/**'
+      - 'scripts/generate-data.mjs'
+      - 'Airports/**'
+      - 'Airlines/**'
+      - 'Aircrafts/**'
+      - 'Routes/**'
+      - 'Countries/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-slim
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Generate catalog + copy datasets
+        run: node scripts/generate-data.mjs
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - id: deployment
+        uses: actions/deploy-pages@v5
