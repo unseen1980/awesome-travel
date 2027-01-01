@@ -292,6 +292,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | pickthebus | Free JSON API and remote MCP server, no key: direct cross-border bus routes with times and companies, from operators' open GTFS and national timetables refreshed every Monday; every source file and licence listed. Made by us (Goldcote Ltd). | [Go!](https://pickthebus.com/intents.md) |
 | WoW Train timetable summaries | Open dataset (CSV, CC BY 4.0) summarising the official rail GTFS timetables of Switzerland, Austria, Norway, Sweden, Finland and Spain: first/last train, direct trains per day, fastest and median journey time per station pair, for a weekday, Saturday and Sunday. ~6,200 rows, archived on Zenodo with a DOI, free download, no key | [Go!](https://doi.org/10.5281/zenodo.23827431) |
 | AwardClaw | Free no-key API and MCP server for credit card offer history, transfer bonuses since 2016 and points transfer partners | [Go!](https://www.awardclaw.com/mcp) |
+| Holiday house cost split | Free embeddable widget (one iframe) and MIT JavaScript function for groups sharing a holiday house: splits food by adults and children and alcohol by drinkers, then lists who pays whom. No key, no account, English only | [Go!](https://capmasa.github.io/holiday-cost-split/) |
 
 ## Contributing
 With submission volume increasing, we prioritize resources that help developers build travel apps:
