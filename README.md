@@ -48,7 +48,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | SkyLink API | ADS-B positions, flight status, METAR/TAF weather, NOTAMs and airport data in one versioned API | [Go!](https://skylinkapi.com/docs/) |
 | Flare fare snapshot | Open CSV/JSON of observed low fares with route reference prices (CC BY 4.0 for the compilation) | [Go!](https://flareflights.com/fare-snapshot.html) |
 | MileArc Flight Distance API | Free, no-key CORS JSON API and remote MCP server for WGS-84 Vincenty great-circle distance (mi/km/nm), initial bearing, block time, and EU261/UK261 distance bands across 4,080 OurAirports scheduled airports (MIT geodesic lib & 72-route CSV benchmark) | [Go!](https://flightmilecalculator.com/api/) |
-| DepartGuru deal feeds | RSS of checked travel deals, mostly flights below the usual price, from Helsinki, Tallinn, Riga, Stockholm, Oslo and Copenhagen, one feed per city in up to 9 languages. Free, no key | [Go!](https://departguru.com/en/feeds/) |
+| DepartGuru deal feeds | RSS of checked travel deals, mostly flights below the usual price, from Helsinki, Tallinn, Riga, Vilnius, Kaunas, Stockholm, Oslo and Copenhagen, one feed per city in up to 7 languages. Free, no key | [Go!](https://departguru.com/en/feeds/) |
 | UK Airline Cabin Bag Dimensions (2026) | Open JSON/CSV dataset & Python CLI checker (MIT) covering free underseat & overhead dimensions for 9 UK carriers (Ryanair 40x30x20, Wizz Air, easyJet 45x36x20, BA, Jet2, TUI, Virgin, Aer Lingus, Loganair) with official policy links | [Go!](https://github.com/saerda8/uk-airline-cabin-bag-dimensions-2026) |
 | LYVOTRA Flight Price Index | Open CSV of the cheapest cached round-trip fares per month for 62 routes from TLV, LHR, CDG and JFK, 12 months ahead, refreshed monthly (CC BY 4.0) | [Go!](https://github.com/nivk55/lyvotra-flight-price-index) |
 | Google Flights (unofficial, Apify) | Prices and itineraries scraped from Google Flights; paid per result | [Go!](https://apify.com/cprussin/google-flights-prices) |
@@ -58,13 +58,16 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | API    | Description    | Link                                       |
 | ------ | -------------- | ------------------------------------------ |
 | FlySFO | FlySFO.com API | [Go!](https://developers.flysfo.com/index) |
+| Transferise | Private airport-to-hotel transfers: location search, live vehicle quotes and booking (REST API + remote Streamable HTTP MCP). REST API key required; free sandbox, no setup or monthly fees. AI assistant access is free; booked transfers are paid. | [Developer API](https://transferise.com/developers) - [MCP Setup](https://github.com/airportransferise/transferise-mcp) |
 | WhatFliesWhere | Free embeddable map and list of an airport's nonstop routes, with airlines and days flown | [Go!](https://whatflieswhere.com/embed/jfk) |
 | Mubboo Airport-to-City-Centre Access Index | Open CSV dataset (CC BY 4.0) for 60 cities: official published public-transport times/fares and taxi figures, with a source register. September 2026 snapshot; 46 verified journey times, not live estimates. | [Go!](https://mubboo.flights/research/airport-city-access-index) |
+| Airport to City Fares | Open CSV dataset (CC BY 4.0): 86 official fares from 41 airports to the city centre in 23 countries, each with the operator's source link and check date. December 2026 snapshot; free, no key. | [Go!](https://github.com/mimzyflow/airport-city-fares) |
 | Türkiye Vibe Antalya Facts | Open JSON dataset & documented factual register (CC BY 4.0): primary-sourced Antalya Airport (AYT) transit, Antalyakart, taxi, museum & entry-rule facts ([llms-full.txt](https://turkiyevibe.com/llms-full.txt)) | [Go!](https://turkiyevibe.com/antalya-facts.json) |
 
 | AirHub Open Data | Open JSON dataset (CC BY 4.0) for 30 airports: 347 ground-transfer options with fares, journey times, first/last departures, official free Wi-Fi SSIDs and 377 official source links; plus a zero-dependency embeddable transfer-cost widget (MIT). Checked 2026-12-22 and 2026-12-25; free, no key. | [Go!](https://github.com/hmmh180909-netizen/airhub-open-data) |
 
 | LocalExchangeRates Airport FX & Cash Rates API | Open CSV/JSON dataset (CC BY 4.0) ranking airport currency kiosk markups across 30 major international hubs plus a free, keyless CORS JSON API for live street-level cash exchange rates in 322 cities and 34 airport guides ([llms.txt](https://localexchangerates.com/llms.txt)) | [Go!](https://localexchangerates.com/developers/) |
+| Roboride Airport Transfer & Robotaxi Open Data | Open CC BY 4.0 CSV/JSON dataset and free remote MCP server (`https://roboride.cc/api/mcp`) covering US robotaxi service areas & airport pickup rules (Waymo, Zoox, Tesla), cross-timezone airport transfer booking deadlines across 26 airports, and 70-airport luggage storage coverage | [Go!](https://roboride.cc/airport-transfer-deadline) |
 
 ### Hotels / Rentals
 
@@ -93,6 +96,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | Vacation Rental Protocol | Open CC0 standard by Rouiada Abbas: verify a vacation rental stay offer signed by the host's own domain (Ed25519 keys at /.well-known); open test vectors and a zero-dependency verifier on npm. No API key, no registration | [Go!](https://vacationrentalprotocol.com) |
 | Soho Houses Map Dataset | Open dataset of all 58 Soho House locations (WGS84 GeoJSON & CSV), 2026 membership prices, 28 bedroom rules, 49 private clubs, and nearest non-member hotels. Keyless GeoJSON/CSV, CC BY 4.0 | [Go!](https://github.com/founden-bot/soho-houses-locations) |
 | Points or Cash | 12 hotel price indexes (Las Vegas, Miami, New York and its airports, New Orleans, London, Paris and more): a typical room on each sampled night against a quiet night, with sold-out counts and the event behind it, each night dated. Plus credit card points transfer ratios and current transfer bonuses. Keyless JSON and CSV per city, CC BY 4.0, and a remote MCP server (free, no key). Disclosure: I run it. | [Go!](https://pointsorcash.app/facts) |
+| FullyBookable | Reads one hotel website and returns five answers and a score as JSON: hotel details, named rooms, published rates and booking path that software can read, each with what was seen. Read-only, no key (REST with OpenAPI + remote MCP server). Made by us | [Go!](https://fullybookable.com/for-agents) |
 
 ### Car rentals
 
@@ -162,6 +166,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | Border Index | Open CC BY 4.0 dataset (CSV/JSONL) of 444 passport × destination visa rules (12 passports × 37 destinations), with official source URLs and check dates for every row, stay limits, and verbatim government quotes where published (325 rows). | [Go!](https://borderindex.com/dataset/) |
 | PandaWander China Entry Data | CC BY 4.0 open CSV datasets & deterministic checker for China's 50-country 30-day visa-free list and 57-country / 65-port 240-hour transit rules (MFA/NIA sourced, Zenodo DOI 10.5281/zenodo.24612164). | [Go!](https://pandawander.com/data/) |
 | Declaroad | Visa status and entry rules (customs, cash, medicines, drones, registration) by passport and destination, each with its official source. Free JSON API and [CC BY 4.0 dataset](https://github.com/kalimit/travel-entry-rules), no key; also a remote MCP server. | [Go!](https://declaroad.com/llms.txt) |
+| NuboTrip | Free zero-auth remote MCP server (`https://nubotrip.com/mcp`), [CC BY 4.0 dataset](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp), and offline PWA for bilateral visa rules, official digital arrival cards, 5G eSIM vs roaming benchmarks, and EU261/UK261 flight delay rights across 14 destinations × 11 passports. | [Go!](https://nubotrip.com/) |
 
 ### Points of Interest (POIs) Content
 
@@ -228,6 +233,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | Arcgis        | ArcGIS REST API                              | [Go!](https://developers.arcgis.com/)                                 |
 | RecapMyTrips | Turns a list of trips into an animated travel map video, opened by a link. Remote MCP server, free, no key. | [Go!](https://recapmytrips.com/mcp) |
 | Biking Network | Bike route planner: point-to-point routes, loops by distance, climbs, road surface, water and food on the way, GPX/TCX/FIT export. Remote MCP server, free, no key. | [Go!](https://github.com/bikingnetwork/biking-network-mcp) |
+| Google Timeline JSON Inspector | Open-source (MIT) JS parser/CLI and synthetic 4-schema dataset ([CC BY 4.0, Zenodo DOI 10.5281/zenodo.25856425](https://doi.org/10.5281/zenodo.25856425)) for post-2025 on-device Google Maps Timeline exports (Android `semanticSegments`, iOS `geo:` URIs, Takeout `timelineObjects` E7, raw `Records.json`), with [schema & export docs](https://maptimelinevisualizer.com/how-to-export-google-timeline). Free, no key. Disclosure: maintained by Timeline Visualizer. | [Go!](https://github.com/liuyan-wjy/google-timeline-json-inspector) |
 
 ### Free stock photos
 
@@ -270,7 +276,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | eSIM SOS | Public travel eSIM price feed (JSON and CSV, USD and RUB, 198+ countries and regions, no key, CC BY 4.0) and MCP server | [Go!](https://esimsos.net/feeds/esim-prices.json) |
 | InternationalCall.co | Public dialing-rules API, live per-minute international calling rates (200+ destinations), and verified overseas bank/airline/agency hotlines; free no-key Remote MCP server (Streamable HTTP) | [Go!](https://internationalcall.co/docs/api) |
 | UYO eSIM | Public travel eSIM plan feed (JSON, 2,388 plans across 136 countries and territories, no key, CORS) with data-exit region per plan, OpenAPI 3.0 spec and remote MCP server (Streamable HTTP) | [Go!](https://www.uyosim.com/en/developers) |
-
+| Mobile travel data (SMS Pulse) | Open CSV tables from official carrier and maker pages, each row with a check date: carrier roaming day passes (US, UK, CA, AU, DE, IN), 2G/3G shutdown dates for 32 countries, eSIM support by phone model, APN settings. Snapshot, no key, CC BY-SA 4.0. | [Go!](https://github.com/dynamicflower/mobile-travel-data) |
 ### Other services
 
 | API                    | Description                    | Link                                                  |
@@ -291,8 +297,9 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | TravelKit.dev | Open-source travel developer hub: 9 keyless stateful travel API mock sandboxes (Expedia Rapid, Duffel, Hotelbeds, Booking.com, GetYourGuide, Apaleo, Airwallex, Rail Europe, Avis Budget — independent synthetic test doubles), remote/stdio MCP servers (18 read-only tools: airports, ACRISS/IATA codes, EU261/UK261/US DOT/SHY-YOLCU passenger rights, .ics export, 545-record travel API/MCP catalog), 50 MIT agent skills, and 24 CC BY 4.0 reference datasets. Free, no API key required | [Go!](https://travelkit.dev) |
 | pickthetrain | Free JSON API and remote MCP server, no key: direct cross-border train routes in Europe with times, days of running and operators, from official GTFS timetables refreshed every Monday; every source file and licence listed. Made by us (Goldcote Ltd). | [Go!](https://pickthetrain.com/intents.md) |
 | pickthebus | Free JSON API and remote MCP server, no key: direct cross-border bus routes with times and companies, from operators' open GTFS and national timetables refreshed every Monday; every source file and licence listed. Made by us (Goldcote Ltd). | [Go!](https://pickthebus.com/intents.md) |
-| WoW Train timetable summaries | Open dataset (CSV, CC BY 4.0) summarising the official rail GTFS timetables of Switzerland, Austria, Norway, Sweden, Finland and Spain: first/last train, direct trains per day, fastest and median journey time per station pair, for a weekday, Saturday and Sunday. ~6,200 rows, archived on Zenodo with a DOI, free download, no key | [Go!](https://doi.org/10.5281/zenodo.23827431) |
+| WoW Train timetable summaries | Open dataset (CSV, CC BY 4.0) summarising the official rail GTFS timetables of Switzerland, Austria, Norway, Sweden, Finland and Spain: first/last train, direct trains per day, fastest and median journey time per station pair, for a weekday, Saturday and Sunday. ~6,200 rows, archived on Zenodo with a DOI, free download, no key | [Go!](https://doi.org/10.5281/zenodo.23827430) |
 | AwardClaw | Free no-key API and MCP server for credit card offer history, transfer bonuses since 2016 and points transfer partners | [Go!](https://www.awardclaw.com/mcp) |
+| Holiday house cost split | Free embeddable widget (one iframe) and MIT JavaScript function for groups sharing a holiday house: splits food by adults and children and alcohol by drinkers, then lists who pays whom. No key, no account, English only | [Go!](https://capmasa.github.io/holiday-cost-split/) |
 
 ## Contributing
 With submission volume increasing, we prioritize resources that help developers build travel apps:
