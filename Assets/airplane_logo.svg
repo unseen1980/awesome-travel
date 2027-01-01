@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <!-- top-down airplane -->
+  <g fill="url(#sky)">
+    <!-- fuselage -->
+    <path d="M100 6c3.2 0 5.6 3.4 5.6 8.6L104.6 52c0 3.6-2 6.4-4.6 6.4s-4.6-2.8-4.6-6.4L94.4 14.6C94.4 9.4 96.8 6 100 6Z"/>
+    <!-- main wings -->
+    <path d="M95.4 30 38 52c-3.4 1.3-3.4 6.2 0 7.5L95.4 58Z"/>
+    <path d="M104.6 30 162 52c3.4 1.3 3.4 6.2 0 7.5L104.6 58Z"/>
+    <!-- tail stabilizers -->
+    <path d="M96 58 72 70c-2.6 1.2-2.6 5 0 6.2L96 74.4Z"/>
+    <path d="M104 58 128 70c2.6 1.2 2.6 5 0 6.2L104 74.4Z"/>
+    <!-- tail fin -->
+    <path d="M100 82c2.4 0 4.2 1.8 4.2 4.2v2.6c0 1.6-1.2 2.8-2.7 2.8h-3c-1.5 0-2.7-1.2-2.7-2.8v-2.6C95.8 83.8 97.6 82 100 82Z"/>
+  </g>
+  <!-- wordmark -->
+  <text x="100" y="112" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3.5" fill="#0f172a">AWESOME TRAVEL</text>
+</svg>
