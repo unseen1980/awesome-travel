@@ -1,19 +1,17 @@
 {
     "compilerOptions": {
-        "target": "es2017",
+        "target": "es2019",
         "module": "commonjs",
         "declaration": false,
-        "noImplicitAny": false,
+        "noImplicitAny": true,
+        "strict": true,
         "removeComments": true,
-        "noLib": false,
-        "emitDecoratorMetadata": true,
-        "experimentalDecorators": true,
         "sourceMap": true,
-        "listFiles": false,
         "esModuleInterop": true,
-        "resolveJsonModule": true
+        "resolveJsonModule": true,
+        "outDir": "dist",
+        "rootDir": "src"
     },
-    "exclude": [
-        "node_modules"
-    ]
+    "include": ["src/**/*"],
+    "exclude": ["node_modules", "dist", "src/__tests__"]
 }
