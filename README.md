@@ -275,8 +275,8 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | GlobalPass eSIM | Travel eSIM plans for 193 countries and 15 regional passes: live prices in PLN, EUR or USD, multi-country trip planning, phone compatibility check. Remote MCP server (Streamable HTTP), read-only, free, no key; in the official MCP Registry as `pl.globalpass/esim` | [Go!](https://globalpass.pl/en/assistants) |
 | eSIM SOS | Public travel eSIM price feed (JSON and CSV, USD and RUB, 198+ countries and regions, no key, CC BY 4.0) and MCP server | [Go!](https://esimsos.net/feeds/esim-prices.json) |
 | InternationalCall.co | Public dialing-rules API, live per-minute international calling rates (200+ destinations), and verified overseas bank/airline/agency hotlines; free no-key Remote MCP server (Streamable HTTP) | [Go!](https://internationalcall.co/docs/api) |
+| UYO eSIM | Public travel eSIM plan feed (JSON, 2,388 plans across 136 countries and territories, no key, CORS) with data-exit region per plan, OpenAPI 3.0 spec and remote MCP server (Streamable HTTP) | [Go!](https://www.uyosim.com/en/developers) |
 | Mobile travel data (SMS Pulse) | Open CSV tables from official carrier and maker pages, each row with a check date: carrier roaming day passes (US, UK, CA, AU, DE, IN), 2G/3G shutdown dates for 32 countries, eSIM support by phone model, APN settings. Snapshot, no key, CC BY-SA 4.0. | [Go!](https://github.com/dynamicflower/mobile-travel-data) |
-
 ### Other services
 
 | API                    | Description                    | Link                                                  |
