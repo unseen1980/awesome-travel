@@ -197,8 +197,8 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | Stopover (flystopover.com) | Multi-city trip planner: finds the cheapest order and dates for your cities, with flights, trains and buses and a booking link for each leg. Free, no account. Also a ChatGPT app and a remote MCP server. | [Go!](https://flystopover.com) |
 | RouteMarket | Trip notebook with a map for AI assistants: save places from a chat to a board, sort them into Definitely, Maybe or No, set the hotel and dates; the traveller then builds a day-by-day plan with opening hours and walking times. Remote MCP server (Streamable HTTP, OAuth 2.1 with dynamic client registration), free account. | [Go!](https://routemarket.io/en/polaczenia) |
 | TripIt | Travel Information API | [Go!](https://www.tripit.com/developer) |
+| TravelRuter | Free web trip planner with a shared live map, day-by-day itinerary builder, multi-stop route planner, and remote OAuth 2.1 MCP server for Claude and ChatGPT (`/.well-known/mcp.json`). | [Go!](https://travelruter.com) |
 | where-to-stay | Open-source agent skill (Claude Code / Claude.ai) that compares shortlisted hotels by public-transit minutes to each stop on an itinerary, reviews and price; builds one HTML report from a documented trip.json. Free, no key, MIT | [Go!](https://github.com/Cupid0320/where-to-stay) |
-
 ### Tours
 
 | API          | Description     | Link                                                           |
