@@ -1,0 +1,97 @@
+{
+  "airports": {
+    "count": 9635,
+    "updated": "2026-12-31",
+    "source": "https://ourairports.com/data/",
+    "license": "Public domain with legacy records",
+    "file": "Airports/airports_by_IATA.json",
+    "sha256": "03400c3b0ae092d5f31dec9719f193c7200abb7d9240a9437881f05b22da4e9f"
+  },
+  "airlines": {
+    "count": 5934,
+    "updated": "2026-12-31",
+    "source": "https://www.iata.org/en/about/members/airline-list/",
+    "license": "Curated corrections to legacy data",
+    "file": "Airlines/airlines.json",
+    "sha256": "2eecf88728d1ab31951d58b2af5dcbb0c1236776b9d98dca9191890d4a3ae2ca"
+  },
+  "alliances": {
+    "count": 4,
+    "updated": "2026-12-31",
+    "source": "https://github.com/unseen1980/awesome-travel/blob/master/DATA.md",
+    "license": "Curated membership with legacy Value Alliance",
+    "file": "Alliances/airlines_alliances.json",
+    "sha256": "52068e004a6efda99c28daf735621306621120ab1711e55de98b9820d8fc9620"
+  },
+  "aircraft": {
+    "count": 364,
+    "updated": "2026-12-31",
+    "source": "https://openflights.org/data.php",
+    "license": "ODbL 1.0",
+    "file": "Aircrafts/planes.json",
+    "sha256": "89ab1db65c5472eaea950478e8de18ba1cdd5cee667990adccfbdb536930d52c"
+  },
+  "cities": {
+    "count": 9611,
+    "updated": "2026-12-31",
+    "source": "https://www.geonames.org/",
+    "license": "GeoNames CC BY 4.0 with legacy records",
+    "file": "Cities/cities.json",
+    "sha256": "94a3b6568eb061decd6182e2236318caeb511d121655e37cf3aa8b4e8d0dec49"
+  },
+  "countries": {
+    "count": 250,
+    "updated": "2026-12-31",
+    "source": "https://github.com/unicode-org/cldr-json",
+    "license": "Unicode-3.0 and mledoze ODbL 1.0",
+    "file": "Countries/240_countries_in_14_languages.json",
+    "sha256": "febac4a1fea26b6e376f582884de1b51ede348eb398b6dd3a4fd19f12f66899d"
+  },
+  "countryDetails": {
+    "count": 250,
+    "updated": "2026-12-31",
+    "source": "https://github.com/mledoze/countries",
+    "license": "ODbL 1.0",
+    "file": "Countries/countries.json",
+    "sha256": "91d3c00271ad6a561cb502c10aacdaabb766b84b218182e16c873bb81deaedd0"
+  },
+  "routes": {
+    "count": 64964,
+    "updated": "2016-07-28",
+    "source": "https://api.travelpayouts.com/data/en/routes.json",
+    "license": "Legacy snapshot, redistribution terms unconfirmed",
+    "file": "Routes/routes.json",
+    "sha256": "4dd5932c8f8c2b72b83fa329ac1e12c5c4805436cc9f499121e41e8840318aad",
+    "historical": true,
+    "asOf": "2016-07-28"
+  },
+  "nonstop": {
+    "count": 51435,
+    "updated": "2026-12-31",
+    "source": "https://whatflieswhere.com/data/routes",
+    "license": "CC BY-NC 4.0",
+    "file": "Routes/nonstop.json",
+    "sha256": "a451211466bde3da78ba1b22d1c967d4f13efd2f104283108a5b5d4d6628c629",
+    "publisher": "WhatFliesWhere",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Converted to JSON, omitted coordinates and shortened field names.",
+    "asOf": "2026-12-26"
+  },
+  "maps": {
+    "count": 258,
+    "updated": "2026-12-31",
+    "source": "https://www.naturalearthdata.com/",
+    "license": "Public domain",
+    "file": "Maps/Countries_Map.geo.json",
+    "sha256": "d8cceed722c16ca9d167b7ab165800b1de3d7a7f1b4e24941d128342da44b354"
+  },
+  "ip": {
+    "count": 366769,
+    "updated": "2026-12-31",
+    "source": "https://db-ip.com/db/download/ip-to-country-lite",
+    "license": "CC BY 4.0",
+    "file": "Ip's per country/ip's_per_country.csv",
+    "sha256": "095594c1187e49208107a611c3e049a242ba312ebc9a1d2692fcde15d4f1e7f2",
+    "asOf": "2026-12"
+  }
+}
