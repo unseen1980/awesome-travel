@@ -65,6 +65,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | AirHub Open Data | Open JSON dataset (CC BY 4.0) for 30 airports: 347 ground-transfer options with fares, journey times, first/last departures, official free Wi-Fi SSIDs and 377 official source links; plus a zero-dependency embeddable transfer-cost widget (MIT). Checked 2026-12-22 and 2026-12-25; free, no key. | [Go!](https://github.com/hmmh180909-netizen/airhub-open-data) |
 
 | LocalExchangeRates Airport FX & Cash Rates API | Open CSV/JSON dataset (CC BY 4.0) ranking airport currency kiosk markups across 30 major international hubs plus a free, keyless CORS JSON API for live street-level cash exchange rates in 322 cities and 34 airport guides ([llms.txt](https://localexchangerates.com/llms.txt)) | [Go!](https://localexchangerates.com/developers/) |
+| Roboride Airport Transfer & Robotaxi Open Data | Open CC BY 4.0 CSV/JSON dataset and free remote MCP server (`https://roboride.cc/api/mcp`) covering US robotaxi service areas & airport pickup rules (Waymo, Zoox, Tesla), cross-timezone airport transfer booking deadlines across 26 airports, and 70-airport luggage storage coverage | [Go!](https://roboride.cc/airport-transfer-deadline) |
 
 ### Hotels / Rentals
 
