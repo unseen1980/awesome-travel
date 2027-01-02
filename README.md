@@ -199,6 +199,7 @@ The [nonstop route snapshot](Routes/nonstop.json) comes from [WhatFliesWhere](ht
 | TripIt | Travel Information API | [Go!](https://www.tripit.com/developer) |
 | TravelRuter | Free web trip planner with a shared live map, day-by-day itinerary builder, multi-stop route planner, and remote OAuth 2.1 MCP server for Claude and ChatGPT (`/.well-known/mcp.json`). | [Go!](https://travelruter.com) |
 | where-to-stay | Open-source agent skill (Claude Code / Claude.ai) that compares shortlisted hotels by public-transit minutes to each stop on an itinerary, reviews and price; builds one HTML report from a documented trip.json. Free, no key, MIT | [Go!](https://github.com/Cupid0320/where-to-stay) |
+| TripShelf | Day-by-day trip planner for 21 countries and 73 cities: 695 ready-made itineraries or your own stops, with visit times, travel times between stops, lodging, estimated costs for 2 travellers (no flights) and booking links. Includes customs and duty-free rules for 17 countries. Remote MCP server (Streamable HTTP, 7 tools, read-only, free, no key, no account: `https://tripshelf.pages.dev/mcp/all`). Some booking links are affiliate links, flagged in the tool output. Built and maintained by the project. | [Go!](https://tripshelf.pages.dev/connect/) |
 ### Tours
 
 | API          | Description     | Link                                                           |
